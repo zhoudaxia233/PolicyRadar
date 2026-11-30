@@ -9,7 +9,8 @@ import {resolveDispositionRegistry} from '../lib/domain/dispositions.ts';
 import {createLocalization} from '../lib/i18n/build.ts';
 
 const store=readExport('data/store') as any;
-const roundStamp=store.tables.settings.find((s:any)=>s.key==='lastReviewAt:DE').value as string;
+// The export time of this round, read from its revisions so later rounds can move the country stamp on.
+const roundStamp=store.tables.revisions.find((r:any)=>r.recorded_at.startsWith('2026-11-24')).recorded_at as string;
 const revision=(id:string,version:number)=>policySchema.parse(JSON.parse(store.tables.revisions.find((r:any)=>r.policy_id===id&&r.version===version).data));
 // Each check reads the version this round wrote, so later rounds can move the matter on.
 const roundVersion=(id:string)=>Math.max(...store.tables.revisions.filter((r:any)=>r.policy_id===id&&r.recorded_at.startsWith('2026-11-24')).map((r:any)=>r.version));

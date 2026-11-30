@@ -4003,7 +4003,7 @@
         "欧盟增值税反欺诈工具延长提案",
         "EU anti-VAT-fraud tools extension proposal"
       ],
-      "basis": "The Commission news item and Legislative Observatory file 2026/0292(CNS) concern the same proposal (COM(2026)515).",
+      "basis": "The Commission news item and Legislative Observatory file 2026/0292(CNS) concern the same proposal (COM(2026)515). The Legislative Observatory record of 25 November is Parliament’s opinion on the same proposal.",
       "documents": [
         {
           "region": "EU",
@@ -4013,6 +4013,11 @@
         {
           "region": "EU",
           "officialId": "2026/0292(CNS)"
+        },
+        {
+          "region": "EU",
+          "officialId": "2026/0292(CNS); COM(2026)0515; P10_TA(2026)0399",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:33:14.386Z"
@@ -5299,7 +5304,7 @@
         "欧盟药品法改革：理事会一读立场",
         "EU pharmaceutical reform: Council first-reading positions"
       ],
-      "basis": "The four Official Journal documents are the Council’s first-reading positions 11/2026 (directive) and 12/2026 (regulation) and their statements of reasons, adopted on 28 September 2026 as announced in the press release that the existing explanation is keyed to. Positions are not adopted law.",
+      "basis": "The four Official Journal documents are the Council’s first-reading positions 11/2026 (directive) and 12/2026 (regulation) and their statements of reasons, adopted on 28 September 2026 as announced in the press release that the existing explanation is keyed to. Positions are not adopted law. The two Legislative Observatory records are Parliament’s second-reading approvals of the same Council positions on 25 November 2026, by which the regulation and the directive were adopted.",
       "documents": [
         {
           "region": "EU",
@@ -5316,6 +5321,16 @@
         {
           "region": "EU",
           "officialId": "OJ:C_202605272"
+        },
+        {
+          "region": "EU",
+          "officialId": "2023/0131(COD); P10_TA(2026)0391; Council position 07105/2/2026",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "2023/0132(COD); P10_TA(2026)0392; Council position 07106/2/2026",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "explanations": [
@@ -5705,7 +5720,7 @@
         "《甲烷条例》进口商义务推迟",
         "Delay of Methane Regulation importer obligations"
       ],
-      "basis": "The Parliament press release of 22 October 2026 reports its position on the Commission proposal (2026/0325(COD), IP/26/2119) explained in eu-methane-regulation-importer-delay-proposal, which is keyed by the Commission news URL. The DG ENER news of 19 November reports the provisional agreement on the same procedure 2026/0325(COD).",
+      "basis": "The Parliament press release of 22 October 2026 reports its position on the Commission proposal (2026/0325(COD), IP/26/2119) explained in eu-methane-regulation-importer-delay-proposal, which is keyed by the Commission news URL. The DG ENER news of 19 November reports the provisional agreement on the same procedure 2026/0325(COD). The Legislative Observatory record is Parliament’s adoption on 26 November of the agreed text in the same procedure.",
       "explanations": [
         "eu-methane-regulation-importer-delay-proposal"
       ],
@@ -5720,6 +5735,11 @@
           "url": "https://energy.ec.europa.eu/news/co-legislators-agree-targeted-amendment-methane-regulation-ensure-supply-security-amid-energy-crisis-2026-11-19_en",
           "title": "Co-legislators agree on a targeted amendment to Methane Regulation to ensure supply security amid energy crisis",
           "appliesFromExport": "2026-11-24T09:57:53.000Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "2026/0325(COD); COM(2026)0569; P10_TA(2026)0409",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "appliesFromExport": "2026-10-23T18:23:05.829Z"
@@ -6344,7 +6364,7 @@
         "德国2027年预算配套法草案",
         "Germany: 2027 budget accompanying bill"
       ],
-      "basis": "Cabinet item 1-02 of the 62nd meeting is the government reply to the Bundesrat opinion on this bill (BR-Drs. 442/26), which the explanation covers. The Budget Committee recommendation and report BT-Drs. 21/9241 and the Bundestag article of 23 November on referring the bill back to the committee concern the same bill (21/7860).",
+      "basis": "Cabinet item 1-02 of the 62nd meeting is the government reply to the Bundesrat opinion on this bill (BR-Drs. 442/26), which the explanation covers. The Budget Committee recommendation and report BT-Drs. 21/9241 and the Bundestag article of 23 November on referring the bill back to the committee concern the same bill (21/7860). The Budget Committee recommendation BT-Drs. 21/9408 of 25 November, the Bundestag article on the adoption of 27 November and Bundesrat document 688/26 (the adopted act sent for the second passage) concern the same bill.",
       "explanations": [
         "de-budget-accompanying-act-2027"
       ],
@@ -6364,6 +6384,21 @@
           "region": "DE",
           "officialId": "BT-Drs. 21/9241",
           "appliesFromExport": "2026-11-24T09:57:53.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/7860, 21/8534, 21/9241, 21/9408",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/9408",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 688/26",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "appliesFromExport": "2026-11-02T21:27:52.633Z"
@@ -7289,13 +7324,18 @@
         "Germany: labour law amendment government bill"
       ],
       "appliesFromExport": "2026-11-21T06:08:31.000Z",
-      "basis": "The cabinet page of 18 November announces the BMAS bill explained in de-labour-law-package-2027.",
+      "basis": "The cabinet page of 18 November announces the BMAS bill explained in de-labour-law-package-2027. Bundesrat document 707/26 is the same government bill, sent to the Bundesrat on 26 November.",
       "documents": [
         {
           "region": "DE",
           "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/arbeitsrechtspaket-kabinett-2461564",
           "title": "Gesetzentwurf zur Änderung bestimmter arbeitsrechtlicher Vorschriften und zum Schutz der Unternehmensmitbestimmung",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 707/26",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "explanations": [
@@ -7368,12 +7408,17 @@
         "Thuringia: civil-servant pay adjustment 2026–2028"
       ],
       "appliesFromExport": "2026-11-21T06:08:31.000Z",
-      "basis": "The Landtag record is the bill Drs. 8/3723 explained in de-th-civil-servant-pay-2026-2028.",
+      "basis": "The Landtag record is the bill Drs. 8/3723 explained in de-th-civil-servant-pay-2026-2028. Gazette issue 2026 No. 11 promulgates the same act adopted by the Landtag on 11 November.",
       "documents": [
         {
           "region": "DE-TH",
           "officialId": "Thüringer Landtag Drs. 8/3723",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE-TH",
+          "officialId": "GVBl. Thüringen 2026 Nr. 11, S. 261 ff.",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
         }
       ],
       "explanations": [
@@ -7600,6 +7645,71 @@
       ],
       "explanations": [
         "rp-foreign-school-certificates-recognition-2026"
+      ]
+    },
+    {
+      "id": "de-real-estate-transfer-tax-share-deals-2027",
+      "title": [
+        "德国不动产交易税股权交易改革草案",
+        "Germany: real estate transfer tax share-deal reform draft"
+      ],
+      "appliesFromExport": "2026-11-30T19:51:11.000Z",
+      "basis": "The Finance Ministry page of 23 November publishes the ministry draft explained in de-real-estate-transfer-tax-share-deals-draft-2027.",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "GZ IV D 4 - S 4429/00065/003/001",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        }
+      ],
+      "explanations": [
+        "de-real-estate-transfer-tax-share-deals-draft-2027"
+      ]
+    },
+    {
+      "id": "bw-corona-emergency-aid-compensation-2026",
+      "title": [
+        "巴符州新冠紧急援助补偿申请",
+        "Baden-Württemberg: compensation for repaid Corona emergency aid"
+      ],
+      "appliesFromExport": "2026-11-30T19:51:11.000Z",
+      "basis": "The state government release of 25 November announces the application procedure explained in bw-corona-emergency-aid-compensation-applications-2026.",
+      "documents": [
+        {
+          "region": "DE-BW",
+          "url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/ausgleich-fuer-zurueckgezahlte-corona-soforthilfen-1",
+          "title": "Ausgleich für zurückgezahlte Corona-Soforthilfen",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        }
+      ],
+      "explanations": [
+        "bw-corona-emergency-aid-compensation-applications-2026"
+      ]
+    },
+    {
+      "id": "de-federal-budget-2027",
+      "title": [
+        "德国2027年联邦预算法",
+        "Germany: Federal Budget Act 2027"
+      ],
+      "appliesFromExport": "2026-11-30T19:51:11.000Z",
+      "basis": "The Bundestag articles on the second reading (24–27 November) and the final vote of 27 November and Bundesrat document 687/26 all concern the Budget Act 2027 (BT-Drs. 21/7300).",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/7300, 21/7302, 21/7650, 21/9062, 21/9063, 21/9301",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/9064",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 687/26",
+          "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        }
       ]
     }
   ]

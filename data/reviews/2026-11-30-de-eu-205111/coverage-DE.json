@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-30T19:54:13.745Z",
+  "scope": "DE",
+  "channels": 9,
+  "incompleteChannels": 2,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.recht.bund.de/de/home/home_node.html",
+      "region": "DE",
+      "title": "联邦法律公报",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-11-29",
+      "missingDays": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.bundestag.de/dokumente/parlamentsdokumentation",
+      "region": "DE",
+      "title": "联邦议会文件与立法进程",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-11-29",
+      "missingDays": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

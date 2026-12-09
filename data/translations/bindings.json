@@ -1350,14 +1350,14 @@
       ]
     },
     "de-grid-support-proposal-2027": {
-      "version": 7,
-      "hash": "69c6f1e6170f09d23987b0d3431ba4c1c886ea305e6971ce7036cd5fc28d5222",
-      "originalLanguage": "de",
+      "version": 8,
+      "hash": "9e00e4218995845df5f8793214bb308001996519e2fd4bb208bcdf5cc490ba58",
       "verbatim": [
         "Bundesregierung",
         "Deutscher Bundestag",
         "Bundesrat"
-      ]
+      ],
+      "originalLanguage": "de"
     },
     "de-tax-help-rental-income-2026": {
       "version": 1,
@@ -1400,13 +1400,13 @@
       ]
     },
     "eu-pharma-package-council-2026": {
-      "version": 4,
-      "hash": "8b2b2efec82dccf65cf947d15493e7c4d439b176cb1fccb2a973faef0ec82c2e",
-      "originalLanguage": "en",
+      "version": 5,
+      "hash": "787614c534256a059f67848341c3e9ed0ef649a981f27adf4c0892334259204b",
       "verbatim": [
         "Council of the European Union",
         "Publications Office of the European Union"
-      ]
+      ],
+      "originalLanguage": "en"
     },
     "de-intelligence-reform-august-2026": {
       "version": 2,
@@ -2484,14 +2484,14 @@
       ]
     },
     "de-co2-price-corridor-2027": {
-      "version": 6,
-      "hash": "6bc8684d02a9d32f9c510f51229e9bdd9c09e1f32eacef5b9cc217610e4a29bb",
-      "originalLanguage": "de",
+      "version": 7,
+      "hash": "57c120f844472684363cece9b5b81e5e662947344189036c7d45265f498b3cc9",
       "verbatim": [
         "Gesetze im Internet",
         "Deutscher Bundestag",
         "dserver.bundestag.de"
-      ]
+      ],
+      "originalLanguage": "de"
     },
     "de-emergency-care-reform-2026": {
       "version": 5,
@@ -3110,12 +3110,12 @@
       ]
     },
     "de-cyber-defence-act-2026": {
-      "version": 4,
-      "hash": "1972bbc7793226a480837d18cbe307b6a57d674719ce60c3e53aa844311c384c",
-      "originalLanguage": "de",
+      "version": 5,
+      "hash": "6e7075d5df66f8b924d36ecb905ced694ab9f1d3962faede26a11c70174f537e",
       "verbatim": [
         "Deutscher Bundestag"
-      ]
+      ],
+      "originalLanguage": "de"
     },
     "hh-wittmoor-protection-2026": {
       "version": 1,
@@ -3231,14 +3231,14 @@
       ]
     },
     "eu-vat-anti-fraud-tools-2030": {
-      "version": 3,
-      "hash": "541214e4707190d80a79ebbafc7a42bffc8419d03e1622a385842f1499e3a7ce",
-      "originalLanguage": "en",
+      "version": 4,
+      "hash": "72eca438fccf5af7caf46a381d5f80bd9a524faf2862637b79e66a9d5c877c61",
       "verbatim": [
         "European Parliament – Legislative Observatory",
         "EUR-Lex",
         "European Commission"
-      ]
+      ],
+      "originalLanguage": "en"
     },
     "eu-epr-authorised-representative-suspension": {
       "version": 3,
@@ -8125,12 +8125,12 @@
       "verbatim": []
     },
     "he-skilled-immigration-central-office-2026": {
-      "version": 1,
-      "hash": "797990b842b36b657a670ae6afd98ff3889ced3ab6ecbc0fe8e6824f540e4112",
-      "originalLanguage": "de",
+      "version": 2,
+      "hash": "d1160ae34f1e0b7f2d1ca8da93dccd3cd24b36cd96a90fc999ca329079a8594f",
       "verbatim": [
         "Hessische Landesregierung"
-      ]
+      ],
+      "originalLanguage": "de"
     },
     "eu-withdrawn-commission-proposals-2026": {
       "version": 1,
@@ -8446,12 +8446,12 @@
       ]
     },
     "de-strategic-gas-reserve-2027": {
-      "version": 2,
-      "hash": "daba596b94d5b7bfbda2e3ed1af0eeeb881a3280f1e3e246ed91589f7a714efb",
-      "originalLanguage": "de",
+      "version": 3,
+      "hash": "34959de4d967539d6929a432d5cad0fd371c6440172275d7099f61e9225fad92",
       "verbatim": [
         "Presse- und Informationsamt der Bundesregierung"
-      ]
+      ],
+      "originalLanguage": "de"
     },
     "bw-tenant-protection-2027": {
       "version": 1,
@@ -8703,6 +8703,40 @@
       "hash": "f2d1d3e1473001f5d03fe25fa90cbf432409179cab8386675eac0c048fa58331",
       "originalLanguage": "de",
       "verbatim": []
+    },
+    "de-fuel-price-cap-2027": {
+      "version": 1,
+      "hash": "fd8addea737a31efc553f6b19eb8c219a54e0fe9fbe47c704e4f9091ea22eaa1",
+      "verbatim": [],
+      "originalLanguage": "de"
+    },
+    "de-building-type-e-basic-standard-2027": {
+      "version": 1,
+      "hash": "25ae3013daf04588373db3aeb4fc7dafcd2e8d603d3d1321a69b9aba72b59b4f",
+      "verbatim": [],
+      "originalLanguage": "de"
+    },
+    "de-administrative-procedure-deemed-approval-2027": {
+      "version": 1,
+      "hash": "fc2adf08cb82ceefbdd17c11e2a24d3626d6a01e3428a060e7dc114ad0609c99",
+      "verbatim": [],
+      "originalLanguage": "de"
+    },
+    "by-parking-fee-caps-lifted-2027": {
+      "version": 1,
+      "hash": "7091ecc54220789b74bfd177a512a7ebfe3655125660fc45aba1cdeaa73dbe41",
+      "verbatim": [
+        "Bayerische Staatsregierung"
+      ],
+      "originalLanguage": "de"
+    },
+    "eu-vat-oss-energy-supplies-2027": {
+      "version": 1,
+      "hash": "c7a8ea431989490e69ceb1f5a8f4db016e5abfebf722be16756fc7ec2f53a2cb",
+      "verbatim": [
+        "European Commission, Directorate-General for Taxation and Customs Union"
+      ],
+      "originalLanguage": "en"
     }
   },
   "intake": {
@@ -62876,6 +62910,1538 @@
     },
     "th-lt-drs-8-4778-landesmediengesetz-committee": {
       "hash": "7eb3c92b20f6615700471b20d3b1a61a2d5242679fbc5229a892b7d1e9f71408",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-20261202-wohnungspolitisches-massnahmenpaket": {
+      "hash": "b4ec203b5bbb4527e9e9d79f4880bf0ffd546b8ebf1a6b911dfeaaf427201d12",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-abl-47-familienreisezuschuss": {
+      "hash": "335a0bef97127b07bea17ea3c86b6640877e1e659e424f378ce2f75d686936de",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-abl-47-other": {
+      "hash": "ddec524e379e918167a6c1d073aa24a5e5816d79dabe46f83c156515eb1e623e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl1-34-sprachmittler": {
+      "hash": "df79a7e62a46795f7873f7a79908d085cfcefef4a5e299f224f986e096b7f171",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl1-35-eaue": {
+      "hash": "e2a21cc7906ecb8a8f2db2abb376d775f30c13dd9dd6b8f61bcaaadd8eb8f72f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl1-36-egovg": {
+      "hash": "1c3810e1e74b664b5b0be70078573588922cb7806939aac1d6d23099ea423f00",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl1-37-richtergesetz": {
+      "hash": "5ab0727bd7d736595f84bde06e911d09dc7d7b10560a355c7c4e28a63d5e6b83",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl2-54-baugebuehren": {
+      "hash": "06281b8040c4a16da4957c3a292450d85bf13a61e47d0e1aea3a56f7d3bace39",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl2-55": {
+      "hash": "68c517cccc17cf59eb6f01a172ee075bb54b98ed3b1140e47fbf5858ee64a628",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-gvbl2-56": {
+      "hash": "066d63bf79302d22204ab54794067c8a737c60c422faedad8e145d77b5fe3ba1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bb-2026-abl-48": {
+      "hash": "a49ae4c79914f279e06d829db58ceb70fcd1cf5668c966db3b7f1f99f7ebffbd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "be-20261208-feuerwehr-gebuehren-32": {
+      "hash": "825a9083a3faeab1b7d8ac0aa4a53ad679d81957410e1a419413b39044deae1b",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "be-20261208-gefaehrliche-wildtiere-vo-entwurf": {
+      "hash": "c5c052e361fe0932349a01fc09013d198a6afe451071700b72f24db0be89f21a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "be-20261208-bsr-bwb-kapitalverzinsung-2027": {
+      "hash": "7faadac02a9c7c7cb0d9390ab7e19534c1f7844c10ba374486ab9ba0482efd96",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "be-20261208-stabilitaetsrat-haushaltsnotlage": {
+      "hash": "1f807dc5433407256a115850ecfd58c4b663af22da15f1be69a5f53a879b0c08",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-2026-gbl-108": {
+      "hash": "5cf822dbae73453410aafd59d98cb3cf7d41d640a67206a9c8ab72b708dceb94",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-2026-gbl-109": {
+      "hash": "4ac09473ac5fc9ac0ef0cc0120179cb2a6956a240fb3417bdd60d0eeb21a25e4",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-2026-gbl-110": {
+      "hash": "616f612f9a8002b4e16561679ddec4116cfe6be28654bad075ebe25cfcc3c556",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-2026-gbl-111": {
+      "hash": "e945463964672dc872a5f0c93f7955aeecd20d500d66b109c6728821e66c7265",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-2026-gbl-112": {
+      "hash": "26700197e7a2a9473ed5d89ab511730024d000727b74029817c46d10ef286b6f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-20261208-schulgesetz-handyverbot-entwurf": {
+      "hash": "5bf9cf2dd7d6315065f74b17f3b797d743457d75778da4a1aed6171752316f9d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-20261201-effizienzgesetz-entwurf": {
+      "hash": "bd7e1025bb9a305a27e82b47e2fc903d9799134a4093b77c9ea6fc2bc2241abb",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bw-20261130-entlastungspaket-kommunen": {
+      "hash": "d71ce96e6c31dbc704d5cd9752cd575ceb0868c3eb72572131a061d903ae7f86",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261202-bauturbo-gesetz-beschluss": {
+      "hash": "7441bc42abd2bec439f31277be04b482a6720ab391191e0c8f86a41c0379f16e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261202-pflege-wohnqualitaet-beschluss": {
+      "hash": "0667417e024ebb044803e87ac8eb015c202abefdb3ab8a2aed762fa4433788b1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261202-modernisierungsgesetz-5-beschluss": {
+      "hash": "2df588df3b5d2fcc5182ab1e4cb5e053cde587e2c785a6bd5a8150f6e8ab5e7e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261202-kita-zuschuss-antrag-abgelehnt": {
+      "hash": "cc56710ec6de11bce757f51e5ac9cde10f360703d32fee78354ad26737469719",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261208-nachtragshaushalt-2027-entwurf": {
+      "hash": "e78a8560bcade3a279ce16b130a9882e89801231d3ad8f1af7d64bcc48d88f6e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-lt-20261208-finanzausgleich-2027-entwurf": {
+      "hash": "88c341cb49e0eea5c14dd4c4513433154ffbbeae8b5c209315be822138c7ee1b",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-20261208-parkgebuehren-deckel-aufgehoben": {
+      "hash": "e7236d48584cee2c67290020df9490ccc868798ce302b2915ee434f777f8bc94",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "by-20261208-krankenhaus-leistungsgruppen-zuweisung": {
+      "hash": "987f1eb7c8b5987107f9dbdcb52d20f0dc3fe48730edefa237f3e519aa28d7d7",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261202-ai-act-nudification-ban-applies": {
+      "hash": "812cd7713b7530056ed90f93f3db064e87282e672fb5c3f7816794f3e76c78b0",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261202-platform-work-directive-transposition-deadline": {
+      "hash": "a6a276c825d617f2711da4f1c34aa2c802448a54f356a207fd8a2ae8317823b2",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261203-roadworthiness-package-agreement": {
+      "hash": "d77fdeea24afa3c8e880d7a09d716cc17b92b06ab9a7b8ef7ce2863666d30ce8",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261203-digital-travel-agreement": {
+      "hash": "74e33b7b5258d40b71e8741651470e3ce508953d5c133cb55a0cb1077120277c",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261202-energy-system-revision-proposal": {
+      "hash": "617c328fd7c0efb301bc1b60fbb70cc9eb7406f56b16070893e404d977d726ff",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261201-cyprus-schengen-ready": {
+      "hash": "74135728871f3833ccc9936d17f37c6312faa43f20f4787c4102eeccfa0b6523",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261207-aml-high-risk-third-countries-update": {
+      "hash": "ea720a5cae909d17cdcd5d94f19fb864d6f464fbd73d3aef3dda82906a2c376d",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261209-black-mass-export-ban": {
+      "hash": "6ebc5403cd26bf1c36e3a40393a6ab3365be4f260547c05c0db29431f14b4c7d",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261209-supply-chain-resilience-trade-package": {
+      "hash": "e58afc97175a1457fa4a54f3e7cced72df3fb44edf698d418ffcb79b3e426c3f",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261208-vat-oss-electricity-charging-2027": {
+      "hash": "c7f12eb84b68e778cb5b3ad46a62534722516e2b08ff06f00a24f71b89c085b2",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261201-cbam-strengthening-agreement": {
+      "hash": "031c9b08a88c01d35ae115f7ab576da9da3cedd459b63c8531ad6cec5f7fb8e8",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-359": {
+      "hash": "699da2935af1dae1cabfc3e0c0f464620874b518b4ee4a1c81db159163986b23",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-360": {
+      "hash": "43b285baa26d06972f764e4091eb11fabf07afaa5d5e6425ab873520d781b9fd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-361": {
+      "hash": "afb93f31d8770024d0e8ea579a74188f5376ca3966427b608c8639c590fa0986",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-362": {
+      "hash": "d1154f5d3f7d7f3a0d9f02155db261e1c835ebf2d3f75be4dd7a1fcee782f838",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-363": {
+      "hash": "f7f3a91360e9f1b9b84c96d714450b593516a1d47a101c5cde1877cb138ef377",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-364": {
+      "hash": "a803ee4490ea6e12d4f8cf3630d461685d5b7aa8d0438dd9cd4c9910df6902eb",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-365": {
+      "hash": "3271a9944b993f2c126b5b3e0b187f510586b3aaa8464426b84f85e67cb745b2",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-366": {
+      "hash": "6b82b2fe554caebbc30d4486f770395dc272b258d7b602544fae9f01224985d8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-367": {
+      "hash": "de0794bd983379770570fd9fe99d24fcefefd3050fa23de6cf73665e7b9c722f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-368": {
+      "hash": "6906246a3e25ff33114f6c761b30a075c85eb0872c342961c584fd011b0d7b1f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl-2026-369": {
+      "hash": "e659f3b54729bd957e4fc215dc112e7033d521866c7b242237b5c54f8d292eb4",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-282": {
+      "hash": "515f4352e1fc3167cd5e6d5cd8d8dbda4710fbdf4b71d88067ebe0af0a08febe",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-283": {
+      "hash": "86cd7eaac9d667fcf5034ff23ccd2a02084bf602459f7750c179c7b387b52639",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-284": {
+      "hash": "d551fe142303cd33bb18168ca2de77f7b120880e62b3e5d1e264f981ca37d9de",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-285": {
+      "hash": "c4ad29dce4fa398a0697f7702b9362e056da6c775cb61b5580d39c4e6a631bd8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-286": {
+      "hash": "fdd6e3b883297cdb8e0505b91c74a169bf1eeccfe92c8c7f2a945a9a99dd3ea3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-289": {
+      "hash": "93d773fc320d79b481c690bf60a52aa8dc213943d07ae143a047175022f08ac0",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-294": {
+      "hash": "92d26f34c4e64071939deeaabac07ba104cacf0c4a7baac76d6e82104c0c6bc8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-287": {
+      "hash": "af2d3be0de1b6bb49fe2df416839bf8b38c3baf9be8d6d5726a5e976d27a177e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-288": {
+      "hash": "192fe6d2e71dec7407aaa02cb964fb25af0505d330e2cd1fe7a76e20d4319ce4",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-290": {
+      "hash": "13a115acede2e072f78bdbe4ac24cd8312642b6fab0ad12f478fc6ee246616da",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-291": {
+      "hash": "2f10efa7bc69fddea230111ec79cdd6e7321d714255d9168e958584080088a41",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-292": {
+      "hash": "45c5e9ecd95eaca31afb5b615d5e819dcef970e1d8c817e9b2e99e08b624b865",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "bgbl2-2026-293": {
+      "hash": "2167113379b40866a97129a4eadb8f19ccc657c55ef67801ffd947506b2e8405",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261202-cabinet-fuel-price-cap": {
+      "hash": "f34424113020ffe5c52a49ea235a787f10919fed9c999e408b3013268fbb78b4",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261202-cabinet-gebaeudetyp-e": {
+      "hash": "040fe0a126ebad3dd77cccde612a5c9dd253cda7d59d5b4ce3862f6b02074fbf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261202-cabinet-gkv-hilfsmittel-entbuerokratisierung": {
+      "hash": "4312d11f3e1275dbd82df75d024712aa6dd68f8534b6f1093039442f79d9def9",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261202-cabinet-third-relief-cabinet": {
+      "hash": "9a63c443e880b0abc5c5a701f181fa506a844d7c01b431d5c1dad4d3f7e8205c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261209-cabinet-vwvfg-genehmigungsfiktion": {
+      "hash": "2f998e37da4640e9a752eabf0540dac702f643cc494b7d3818025882685dab39",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261201-bmas-sozialleistungen-rechtsvereinfachung-refe": {
+      "hash": "93b7f87a772b3c127681bf631d6791a60373847fb3d3918d9e677719c054f768",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261209-bt-gasreserve-first-reading": {
+      "hash": "08568c50e8ed91f145a92f55f9d809e23f66973569b40a7627b000a3b07775c8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-117": {
+      "hash": "a80634da495708091c56d0ad168eb77070ebeb7adbbe44a6d22b61e74f4f6776",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-118": {
+      "hash": "f60712898f8d4ae7e569ad3030e5bf02d4687f5b0b13d72ca7604ea556c8d5ff",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-119": {
+      "hash": "0b53db804c1dfdfa9a81d149eb17a4fae08b31f433d5e49b31d86636126fbbeb",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-120": {
+      "hash": "6921d1e0ea07efda07eac45d7938c97fca073677cda14a31e812c8bcde037206",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-121": {
+      "hash": "d3c629e310bec5db3996e280776f6c302f669f33529670c4c8b53d3a4cc31f1f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-122": {
+      "hash": "f562ea731fed82e39f6db2b9de73669e29b26621330ed9e4528eb4a872594686",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-123": {
+      "hash": "9f1c62db8e51be2597599e729fe2a9d15db9f9f4daf97d10831f8583c8543c70",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-124": {
+      "hash": "ac965be40ed8b55d20a830d1ad41a5b4d4ea45aa2172016748d37490bf366f2d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-125": {
+      "hash": "d5e9f3cea0064758c96417f960c48421f2d08b03abe0dfeb617caa17ba8ba0cf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-126": {
+      "hash": "74813761527f1e3bf42dc972720e80bece432eb0fbaef7f313bdebf65eb281a3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-127": {
+      "hash": "8077b26c9c12ac8be903afb553262815c14bb2411b3df9c716c6187ce7a6beca",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-128": {
+      "hash": "03a9d03f8e1bde576f3d80b83697fd84fa824283749fc46946327653dae24bdf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-129": {
+      "hash": "6e3bbe79ac15a36e7432dd779912a91145ffbeda3eedb14810d2f36bcf2cd3d8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-130": {
+      "hash": "2c08a225fcf5854438651f0f65b25966b14cf169a6d421297c040664b17e69e3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-131": {
+      "hash": "f2919819f17116d1dde02e0d524269aa7af9f80aa7f951e4a2717e60ad6abecf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-hb-gbl-2026-132": {
+      "hash": "15120b4c0b11ac28b508e498da0a628ee1ca2ab3128c5d277c60a2dcab168663",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hb-20261208-kita-beitraege-reform": {
+      "hash": "b65a66b2538914d32bbee79b44509a38803344fae745bafcd06d9d104746b22f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hb-20261201-kindertagespflege-foerderbetraege-2027": {
+      "hash": "389508cb37c454412095ac6ce043b3ad85a0b8219bd3ad09cb69716b92ad31e8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hb-20261203-freikarte-2027": {
+      "hash": "bc541b250a253b1bb4a840b36e2dd69b9ecd036b396d74009fd2f1a4d8a467db",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hb-20261204-ehrenamtskarte-juleica": {
+      "hash": "8f207acd40c8fe89aa1934d3cc08cf306cd8d11f8d66272a909fe68792d0335b",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hb-20261209-bratwurststeuer-ehrenamt": {
+      "hash": "76a6a181e34792600e260d7f8b2debc4ab229e0340ee759304dd762b7697518b",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-20261201-fachkraefte-fast-lane-hessenweit": {
+      "hash": "1d7f58ead25b67fa5a02243772148c5fe0f7c7b84c5a7e718f67e491511e10ad",
+      "originalLanguage": "de",
+      "verbatim": [
+        "81a"
+      ],
+      "titleIsOriginal": true
+    },
+    "he-20261209-haushalt-2027-beschlossen": {
+      "hash": "1f08a17ebb4ec655a2add588cf6819a700b96d4babc180f9381154829c7594d2",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-20261209-lehrkraeftebildungsgesetz-novelle": {
+      "hash": "7e1694d76a1de0fffb3abc9c04a6d3949147a912076b575e1bbbb47483b03e5d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-90": {
+      "hash": "d3dd955a3c959e0f39b05134d2ca2123eb3f7bf58d9418c40a9e15aa6f366017",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-91": {
+      "hash": "1c52328703b747b9ac89625af7cca035b118c5f13066fdfe6888d15e303c2444",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-92": {
+      "hash": "72b303c1710f9178fecadf50b8546bc485c19d2cff61e4ce38bca5ea8c8bf3ce",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-93": {
+      "hash": "1e5a8a7f43b65e82f53aff9dc0ea12c3aa4197db2d54997705e56bee470d1c17",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-94": {
+      "hash": "0cdf971aff20150154de7d3c08132169837957feea606c18acc0aabd8e545115",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-95": {
+      "hash": "8f5dc700e1953b6eead33a78b96fd4cb1ef0281cf31fec5d38e1c1cb1008955a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-96": {
+      "hash": "d9899d03827f49024730a37896318d3695e083eb877795aa98736c2db4a0988f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-97": {
+      "hash": "4c8a9738b01a7b2c31fc3343c39e6944f83f48e760a4d38f72d8a1f9d9788b72",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-98": {
+      "hash": "ef87b47bc692422f3fb73910ef26df13cb1c3de36fcc8bc36778478a65f49a6a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "he-2026-gvbl-99": {
+      "hash": "866af3e71f92ccd887baf7a357f080de80fc18cb7ccd00c5353ef4f7570808b3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-2026-gvbl-37-hafenlots": {
+      "hash": "5563e5a9396215bcc23ca40dd0ca82a183cf9b9b5b2957598a956180e736b1ab",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-2026-gvbl-37-meldegebuehren": {
+      "hash": "b29dce86dc2f35ba7f58f7a5e7953784273018f2c880dd9fad0b6bfc7ca97d3c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-2026-gvbl-38-zweitwohnungsteuer": {
+      "hash": "cc34cc93c1f8964d12b84382cbad7961df64dfcba54c2c1c684b267365004d6a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-2026-gvbl-38-grundwasser": {
+      "hash": "9f1fe9c914f939a39bb9636922e52a01ab0fe93880441e1a6a57925acae63420",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-2026-gvbl-38-schulgesetz": {
+      "hash": "2579f132ecc554e5e9679497d91d537f83ebbcf7002b2dd6eda4964c50dc3919",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "be-2026-gvbl-39": {
+      "hash": "932cc3f5d04b998dedc884c222f3008214a409d015dd187a1c7f734b41a553bf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-20261201-gefluegelpest-allgemeinverfuegung": {
+      "hash": "d851b6b3f11e83905528950688fe8ba2dbe83f1b2863b3bfa14187a007422327",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "hh-20261201-direktauftrag-50000": {
+      "hash": "4feda63f43cab0fb832c50d9395e33b7cd0b58a266e7b13df55556f6a6131bd1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "mv-20261208-kita-fachkraft-kind-relation-2027": {
+      "hash": "96c6d426c222b6cb99075d4378f46b99479cd810f0799b4abe34560b4364ea65",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-2026-gvbl-110": {
+      "hash": "67e7ce664a57b0f1ef69b47cac2eb07524d99316a6c62a64cb608592ab4ee42a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-2026-gvbl-111": {
+      "hash": "3de19a0ce0f151e73821201d59c3d4f8f7a5cfefe471e33e84d782e63b4b26ab",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-2026-gvbl-112": {
+      "hash": "f8674d3bd79e6ee3b7b13a22dd1a96f03af9152ba83888e2282923950c5f2b79",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-2026-gvbl-113": {
+      "hash": "62e4641ee9f9ed0e2cb8d3483696166612440e59e8253fb936b1742441db75c5",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-2026-gvbl-114": {
+      "hash": "5aa54d8ba3d239f539d2b0cf9f182901df8a5d8d8e28db6441f675afb0f7cf7a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-20261208-nuwg-aenderung-entwurf": {
+      "hash": "d7f8ece805bb1b71e08eba290c92b4ab637d94bdc8c6bea0720b218025ec43de",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-20261208-erschwerniszulage-polizei-entwurf": {
+      "hash": "9f0c236e6f06fd1a28e104ed42d4f16acb805b45448726ee7c63c6fe2eeec5e1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-20261201-handwerkskammer-fusion-2027": {
+      "hash": "23fe04a1116104f8cb729ac4394f40c2abbd71ec05fe0b4e93eeba0ead709090",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ni-20261209-landarztquote-2027": {
+      "hash": "912123dc472719c6f0b0a93e283abd39ac66c5da84b9ca064057e6abf9a5797f",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-35-s832": {
+      "hash": "5832460ccd5af247330a93cc103017a98402d4ba1dc72e20fbf3fbcd4ef15edd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-35-s837": {
+      "hash": "30da7e788a286ab6085d4daad8c55ccf70fec59c0b13dc089709ade59711d5be",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-35-s852": {
+      "hash": "7082f983b2f83403cd4a7069c0d93b99b8caf86d212b2d3c81b58e963af4eaac",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s854": {
+      "hash": "6f2ef36cdcae39efd42a2fbcd75fc4dce41d9f1786ba1c6a807c7ebbca941f55",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s856": {
+      "hash": "81c84bcdfbddc0513dcb4f424b8400acab55788c5e023ee6a7f7d2efd1a7b5f6",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s862": {
+      "hash": "b577846d8ebfac351842125877a4d92ffe8483c8ba3f362815a11f2d94cc3ab3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s862-0": {
+      "hash": "9a98136e5ef703dd369086796521267f20437d06d83f65a8d29ba64419b52e25",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s863": {
+      "hash": "c7048a241238b36219b9f5a252255a67f1d9a9b229d088b7884b3dbde516ed27",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-gv-36-s864": {
+      "hash": "6dd8d6d1d3aee0a7cffb65e59539a4107e955fbd84278bd72a4c373ad9b07502",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-353": {
+      "hash": "4cbf61fb5c38bf3b588e06b6f62c948a879e6bc70decfc7fb40bdafc6942582c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-354": {
+      "hash": "19c7e680b37c0e97fb0c395bca9a11911127e74bf9b196053b77874b10013225",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-356": {
+      "hash": "63ce51812d0cb0b505a2f4dc3c8520641f9094cdbedda8ac0a24372b31487ab6",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-359": {
+      "hash": "2c86c66f212dd430efb745882c49a254bd1c8262beb1e16205a29df9e83ea8aa",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-363": {
+      "hash": "44027d26e0758add0dab74909b060ef2a29289e5c06ec1932be065d488ad3ded",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nw-2026-mb-364": {
+      "hash": "1cb8fb6e1f0381d7cb59d0a1b26a04a0d58a3d6fbb2cbcf78eaeddd641d2e9d9",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602662": {
+      "hash": "4609d62285cf8e818ee8b1b61b317b1aecac9604c5a8ccfe4f31063042da440e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602625": {
+      "hash": "4bcd51876894cb69f1f7efa3039acdbed8807fdc2374eed1b8c3b30360e1905f",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602629": {
+      "hash": "8f4fd3d43d7b20cc89a5d1f353307cd00996bb7afe621869da9bb1f394da2ba3",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602634": {
+      "hash": "cf899f7dd14f14b1c89905e6047ecda5676cb26a9f518d2f30bc767a8e988c42",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602651": {
+      "hash": "1a596c8c09c68a98ab8a85ed6d9688323d839615e100ddd81d0885b98edd54c2",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602652": {
+      "hash": "3a6a510039833b4abedc6ca626f301bfc8ec8ae65bba790a541c28444c3f0536",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602658": {
+      "hash": "110c7d7701a67167aa2e13242c8fdb12112102fd3606bde727096799194c2d1b",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602653": {
+      "hash": "b6a5af43750620dc1befeaddd0d4c5e56f240ee99df597dead3422c4c8f2bc95",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602200": {
+      "hash": "858701e008f69ec75123a81245bc221b92c85bacda74b07c71f9e27db23ef6d0",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602661": {
+      "hash": "32724069a87fa6f97a43dfe1b75a0226d967bfbc257bc6ef3d53513348a7ae4e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-c-202606272": {
+      "hash": "2884a246e87759ff0466c8a93d0049c36f5c0e0ada621e666c8300329d9fdb0e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-c-202606273": {
+      "hash": "44f0507f3764b6bb5fc02493cb2845b34f76c6b65e74eb4bf6b1b15acfa535e7",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602665": {
+      "hash": "25635fa698e653b008afc50615d56a597dee9681d82dd36fbcfc1ef9123c6a53",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602641": {
+      "hash": "0f0344070f210824db655d4de2cad74261dbd47ac1fef74c20a4b9fe18db2113",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602644": {
+      "hash": "3b65704b7a2ae30c809158ede655c222cb477a081648377a5980b030fad2c799",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602647": {
+      "hash": "cdf394d4d2c72cc476084a59ddf0e4ebfffea83d7f3e66b663d13192baff7214",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202600569": {
+      "hash": "d9eb13ef234d53d52ed5f4398a5960903b12886e456998126c0a0c502ac124b4",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602664": {
+      "hash": "b12249fd538e2b19e5e469c22b8be56cc64bae9d27ad0125b03fbaa25371f3ac",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602639": {
+      "hash": "9f5c9462c1eae51802db0fdd4f74239d4d5a0c0f9fb150c8b2e8cd3f310d4af0",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602659": {
+      "hash": "0c3eb290073b4320b7760bceb57c7a2cee87120dc1b1d3172690e51244e3a9be",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602660": {
+      "hash": "8917360b935e3380cc3f4998d1b9f865ceb5efdcabe14f432c0145af3adeec61",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602648": {
+      "hash": "775fd15274abf97dc5cd19909f9a5b740716c6592a8a62f054571b25b7426f70",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602649": {
+      "hash": "e3f490b5c32851a4bd2c2895dff76bfefe749418207a2e1040de817fc60fe0d9",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602678": {
+      "hash": "1e92fb04490406cc9f384d675a5f1b2e37ca9523b0643e15849b83d4785a2895",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602686": {
+      "hash": "fb3c171f4f65489122bda43735c34e2a1af476931b06ccd41ef3e9a4e97251f2",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602667": {
+      "hash": "6aa7bcea3f0533556b242de3e1027341f9868d18971956774e15eafebf039136",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602583": {
+      "hash": "8c4f31a6664f353af1f481f4c46b9f61226c59262e8eec772b0b4e7d0512f797",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602595": {
+      "hash": "a6e487aa961ba3bded955df81fd70181e131dbcd1c844077627c056b79c821ee",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602601": {
+      "hash": "236567bfce1d5612bcd74a02e567fa3ec18c4407ce24357f2a0392763b7241bc",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-c-202606408": {
+      "hash": "6199c6ffb6b6bbca2eb78693822ba5ac1c07ca37764c21c0c0d5d81aeb3230eb",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602650": {
+      "hash": "c36fdcc31dd1470f4e929fcf8b5ea7afd165dbc7267f9484eadbebcf7bb80fe8",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602656": {
+      "hash": "00114a45e814842fba71d9a1c59007fa260d1a0934e9b06da18bc9749cee6c98",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602657": {
+      "hash": "be5271cb2de955293ee5a3014e11a86df48d6dc2e3a43bf9cc3340c5f8c80bb6",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602673": {
+      "hash": "4d2f207f6b3dfeaac8d2cd430140ccfb67a2727c31296b22eed18292b333c1c9",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602674": {
+      "hash": "5d19b90ae991c3ab4a4ce6dfac180613abde96b25c5de81d5f3a52da17423faf",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602679": {
+      "hash": "ad4e1625599df40dfc3efd83e5f96f01f3f01a9be9c7ef13af5db0691050e88b",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602681": {
+      "hash": "3215b85ac3960d491b44209cdde59677ea356669599aeecca1f9a0e1b0c8a11e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602687": {
+      "hash": "82c924abd694404cf69966cabd54a17ced0eb3bddad48d02abe6274b33b3f76a",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602689": {
+      "hash": "02092aac50e8ef4e1599101fd9990d25a1fb01bcf0a13c8474831fdd43e97eda",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602690": {
+      "hash": "fcb5c33a10951e429a395141c6a28dac447f8dd5152e9d39f0c7fa1bf718510b",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602700": {
+      "hash": "96ee346c1b48aa2dcd6bf95e3fe730dccf25b038b5865b56c984dd7ee2a3a2d8",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602691": {
+      "hash": "1494ce20a932f95dbd32696a4527be8463f77870466a4133348f956cd2f98205",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602693": {
+      "hash": "24e468c62a7b9bdb64f9f7edb7260d22b70270577e24071bb995d41c3d85c96b",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602705": {
+      "hash": "8ca4cd1a2e06a95fc43a30a04d85cd11e01736a893ed7869b88b0a4caf9d098f",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602068": {
+      "hash": "0cf9da18b3cd275e8e9c1917cf679d85b0e91bcebda37110f980fb32483b63af",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602663": {
+      "hash": "b1abd54af46b4d0e78b34c8b56751ec5d0546387f69d51f30f5a9343599d19e3",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602154": {
+      "hash": "25a35cf0ccf34d3c0684b3eca4895132674b0b5f883dd6a811a11366bd480997",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602675": {
+      "hash": "27fd3d93ace09b64503c8901dbaaac8f6d3d871e521c81c9f6f94f0cfb2abe7d",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602676": {
+      "hash": "3b23f3008bd10b88a42e161b95071d21239fe9de9788c21a86dd78ecbee3edd1",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602654": {
+      "hash": "c1a72240e31a8d5bbea907c227693e4e1e65c5eeb2e9d3dd2d054279c7419dbc",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602668": {
+      "hash": "7dda78c43e40f3166305bb31a1fbbe4e1c479e3afa2e92e91ca206ce0af3d4bc",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602669": {
+      "hash": "f6f8bc9f418df23f01fd32cd115b6a6be22da384b4d72cc83107c8dd00656fc8",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602707": {
+      "hash": "4d513caf3443b5dd10763b754917c0bf18b2408a45fd9789f57559980aa2b63d",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602694": {
+      "hash": "78f868ec6e2efe58adcdb576a32759ecf70f6af1aa4fbeab0bf90cb2303a0912",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602671": {
+      "hash": "d289b110902d577b34902e5f9806ddb4ec90ce9ef40880d4aba0916f71df6481",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602688": {
+      "hash": "5d7c02853dc3eb418f6e1a54791bea3e879061bd0b33a514b6929a0630aa6cb7",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602701": {
+      "hash": "b1d4fa1786e9ac3d99f8f1623b90b197fea41b0afe1058c8440888ca44c29165",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602677": {
+      "hash": "05f28675fff7302c2a7fc4ae3e2afec620d76c8df4e3f0295bd0fa8f39516628",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602695": {
+      "hash": "501d1f5bbe14dde13213a15e29ab6fe0ad5605c59f635578dfd6bce0d4aafff4",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602666": {
+      "hash": "a8463a448adbb2dc168d642af7d323ffd94298bd685622218018c9d8669b5f27",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602672": {
+      "hash": "de7589ec144e4fe73fd4e7b9fbf38ab5146f06b5630cfbce44e81c3066a5df18",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602682": {
+      "hash": "4cd19032b0c587bd1def9fb13c3bcd079d8f39102751bf6bd96a0dde88b99b31",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602683": {
+      "hash": "efff7b081b512b664135dad0464e0f3226c7165a345c28d2835e3de105e81388",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602684": {
+      "hash": "ae77fded2f83a3b3201eef19fd5186ffde45d3d7fb0fbee875c6e1edfff35990",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602685": {
+      "hash": "5724231f9ab348a65ad500954cf08436855989763b7fd921e69881ba78e03afc",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602696": {
+      "hash": "d640daa19f7b59e72d07c2dbf50b29be4acbefdd013774b343b9c1d1187a0001",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602711": {
+      "hash": "18a6cfe2db03281383e436b0a83c04cffe232afbfa89521b10c4d8b92d833df9",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602680": {
+      "hash": "823b0174e0ebcfd5b4bb3a1e71a39037e8867aa95c796c00963af8ec706ff2a2",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602692": {
+      "hash": "fbb01dbd3286dfc28f3b062ba9fd6c969a8fc7d8e3401009aa7af78b991bae1b",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602717": {
+      "hash": "dffea94b6c9be878d5a31e9c40b22d8812f9dac0edc6a3c284af532b3c8570d6",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-oj-l-202602698": {
+      "hash": "0d4c3529f410028f31c316b673b8514d93dbfee91c5b4984522e0573d80c5652",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-lt-vorlage-19-576-grundsteuer-nivellierung": {
+      "hash": "34cd82eea9c445d75b0f4a0da7b698ee6c4573753334f9dbf1c6fc2089c43a40",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-20261201-schriftform-email-entwurf": {
+      "hash": "66e2ee4ade38e8acad4c6ba72c4b918c1700c1adf99b03c4ac9c7ea371bd897c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-20261201-berichtspflichten-abschaffung-entwurf": {
+      "hash": "281e9a08d32ad13fefa427a5255cf9ca77449f9265dcd5979901e5748383a57a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-gvbl-41": {
+      "hash": "dffd4a04b17220c230c1a896d8d56e35e8620c18ee03f6f25f651c3fe90d7f2c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-gvbl-42": {
+      "hash": "75490b2a72f512be72c740574ad4ce8db741f59f1297f2dc6b6bdf15f535eadd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-gvbl-43": {
+      "hash": "35507108e4186980ab3fec716914626232a579e353dc293b19e7cce551368bdf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-gvbl-44": {
+      "hash": "9b02505e453bced14373903d1d4a3779e5cd5e1921660acad9fb391893793fc1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-minbl-56": {
+      "hash": "ea9530172965ba8ddf5a820e81f4c97f1e4dd11fa5e40fd6ed8d1ca648897cd5",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-minbl-57": {
+      "hash": "40f09fab71dd657cc8836dd5d326e53a013b384d01ae207f7d1917692660fc7b",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-minbl-58": {
+      "hash": "07c84a1caaf43503348137763fdf3084ea35431c9671b0455bab272216714a5d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-minbl-59": {
+      "hash": "ede6f0cdfd0820134e1e19e483b5e153d04c8361a98e1d3876873eb6b92f58a5",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-minbl-60": {
+      "hash": "9f4a7536743082238411e69de8bba68c1907992df6ac3408505dce0118e3add5",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "rp-2026-sanz-46": {
+      "hash": "491010bcdb8f75f9d94f12cb10f42e2b52cba2fbe1b738f11cada9461d8d54cb",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-109": {
+      "hash": "a18d2125c77c03a70bd9d9750064e26489338f48ec26670a9f19fa9e2eac1fa2",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-122": {
+      "hash": "7900fbc6b384e40c4d70e6dcb9f0776d0ffce77d7c83c19770de57493276333e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-129": {
+      "hash": "5fa23a4ed040504b402371295a5c7df0da84a5aa3a4fa3d8e04e15546cf4275d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-120": {
+      "hash": "7ae9058a8ca63b6a271354791828dc7944b4917065d9979e5006062a45698919",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-121": {
+      "hash": "390465219af5d63634771d8d2707e93c837b66f0c4c0378a8f13a03cb8ee2eef",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-130": {
+      "hash": "2eda2307d329862ecccb67499ffadfa6e37af224056a77f11aa0846ed95cc560",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-2026-gvobl-138": {
+      "hash": "e5a0c8b572ef5456f3e29477345d6692fb9804730faa85dda760ce3eab45b4b1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sh-20261208-regionalplaene-kabinett": {
+      "hash": "851fece97497cae744c2e12fc546cfeb8829e126addbf3f08ad98a796ccfe8c6",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-20261202-amtsblatt-digital-entwurf": {
+      "hash": "d612c1c0d77c4d03cbbc29c5e34d24a1f40b7ad1bcad6921c9edfbcb857437e1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-20261202-trichinen-gebuehr-wildschwein": {
+      "hash": "6d4ef5f60d0325e0b079d74513127468967a715bb8582707608a496de27fd204",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-20261201-schulfahrtenerlass-2027": {
+      "hash": "bdab1113c17fbed19c8c7befc5f5cb0e5f39b223d8c8ea7fe3fba13d3de0b9ed",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-20261209-kita-digitalisierungsgesetz-1-lesung": {
+      "hash": "820fe9ed79830d4ce4aebd34e26d6004e632f5b4df8b99397b0101bdad436645",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-2026-abl-47-stiftungsgesetz": {
+      "hash": "46bc66050896665b606a363d111b4fcc322c300fc222d0b2fc6fe683d29232a8",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-2026-abl-47-kfag": {
+      "hash": "3b056beb510bb7e3f65db62770eb49582ddb39c9766e761390598baae2dc5168",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sl-2026-abl-47-other": {
+      "hash": "08b1d4de74ca9355c49fdd854d6490c897420ac398d69e46ca7fc77b9c82fdaf",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sn-20261208-deutschlandticket-ausgleich-vo-2027-2030": {
+      "hash": "4cf017200249a4045abf0f1363cff859ee4d0753c6200e0c562cd11115f9751a",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sn-20261201-fuehrerschein-umtausch-frist-2027": {
+      "hash": "47b35abf3d7d65efc99eeac482273624b0b27dfc96dad04b5b477c1289eb5a15",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sn-20261208-weiterbildungsstrategie": {
+      "hash": "3821bc8be412426d01046975d37c41ebaca4a604b680ec8830a00cf5a1ceeb93",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sn-20261208-esf-gruendung-nachfolge-richtlinien": {
+      "hash": "c877f7b735dc2f73f9bf17334f9e1657ba14c75c10e16dd91a24b9d03edb36e1",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "sn-20261201-finanzamt-eilenburg-oschatz": {
+      "hash": "3937c174e0d22721c10abb1e5857ac405e73b268516ef57c496c1493a3483b4e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-172-mp-election-siegmund": {
+      "hash": "0c48480034db322148e97072b4d4f0c209e115101cdc78afdf8a06d756b11fb2",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-155-kifoeg-committee-afd-bsw": {
+      "hash": "add510e238e8511e9bb7636e3df7f99413e75f729ed044cfb6aa85aae347a7f7",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-152-kifoeg-linke-reject": {
+      "hash": "af43aa4ec0ec04e6d963ade8ff27b03c98be3a5055755bdecd4024253e5965a5",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-153-kifoeg-greens-reject": {
+      "hash": "fb3f6c29bf6c497bb2403cdbeb664c56122d55e76d8885a2b107c081a7f9e11e",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-154-kita-quality-spd-reject": {
+      "hash": "bb97cef993c47691267b9f0d82f31a24a69789b0feb46751332a40958fc1a1ef",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "st-lt-drs-9-158-kommunalrecht-modernisierung": {
+      "hash": "aed70c81312acfa3d1939de9e7a38c6c5fa31bc31cafc3e3c78361b69aa3f1dd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "th-lt-20261202-gemeindeneugliederung-2026": {
+      "hash": "8d6f6f7e9094b64aa3d1cca1df73648b6ba26cd91c018da7564fc9a14c8e3f45",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "th-lt-20261202-finanzbehoerden-neustrukturierung": {
+      "hash": "0d081398854a73cc70815fdfe3701fa0331eaea38d032490629a7941f9230b5d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "th-lt-20261203-landesmediengesetz-2": {
+      "hash": "873222df80ed1d78af9bc4b2945e98ba2712cd216468a0aad1502a0ad4174494",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "th-lt-20261203-kirchensteuer-rechtsweg": {
+      "hash": "5cc82dd7746d3d6ef4e2566e5ce95e18609e60ee9c1b018915f8f4e4d8fc08ae",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "th-lt-drs-8-4844-hochschulen-drittstaaten-gebuehren": {
+      "hash": "c925db15077b1f79343c78adef32e9af8b1cccf6e520cce577f2a725f3075e9a",
       "originalLanguage": "de",
       "verbatim": [],
       "titleIsOriginal": true

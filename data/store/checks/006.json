@@ -2773,21 +2773,21 @@
   },
   {
     "url": "https://upload.open.rlp.de/verkuendung/043c90b0-6956-403d-8f48-5687bc2319b4/resource/664cf39b-1291-4258-a3e3-84f1b0fa87a8/download/gvbl.-nr.-44-2026_sealed.pdf",
-    "checked_at": "2026-12-09T20:54:13.536Z",
+    "checked_at": "2026-12-11T22:29:41.228Z",
     "last_success_at": "2026-12-09T20:54:13.536Z",
     "hash": "8cf837a9e46e335f0b305e269569c52e900338f19fa5bcc06ac4b2d4d556ae60",
     "snapshot_key": "sources/f7aade2b7abf5693f7951af1e648e83d14314efb63ffbd43a021ce4e0f14d703/8cf837a9e46e335f0b305e269569c52e900338f19fa5bcc06ac4b2d4d556ae60.pdf",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND upload.open.rlp.de"
   },
   {
     "url": "https://upload.open.rlp.de/verkuendung/064d4e99-e6db-4974-8afe-32cfb606b4ca/resource/34bb1f00-904b-4268-974a-efdfbb37ba94/download/gvbl.-nr.-43-2026_sealed.pdf",
-    "checked_at": "2026-12-09T20:54:13.556Z",
+    "checked_at": "2026-12-11T22:29:41.228Z",
     "last_success_at": "2026-12-09T20:54:13.556Z",
     "hash": "3f22c9abaff68d96ff9a0999d663b81f108e5182994b4529287effcaea2ad9da",
     "snapshot_key": "sources/440640e79acbe309c6ac8b2fd555a7fa734a6f0fb64780ae67928545d60192e4/3f22c9abaff68d96ff9a0999d663b81f108e5182994b4529287effcaea2ad9da.pdf",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND upload.open.rlp.de"
   },
   {
     "url": "https://upload.open.rlp.de/verkuendung/fd70aa50-b915-4234-8605-82da3af9b059/resource/5aa7688b-5274-42c6-b75f-8b2c8ded9a13/download/gvbl.-nr.-41-2026_sealed.pdf",
@@ -4510,12 +4510,12 @@
   },
   {
     "url": "https://hessen.de/presse/haushalt-2027-verabschiedet",
-    "checked_at": "2026-12-09T21:14:32.684Z",
+    "checked_at": "2026-12-11T22:29:41.229Z",
     "last_success_at": "2026-12-09T21:14:32.684Z",
     "hash": "b0bfd95d2e87e1eed9dc9a6c19498e20f5b6438ecbe8c33bd6052f1bfb41cbda",
     "snapshot_key": "sources/e74033e5a97ee2ef75e7f6b03cbfc675f4c56f6f85b90b8d9304ebb3bb1d0f01/b0bfd95d2e87e1eed9dc9a6c19498e20f5b6438ecbe8c33bd6052f1bfb41cbda.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND hessen.de"
   },
   {
     "url": "https://www.saarland.de/mukmav/DE/aktuelles/aktuelle-meldungen/2026/forst/q4/pm_2026-12-01_trichinengebuehr",
@@ -4537,12 +4537,12 @@
   },
   {
     "url": "https://hessen.de/presse/land-staerkt-mit-gesetzesnovelle-hochwertige-ausbildung-junger-lehrkraefte",
-    "checked_at": "2026-12-09T21:14:32.684Z",
+    "checked_at": "2026-12-11T22:29:41.229Z",
     "last_success_at": "2026-12-09T21:14:32.684Z",
     "hash": "cb85ab5181f55661a6d9e1cda475ae1b197e5abd656461ef34144b9a6a2a9a59",
     "snapshot_key": "sources/875c70c91da368aef2a650094d8f45154fe1cf0375c0f873dd4a5c29cc70e571/cb85ab5181f55661a6d9e1cda475ae1b197e5abd656461ef34144b9a6a2a9a59.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND hessen.de"
   },
   {
     "url": "https://hessen.de/presse/ministerium-ruft-gefluegelhalter-zur-vorsicht-auf",
@@ -5200,5 +5200,365 @@
     "snapshot_key": "sources/b27178d476b2a5d68ac5474dad9c90dbf356be010db65de68aa3f7f28c0908b2/ae89f47dfef1ede6f1a7c15936bfb576f775a0e66075f7661bbefc864da6783b.html",
     "changed": 0,
     "error": null
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/X7ThOheAjFE0",
+    "checked_at": "2026-12-11T22:29:41.168Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/1vXm8VYoGkfO",
+    "checked_at": "2026-12-11T22:29:41.219Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19181",
+    "checked_at": "2026-12-11T22:29:41.220Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.service-public.gouv.fr"
+  },
+  {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16993",
+    "checked_at": "2026-12-11T22:29:41.221Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.service-public.gouv.fr"
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
+    "checked_at": "2026-12-11T22:29:41.221Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND ec.europa.eu"
+  },
+  {
+    "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+    "checked_at": "2026-12-11T22:29:41.222Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND taxation-customs.ec.europa.eu"
+  },
+  {
+    "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+    "checked_at": "2026-12-11T22:29:41.222Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND taxation-customs.ec.europa.eu"
+  },
+  {
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
+    "checked_at": "2026-12-11T22:29:41.223Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.esma.europa.eu"
+  },
+  {
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx",
+    "checked_at": "2026-12-11T22:29:41.224Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.lamoncloa.gob.es"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+    "checked_at": "2026-12-11T22:29:41.225Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+    "checked_at": "2026-12-11T22:29:41.226Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+    "checked_at": "2026-12-11T22:29:41.226Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18602",
+    "checked_at": "2026-12-11T22:29:41.226Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.service-public.gouv.fr"
+  },
+  {
+    "url": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+    "checked_at": "2026-12-11T22:29:41.227Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.esma.europa.eu"
+  },
+  {
+    "url": "https://upload.open.rlp.de/verkuendung/430eaa43-3e46-4f69-b8d9-4b48dbaf3b03/resource/480f3932-37f7-4ff5-8a89-1bae77204dd1/download/gvbl.-nr.-46-2026_sealed.pdf",
+    "checked_at": "2026-12-11T22:29:41.227Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND upload.open.rlp.de"
+  },
+  {
+    "url": "https://upload.open.rlp.de/verkuendung/658a3f81-c571-4a40-b6ee-326d39870d0d/resource/e1be69ab-f3b4-4c73-9e91-3fbd961c7d4b/download/gvbl.-nr.-45-2026_sealed.pdf",
+    "checked_at": "2026-12-11T22:29:41.228Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND upload.open.rlp.de"
+  },
+  {
+    "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/261211_Rettungsdienstgesetz?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac",
+    "checked_at": "2026-12-11T22:29:41.228Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.schleswig-holstein.de"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+    "checked_at": "2026-12-11T22:29:41.229Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "checked_at": "2026-12-11T22:29:41.230Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+    "checked_at": "2026-12-11T22:29:41.230Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+  },
+  {
+    "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+    "checked_at": "2026-12-11T22:29:41.231Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.gov.uk"
+  },
+  {
+    "url": "https://www.senat.fr/leg/tas26-040.html",
+    "checked_at": "2026-12-11T22:29:41.231Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.senat.fr"
+  },
+  {
+    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+    "checked_at": "2026-12-11T22:29:41.232Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.inps.it"
+  },
+  {
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17778",
+    "checked_at": "2026-12-11T22:29:41.232Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.service-public.gouv.fr"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin",
+    "checked_at": "2026-12-11T22:29:41.232Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.gov.uk"
+  },
+  {
+    "url": "https://dserver.bundestag.de/btd/21/097/2109748.pdf",
+    "checked_at": "2026-12-11T22:29:41.232Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND dserver.bundestag.de"
+  },
+  {
+    "url": "https://www.bundestag.de/resource/blob/1244702/amtpr21114.pdf",
+    "checked_at": "2026-12-11T22:29:41.233Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.bundestag.de"
+  },
+  {
+    "url": "https://www.eerstekamer.nl/behandeling/20261211/brief_van_de_staatssecretaris_van_3/info",
+    "checked_at": "2026-12-11T22:29:41.233Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
+  },
+  {
+    "url": "https://www.eerstekamer.nl/behandeling/20261210/brief_van_de_staatssecretaris_van_2/info",
+    "checked_at": "2026-12-11T22:29:41.234Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
+  },
+  {
+    "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
+    "checked_at": "2026-12-11T22:29:41.234Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
+  },
+  {
+    "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency",
+    "checked_at": "2026-12-11T22:29:41.234Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
+  },
+  {
+    "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+    "checked_at": "2026-12-11T22:29:41.235Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
+  },
+  {
+    "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
+    "checked_at": "2026-12-11T22:29:41.235Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/ejH-1wsHR1fc",
+    "checked_at": "2026-12-11T22:29:41.235Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/t3b1AJLGojuQ",
+    "checked_at": "2026-12-11T22:29:41.236Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/9CgnXoLQpLBE",
+    "checked_at": "2026-12-11T22:29:41.236Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/kfoWqFad5rJ4",
+    "checked_at": "2026-12-11T22:29:41.237Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/b3ri84ntMVIF",
+    "checked_at": "2026-12-11T22:29:41.237Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.admin.ch/de/newnsb/0Q2QcWi38vV6",
+    "checked_at": "2026-12-11T22:29:41.237Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.admin.ch"
+  },
+  {
+    "url": "https://www.eerstekamer.nl/verslagdeel/20261208/pakket_belastingplan_2027_2",
+    "checked_at": "2026-12-11T22:29:41.237Z",
+    "last_success_at": null,
+    "hash": null,
+    "snapshot_key": null,
+    "changed": 0,
+    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
   }
 ]

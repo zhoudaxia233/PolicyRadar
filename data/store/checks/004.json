@@ -910,12 +910,12 @@
   },
   {
     "url": "https://www.amf-france.org/fr/actualites-publications/actualites",
-    "checked_at": "2026-11-04T20:52:30.258Z",
+    "checked_at": "2026-12-11T22:24:24.866Z",
     "last_success_at": "2026-11-04T20:52:30.258Z",
     "hash": "2f488368b6746a1a3b3dadba0754af7114b66543921b63292589874027cdb753",
     "snapshot_key": "sources/a0ac3b1d823860d24a2bb7844e5fd138aebd5110497dfd42c670155dc740de0e/2f488368b6746a1a3b3dadba0754af7114b66543921b63292589874027cdb753.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.amf-france.org"
   },
   {
     "url": "https://www.agirc-arrco.fr/storage/261014_Communique-de-presse_Revalorisation-valeur-du-point-Agirc-Arrco.pdf",
@@ -4150,12 +4150,12 @@
   },
   {
     "url": "https://taxation-customs.ec.europa.eu/news_en",
-    "checked_at": "2026-12-09T21:27:23.682Z",
+    "checked_at": "2026-12-11T22:24:24.895Z",
     "last_success_at": "2026-12-09T21:27:23.682Z",
     "hash": "b8bacd384e6a5aebf2d3e06b7b68f588aa347b9ad3f0c832a47d2efd896a645e",
     "snapshot_key": "sources/b085ff1513ef8a30bc8972d50f784b23efd62b6649adfb53d8edb9ca9fcaa332/b8bacd384e6a5aebf2d3e06b7b68f588aa347b9ad3f0c832a47d2efd896a645e.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND taxation-customs.ec.europa.eu"
   },
   {
     "url": "https://publications.europa.eu/resource/cellar/c50bce2f-76e8-11ef-bbbe-01aa75ed71a1.0006.03/DOC_1",
@@ -5032,12 +5032,12 @@
   },
   {
     "url": "https://www.esma.europa.eu/press-news/esma-news",
-    "checked_at": "2026-12-09T21:27:23.682Z",
+    "checked_at": "2026-12-11T22:24:24.895Z",
     "last_success_at": "2026-12-09T21:27:23.682Z",
     "hash": "091793ed8eea29bc3c0fb5c5683e162331fc1287ea102b237ece72f76faa03e5",
     "snapshot_key": "sources/ff7660a8a4b39083fed37c291e0e609dc2e4805f560b3acc761b1a2b876b0726/091793ed8eea29bc3c0fb5c5683e162331fc1287ea102b237ece72f76faa03e5.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.esma.europa.eu"
   },
   {
     "url": "https://publications.europa.eu/resource/cellar/36a5b97b-b879-11f1-81de-01aa75ed71a1.0006.03/DOC_1",
@@ -5689,12 +5689,12 @@
   },
   {
     "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-    "checked_at": "2026-11-21T01:02:43.545Z",
+    "checked_at": "2026-12-11T22:29:41.233Z",
     "last_success_at": "2026-11-21T01:02:43.545Z",
     "hash": "32325476cd2b6d3ae337984f7d1ab51d35bf40eb3024f78b4f878bbdbbc68460",
     "snapshot_key": "sources/e28156fd93b79e12c63d1611b81a34a878cad047b1c0a67d6c4865a5e24c6192/32325476cd2b6d3ae337984f7d1ab51d35bf40eb3024f78b4f878bbdbbc68460.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
   },
   {
     "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A06617",
@@ -8956,12 +8956,12 @@
   },
   {
     "url": "https://www.consilium.europa.eu/en/documents-publications/public-register/",
-    "checked_at": "2026-11-30T18:23:29.478Z",
+    "checked_at": "2026-12-11T22:24:24.896Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "HTTP 403"
+    "error": "getaddrinfo ENOTFOUND www.consilium.europa.eu"
   },
   {
     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23754",

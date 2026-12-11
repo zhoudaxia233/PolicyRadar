@@ -3448,5 +3448,611 @@
     "source_url": "https://thueringen.de/medienservice/medieninformationen",
     "checked_at": "2026-12-09T20:52:38.854Z",
     "data": "{\"id\":\"r20261209-th-gov\",\"sourceUrl\":\"https://thueringen.de/medienservice/medieninformationen\",\"checkedAt\":\"2026-12-09T20:52:38.854Z\",\"windowStart\":\"2026-11-30\",\"windowEnd\":\"2026-12-08\",\"status\":\"blocked\",\"pages\":[\"https://thueringen.de/medienservice/medieninformationen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":0,\"note\":\"州政府新闻页仍返回Link11验证码页，无法读取。\"}"
+  },
+  {
+    "id": "all-20261211-0",
+    "source_url": "https://www.news.admin.ch/de",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-0\",\"sourceUrl\":\"https://www.news.admin.ch/de\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.news.admin.ch/de\",\"https://www.admin.ch/de/newnsb/X7ThOheAjFE0\",\"https://www.admin.ch/de/newnsb/1vXm8VYoGkfO\",\"https://www.admin.ch/de/newnsb/ejH-1wsHR1fc\",\"https://www.admin.ch/de/newnsb/t3b1AJLGojuQ\",\"https://www.admin.ch/de/newnsb/9CgnXoLQpLBE\",\"https://www.admin.ch/de/newnsb/kfoWqFad5rJ4\",\"https://www.admin.ch/de/newnsb/b3ri84ntMVIF\",\"https://www.admin.ch/de/newnsb/0Q2QcWi38vV6\"],\"recordIds\":[\"ch-20261211-x7thoheajfe0-0\",\"ch-20261211-1vxm8vyogkfo-1\",\"ch-20261211-ejh-1wshr1fc-41\",\"ch-20261211-t3b1ajlgojuq-42\",\"ch-20261211-9cgnxolqplbe-43\",\"ch-20261211-kfowqfad5rj4-44\",\"ch-20261211-b3ri84ntmvif-45\",\"ch-20261211-0q2qcwi38vv6-46\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-1",
+    "source_url": "https://www.fedlex.admin.ch/de/oc",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-1\",\"sourceUrl\":\"https://www.fedlex.admin.ch/de/oc\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.fedlex.admin.ch/de/oc\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-2",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-2\",\"sourceUrl\":\"https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-3",
+    "source_url": "https://www.bk.admin.ch/de/volksabstimmungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-3\",\"sourceUrl\":\"https://www.bk.admin.ch/de/volksabstimmungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bk.admin.ch/de/volksabstimmungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-4",
+    "source_url": "https://www.rijksoverheid.nl/actueel/nieuws",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-4\",\"sourceUrl\":\"https://www.rijksoverheid.nl/actueel/nieuws\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.rijksoverheid.nl/actueel/nieuws\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-5",
+    "source_url": "https://zoek.officielebekendmakingen.nl/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-5\",\"sourceUrl\":\"https://zoek.officielebekendmakingen.nl/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://zoek.officielebekendmakingen.nl/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-6",
+    "source_url": "https://wetten.overheid.nl/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-6\",\"sourceUrl\":\"https://wetten.overheid.nl/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://wetten.overheid.nl/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-7",
+    "source_url": "https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-7\",\"sourceUrl\":\"https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-8",
+    "source_url": "https://www.eerstekamer.nl/wetsvoorstellen_2",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-8\",\"sourceUrl\":\"https://www.eerstekamer.nl/wetsvoorstellen_2\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.eerstekamer.nl/wetsvoorstellen_2\",\"https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027\",\"https://www.eerstekamer.nl/behandeling/20261211/brief_van_de_staatssecretaris_van_3/info\",\"https://www.eerstekamer.nl/behandeling/20261210/brief_van_de_staatssecretaris_van_2/info\",\"https://www.eerstekamer.nl/verslagdeel/20261208/pakket_belastingplan_2027_2\"],\"recordIds\":[\"nl-20261211-info-35\",\"nl-20261211-info-36\",\"nl-20261211-pakket-belastingplan-2027-2-47\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-9",
+    "source_url": "https://www.legifrance.gouv.fr/jorf/jo",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-9\",\"sourceUrl\":\"https://www.legifrance.gouv.fr/jorf/jo\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.legifrance.gouv.fr/jorf/jo\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-10",
+    "source_url": "https://www.service-public.gouv.fr/particuliers/actualites",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-10\",\"sourceUrl\":\"https://www.service-public.gouv.fr/particuliers/actualites\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.service-public.gouv.fr/particuliers/actualites\",\"https://www.service-public.gouv.fr/particuliers/actualites/A19181\",\"https://www.service-public.gouv.fr/particuliers/actualites/A16993\",\"https://www.service-public.gouv.fr/particuliers/actualites/A18602\",\"https://www.service-public.gouv.fr/particuliers/actualites/A17778\"],\"recordIds\":[\"fr-20261211-a19181-2\",\"fr-20261211-a16993-3\",\"fr-20261211-a18602-12\",\"fr-20261211-a17778-30\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-11",
+    "source_url": "https://entreprendre.service-public.gouv.fr/actualites",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-11\",\"sourceUrl\":\"https://entreprendre.service-public.gouv.fr/actualites\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://entreprendre.service-public.gouv.fr/actualites\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-12",
+    "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-12\",\"sourceUrl\":\"https://www.assemblee-nationale.fr/dyn/17/dossiers\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.assemblee-nationale.fr/dyn/17/dossiers\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-13",
+    "source_url": "https://www.senat.fr/dossiers-legislatifs/lois-promulguees.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-13\",\"sourceUrl\":\"https://www.senat.fr/dossiers-legislatifs/lois-promulguees.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.senat.fr/dossiers-legislatifs/lois-promulguees.html\",\"https://www.senat.fr/leg/tas26-040.html\"],\"recordIds\":[\"fr-20261211-tas26-040-html-28\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-14",
+    "source_url": "https://www.amf-france.org/fr/actualites-publications/actualites",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-14\",\"sourceUrl\":\"https://www.amf-france.org/fr/actualites-publications/actualites\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.amf-france.org/fr/actualites-publications/actualites\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-15",
+    "source_url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-15\",\"sourceUrl\":\"https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-16",
+    "source_url": "https://www.recht.bund.de/de/home/home_node.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-16\",\"sourceUrl\":\"https://www.recht.bund.de/de/home/home_node.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.recht.bund.de/de/home/home_node.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-17",
+    "source_url": "https://recht.nrw.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-17\",\"sourceUrl\":\"https://recht.nrw.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://recht.nrw.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-18",
+    "source_url": "https://verkuendung.rlp.de/de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-18\",\"sourceUrl\":\"https://verkuendung.rlp.de/de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://verkuendung.rlp.de/de/\",\"https://upload.open.rlp.de/verkuendung/043c90b0-6956-403d-8f48-5687bc2319b4/resource/664cf39b-1291-4258-a3e3-84f1b0fa87a8/download/gvbl.-nr.-44-2026_sealed.pdf\",\"https://upload.open.rlp.de/verkuendung/064d4e99-e6db-4974-8afe-32cfb606b4ca/resource/34bb1f00-904b-4268-974a-efdfbb37ba94/download/gvbl.-nr.-43-2026_sealed.pdf\",\"https://upload.open.rlp.de/verkuendung/430eaa43-3e46-4f69-b8d9-4b48dbaf3b03/resource/480f3932-37f7-4ff5-8a89-1bae77204dd1/download/gvbl.-nr.-46-2026_sealed.pdf\",\"https://upload.open.rlp.de/verkuendung/658a3f81-c571-4a40-b6ee-326d39870d0d/resource/e1be69ab-f3b4-4c73-9e91-3fbd961c7d4b/download/gvbl.-nr.-45-2026_sealed.pdf\"],\"recordIds\":[\"de-rp-20261211-gvbl-nr-46-2026-sealed-pdf-14\",\"de-rp-20261211-gvbl-nr-45-2026-sealed-pdf-15\"],\"excluded\":[{\"url\":\"https://upload.open.rlp.de/verkuendung/043c90b0-6956-403d-8f48-5687bc2319b4/resource/664cf39b-1291-4258-a3e3-84f1b0fa87a8/download/gvbl.-nr.-44-2026_sealed.pdf\",\"reason\":\"同一文件此前已收录，记录编号见复核清单。 rp-2026-gvbl-44\"},{\"url\":\"https://upload.open.rlp.de/verkuendung/064d4e99-e6db-4974-8afe-32cfb606b4ca/resource/34bb1f00-904b-4268-974a-efdfbb37ba94/download/gvbl.-nr.-43-2026_sealed.pdf\",\"reason\":\"同一文件此前已收录，记录编号见复核清单。 rp-2026-gvbl-43\"}],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-19",
+    "source_url": "https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-19\",\"sourceUrl\":\"https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-20",
+    "source_url": "https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-20\",\"sourceUrl\":\"https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-21",
+    "source_url": "https://verkuendung.hessen.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-21\",\"sourceUrl\":\"https://verkuendung.hessen.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://verkuendung.hessen.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-22",
+    "source_url": "https://www.verkuendung-bayern.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-22\",\"sourceUrl\":\"https://www.verkuendung-bayern.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.verkuendung-bayern.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-23",
+    "source_url": "https://verkuendungsportal.schleswig-holstein.de/home",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-23\",\"sourceUrl\":\"https://verkuendungsportal.schleswig-holstein.de/home\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://verkuendungsportal.schleswig-holstein.de/home\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-24",
+    "source_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/veroeffentlichungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-24\",\"sourceUrl\":\"https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/veroeffentlichungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/veroeffentlichungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-25",
+    "source_url": "https://www.gesetzblatt.bremen.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-25\",\"sourceUrl\":\"https://www.gesetzblatt.bremen.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.gesetzblatt.bremen.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-26",
+    "source_url": "https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-26\",\"sourceUrl\":\"https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-27",
+    "source_url": "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-27\",\"sourceUrl\":\"https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-28",
+    "source_url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-28\",\"sourceUrl\":\"https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-29",
+    "source_url": "https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2026",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-29\",\"sourceUrl\":\"https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2026\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2026\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-30",
+    "source_url": "https://www.medienservice.sachsen.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-30\",\"sourceUrl\":\"https://www.medienservice.sachsen.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.medienservice.sachsen.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-31",
+    "source_url": "https://www.revosax.sachsen.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-31\",\"sourceUrl\":\"https://www.revosax.sachsen.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.revosax.sachsen.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-32",
+    "source_url": "https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-32\",\"sourceUrl\":\"https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-33",
+    "source_url": "https://www.landtag.sachsen-anhalt.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-33\",\"sourceUrl\":\"https://www.landtag.sachsen-anhalt.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag.sachsen-anhalt.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-34",
+    "source_url": "https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-34\",\"sourceUrl\":\"https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-35",
+    "source_url": "https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-35\",\"sourceUrl\":\"https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-36",
+    "source_url": "https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-36\",\"sourceUrl\":\"https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-37",
+    "source_url": "https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-37\",\"sourceUrl\":\"https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen\",\"https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/261211_Rettungsdienstgesetz?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac\"],\"recordIds\":[\"de-sh-20261211-261211-rettungsdienstgesetz-18\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-38",
+    "source_url": "https://www.hamburgische-buergerschaft.de/recherche-info/protokolle",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-38\",\"sourceUrl\":\"https://www.hamburgische-buergerschaft.de/recherche-info/protokolle\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.hamburgische-buergerschaft.de/recherche-info/protokolle\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-39",
+    "source_url": "https://www.hamburg.de/politik-und-verwaltung/senat/presseservice-des-senats/pressemeldungen-des-senats",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-39\",\"sourceUrl\":\"https://www.hamburg.de/politik-und-verwaltung/senat/presseservice-des-senats/pressemeldungen-des-senats\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.hamburg.de/politik-und-verwaltung/senat/presseservice-des-senats/pressemeldungen-des-senats\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-40",
+    "source_url": "https://www.bremische-buergerschaft.de/index.php?id=480",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-40\",\"sourceUrl\":\"https://www.bremische-buergerschaft.de/index.php?id=480\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.bremische-buergerschaft.de/index.php?id=480\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-41",
+    "source_url": "https://www.senatspressestelle.bremen.de/pressemitteilungen-1464",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-41\",\"sourceUrl\":\"https://www.senatspressestelle.bremen.de/pressemitteilungen-1464\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.senatspressestelle.bremen.de/pressemitteilungen-1464\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-42",
+    "source_url": "https://www.landtag-niedersachsen.de/dokumentensuche/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-42\",\"sourceUrl\":\"https://www.landtag-niedersachsen.de/dokumentensuche/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag-niedersachsen.de/dokumentensuche/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-43",
+    "source_url": "https://www.niedersachsen.de/startseite/service/presse/presseinformationen/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-43\",\"sourceUrl\":\"https://www.niedersachsen.de/startseite/service/presse/presseinformationen/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.niedersachsen.de/startseite/service/presse/presseinformationen/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-44",
+    "source_url": "https://www.landtag-mv.de/plenum-und-ausschuesse/plenum/vergangene-plenarsitzungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-44\",\"sourceUrl\":\"https://www.landtag-mv.de/plenum-und-ausschuesse/plenum/vergangene-plenarsitzungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag-mv.de/plenum-und-ausschuesse/plenum/vergangene-plenarsitzungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-45",
+    "source_url": "https://www.regierung-mv.de/Aktuell/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-45\",\"sourceUrl\":\"https://www.regierung-mv.de/Aktuell/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.regierung-mv.de/Aktuell/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-46",
+    "source_url": "https://pardok.parlament-berlin.de/portala/start.tt.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-46\",\"sourceUrl\":\"https://pardok.parlament-berlin.de/portala/start.tt.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://pardok.parlament-berlin.de/portala/start.tt.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-47",
+    "source_url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-47\",\"sourceUrl\":\"https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-48",
+    "source_url": "https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-48\",\"sourceUrl\":\"https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-49",
+    "source_url": "https://landesregierung-brandenburg.de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-49\",\"sourceUrl\":\"https://landesregierung-brandenburg.de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://landesregierung-brandenburg.de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-50",
+    "source_url": "https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-50\",\"sourceUrl\":\"https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-51",
+    "source_url": "https://www.medienservice.sachsen.de/medien/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-51\",\"sourceUrl\":\"https://www.medienservice.sachsen.de/medien/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.medienservice.sachsen.de/medien/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-52",
+    "source_url": "https://www.landtag.sachsen-anhalt.de/archiv",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-52\",\"sourceUrl\":\"https://www.landtag.sachsen-anhalt.de/archiv\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag.sachsen-anhalt.de/archiv\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-53",
+    "source_url": "https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-53\",\"sourceUrl\":\"https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-54",
+    "source_url": "https://www.thueringer-landtag.de/plenum/protokolle/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-54\",\"sourceUrl\":\"https://www.thueringer-landtag.de/plenum/protokolle/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.thueringer-landtag.de/plenum/protokolle/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-55",
+    "source_url": "https://thueringen.de/medienservice/medieninformationen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-55\",\"sourceUrl\":\"https://thueringen.de/medienservice/medieninformationen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://thueringen.de/medienservice/medieninformationen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-56",
+    "source_url": "https://www.landtag.nrw.de/cms/render/live/de/sites/landtag-r20/home/dokumente/dokumentensuche/ubersichtsseite-reden--protoko-1/protokolle-18-wahlperiode-2022-2.html?ausschuss=Plenum",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-56\",\"sourceUrl\":\"https://www.landtag.nrw.de/cms/render/live/de/sites/landtag-r20/home/dokumente/dokumentensuche/ubersichtsseite-reden--protoko-1/protokolle-18-wahlperiode-2022-2.html?ausschuss=Plenum\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag.nrw.de/cms/render/live/de/sites/landtag-r20/home/dokumente/dokumentensuche/ubersichtsseite-reden--protoko-1/protokolle-18-wahlperiode-2022-2.html?ausschuss=Plenum\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-57",
+    "source_url": "https://www.land.nrw/pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-57\",\"sourceUrl\":\"https://www.land.nrw/pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.land.nrw/pressemitteilungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-58",
+    "source_url": "https://opal.rlp.de/portal/dokumente.tt.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-58\",\"sourceUrl\":\"https://opal.rlp.de/portal/dokumente.tt.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://opal.rlp.de/portal/dokumente.tt.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-59",
+    "source_url": "https://www.rlp.de/service/pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-59\",\"sourceUrl\":\"https://www.rlp.de/service/pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.rlp.de/service/pressemitteilungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-60",
+    "source_url": "https://www.landtag-saar.de/aktuelles/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-60\",\"sourceUrl\":\"https://www.landtag-saar.de/aktuelles/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag-saar.de/aktuelles/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-61",
+    "source_url": "https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-61\",\"sourceUrl\":\"https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-62",
+    "source_url": "https://www.landtag-bw.de/de/aktuelles/beschluesse",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-62\",\"sourceUrl\":\"https://www.landtag-bw.de/de/aktuelles/beschluesse\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.landtag-bw.de/de/aktuelles/beschluesse\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-63",
+    "source_url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-63\",\"sourceUrl\":\"https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-64",
+    "source_url": "https://starweb.hessen.de/portal/browse.tt.html?action=link&searchgeneric1-parsed=%28WP%3D21+AND+SGEBES%3DANNAHME%29+NOT+NOWEB%3DX&type=generic1",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-64\",\"sourceUrl\":\"https://starweb.hessen.de/portal/browse.tt.html?action=link&searchgeneric1-parsed=%28WP%3D21+AND+SGEBES%3DANNAHME%29+NOT+NOWEB%3DX&type=generic1\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://starweb.hessen.de/portal/browse.tt.html?action=link&searchgeneric1-parsed=%28WP%3D21+AND+SGEBES%3DANNAHME%29+NOT+NOWEB%3DX&type=generic1\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-65",
+    "source_url": "https://hessen.de/presse",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-65\",\"sourceUrl\":\"https://hessen.de/presse\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://hessen.de/presse\",\"https://hessen.de/presse/haushalt-2027-verabschiedet\",\"https://hessen.de/presse/land-staerkt-mit-gesetzesnovelle-hochwertige-ausbildung-junger-lehrkraefte\"],\"recordIds\":[],\"excluded\":[{\"url\":\"https://hessen.de/presse/haushalt-2027-verabschiedet\",\"reason\":\"同一文件此前已收录，记录编号见复核清单。 he-20261209-haushalt-2027-beschlossen\"},{\"url\":\"https://hessen.de/presse/land-staerkt-mit-gesetzesnovelle-hochwertige-ausbildung-junger-lehrkraefte\",\"reason\":\"同一文件此前已收录，记录编号见复核清单。 he-20261209-lehrkraeftebildungsgesetz-novelle\"}],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-66",
+    "source_url": "https://www.bayern.landtag.de/parlament/dokumente/drucksachen/?anzahl_treffer=20&beschluss=zustimmung&dknr=&dlh=BeschlosseneGesetze19&dokumentenart=Drucksache&dokumentenart=Drucksache&erfassungsdatum%5Bend%5D=&erfassungsdatum%5Bstart%5D=&ist_basisdokument=off&q=&sort=date&suchverhalten=AND&suchvorgangsart%5B%5D=Gesetze%5C%5CGesetzentwurf&suchvorgangsart%5B%5D=Gesetze%5C%5CHaushaltsgesetz,+Nachtragshaushaltsgesetz&wahlperiodeid%5B%5D=19",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-66\",\"sourceUrl\":\"https://www.bayern.landtag.de/parlament/dokumente/drucksachen/?anzahl_treffer=20&beschluss=zustimmung&dknr=&dlh=BeschlosseneGesetze19&dokumentenart=Drucksache&dokumentenart=Drucksache&erfassungsdatum%5Bend%5D=&erfassungsdatum%5Bstart%5D=&ist_basisdokument=off&q=&sort=date&suchverhalten=AND&suchvorgangsart%5B%5D=Gesetze%5C%5CGesetzentwurf&suchvorgangsart%5B%5D=Gesetze%5C%5CHaushaltsgesetz,+Nachtragshaushaltsgesetz&wahlperiodeid%5B%5D=19\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bayern.landtag.de/parlament/dokumente/drucksachen/?anzahl_treffer=20&beschluss=zustimmung&dknr=&dlh=BeschlosseneGesetze19&dokumentenart=Drucksache&dokumentenart=Drucksache&erfassungsdatum%5Bend%5D=&erfassungsdatum%5Bstart%5D=&ist_basisdokument=off&q=&sort=date&suchverhalten=AND&suchvorgangsart%5B%5D=Gesetze%5C%5CGesetzentwurf&suchvorgangsart%5B%5D=Gesetze%5C%5CHaushaltsgesetz,+Nachtragshaushaltsgesetz&wahlperiodeid%5B%5D=19\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-67",
+    "source_url": "https://www.bayern.de/presse/pressemitteilungen/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-67\",\"sourceUrl\":\"https://www.bayern.de/presse/pressemitteilungen/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bayern.de/presse/pressemitteilungen/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-68",
+    "source_url": "https://www.bundestag.de/dokumente/parlamentsdokumentation",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-68\",\"sourceUrl\":\"https://www.bundestag.de/dokumente/parlamentsdokumentation\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bundestag.de/dokumente/parlamentsdokumentation\",\"https://dserver.bundestag.de/btd/21/097/2109748.pdf\",\"https://www.bundestag.de/resource/blob/1244702/amtpr21114.pdf\"],\"recordIds\":[\"de-20261211-2109748-pdf-32\",\"de-20261211-amtpr21114-pdf-33\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-69",
+    "source_url": "https://www.bundestag.de/dokumente/textarchiv",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-69\",\"sourceUrl\":\"https://www.bundestag.de/dokumente/textarchiv\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bundestag.de/dokumente/textarchiv\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-70",
+    "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-70\",\"sourceUrl\":\"https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-71",
+    "source_url": "https://www.bundesrat.de/DE/plenum/plenum-node.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-71\",\"sourceUrl\":\"https://www.bundesrat.de/DE/plenum/plenum-node.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.bundesrat.de/DE/plenum/plenum-node.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-72",
+    "source_url": "https://mil.brandenburg.de/mil/de/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-72\",\"sourceUrl\":\"https://mil.brandenburg.de/mil/de/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://mil.brandenburg.de/mil/de/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-73",
+    "source_url": "https://www.governo.it/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-73\",\"sourceUrl\":\"https://www.governo.it/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.governo.it/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-74",
+    "source_url": "https://www.gazzettaufficiale.it/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-74\",\"sourceUrl\":\"https://www.gazzettaufficiale.it/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.gazzettaufficiale.it/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-75",
+    "source_url": "https://www.normattiva.it/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-75\",\"sourceUrl\":\"https://www.normattiva.it/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.normattiva.it/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-76",
+    "source_url": "https://www.camera.it/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-76\",\"sourceUrl\":\"https://www.camera.it/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.camera.it/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-77",
+    "source_url": "https://www.senato.it/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-77\",\"sourceUrl\":\"https://www.senato.it/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.senato.it/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-78",
+    "source_url": "https://www.inps.it/it/it/inps-comunica/notizie.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-78\",\"sourceUrl\":\"https://www.inps.it/it/it/inps-comunica/notizie.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.inps.it/it/it/inps-comunica/notizie.html\",\"https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html\"],\"recordIds\":[\"it-20261211-dettaglio-news-page-news-2026-12-date-e-scadenze--29\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-79",
+    "source_url": "https://eur-lex.europa.eu/collection/eu-law/legal-acts/recent.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-79\",\"sourceUrl\":\"https://eur-lex.europa.eu/collection/eu-law/legal-acts/recent.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://eur-lex.europa.eu/collection/eu-law/legal-acts/recent.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-80",
+    "source_url": "https://eur-lex.europa.eu/oj/direct-access.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-80\",\"sourceUrl\":\"https://eur-lex.europa.eu/oj/direct-access.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://eur-lex.europa.eu/oj/direct-access.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-81",
+    "source_url": "https://oeil.europarl.europa.eu/oeil/en",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-81\",\"sourceUrl\":\"https://oeil.europarl.europa.eu/oeil/en\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://oeil.europarl.europa.eu/oeil/en\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-82",
+    "source_url": "https://commission.europa.eu/law/law-making-process_en",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-82\",\"sourceUrl\":\"https://commission.europa.eu/law/law-making-process_en\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://commission.europa.eu/law/law-making-process_en\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-83",
+    "source_url": "https://www.esma.europa.eu/press-news/esma-news",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-83\",\"sourceUrl\":\"https://www.esma.europa.eu/press-news/esma-news\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.esma.europa.eu/press-news/esma-news\",\"https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement\",\"https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting\"],\"recordIds\":[\"eu-20261211-esma-seeks-market-input-assess-effectiveness-acti-7\",\"eu-20261211-esma-identifies-areas-improvement-intangible-asse-13\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-84",
+    "source_url": "https://taxation-customs.ec.europa.eu/news_en",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-84\",\"sourceUrl\":\"https://taxation-customs.ec.europa.eu/news_en\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://taxation-customs.ec.europa.eu/news_en\",\"https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805\",\"https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en\",\"https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en\"],\"recordIds\":[\"eu-20261211-ip-26-2805-4\",\"eu-20261211-commission-welcomes-council-agreement-recast-dire-5\",\"eu-20261211-norway-and-iceland-sign-agreement-join-cbam-commo-6\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-85",
+    "source_url": "https://www.consilium.europa.eu/en/documents-publications/public-register/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-85\",\"sourceUrl\":\"https://www.consilium.europa.eu/en/documents-publications/public-register/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.consilium.europa.eu/en/documents-publications/public-register/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-86",
+    "source_url": "https://www.gov.uk/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-86\",\"sourceUrl\":\"https://www.gov.uk/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.gov.uk/\",\"https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer\",\"https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin\"],\"recordIds\":[\"gb-20261211-chancellor-ends-decades-long-injustice-for-former-25\",\"gb-20261211-december-2026-issue-of-the-employer-bulletin-31\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-87",
+    "source_url": "https://bills.parliament.uk/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-87\",\"sourceUrl\":\"https://bills.parliament.uk/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://bills.parliament.uk/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-88",
+    "source_url": "https://www.legislation.gov.uk/new",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-88\",\"sourceUrl\":\"https://www.legislation.gov.uk/new\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.legislation.gov.uk/new\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-89",
+    "source_url": "https://www.boe.es/diario_boe/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-89\",\"sourceUrl\":\"https://www.boe.es/diario_boe/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.boe.es/diario_boe/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-90",
+    "source_url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/index.aspx",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-90\",\"sourceUrl\":\"https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/index.aspx\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/index.aspx\",\"https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx\"],\"recordIds\":[\"es-20261211-20261209-referencia-rueda-de-prensa-ministros-asp-8\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-91",
+    "source_url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-91\",\"sourceUrl\":\"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-92",
+    "source_url": "https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-92\",\"sourceUrl\":\"https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-93",
+    "source_url": "https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-93\",\"sourceUrl\":\"https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-12-04\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-94",
+    "source_url": "https://www.whitehouse.gov/presidential-actions/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-94\",\"sourceUrl\":\"https://www.whitehouse.gov/presidential-actions/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.whitehouse.gov/presidential-actions/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/\",\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/\"],\"recordIds\":[\"us-20261211-providing-for-the-closing-of-executive-department-9\",\"us-20261211-protecting-americans-from-foreign-extremism-10\",\"us-20261211-establishing-the-national-compact-to-defeat-viole-11\",\"us-20261211-presidential-permit-authorizing-the-general-servi-21\",\"us-20261211-national-security-presidential-memorandum-nspm-19-22\",\"us-20261211-providing-an-order-of-succession-within-the-depar-23\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-95",
+    "source_url": "https://www.congress.gov/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-95\",\"sourceUrl\":\"https://www.congress.gov/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.congress.gov/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-96",
+    "source_url": "https://www.govinfo.gov/app/collection/PLAW/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-96\",\"sourceUrl\":\"https://www.govinfo.gov/app/collection/PLAW/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.govinfo.gov/app/collection/PLAW/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-97",
+    "source_url": "https://www.govinfo.gov/app/collection/FR",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-97\",\"sourceUrl\":\"https://www.govinfo.gov/app/collection/FR\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://www.govinfo.gov/app/collection/FR\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-98",
+    "source_url": "https://uscode.house.gov/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-98\",\"sourceUrl\":\"https://uscode.house.gov/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"blocked\",\"pages\":[\"https://uscode.house.gov/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"原件下载失败，网页检索也未取得可用目录。\"}"
+  },
+  {
+    "id": "all-20261211-99",
+    "source_url": "https://www.ecfr.gov/",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-99\",\"sourceUrl\":\"https://www.ecfr.gov/\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.ecfr.gov/\"],\"recordIds\":[],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
+  },
+  {
+    "id": "all-20261211-100",
+    "source_url": "https://www.irs.gov/newsroom",
+    "checked_at": "2026-12-11T22:30:34.747Z",
+    "data": "{\"id\":\"all-20261211-100\",\"sourceUrl\":\"https://www.irs.gov/newsroom\",\"checkedAt\":\"2026-12-11T22:30:34.747Z\",\"windowStart\":\"2026-11-21\",\"windowEnd\":\"2026-12-11\",\"status\":\"partial\",\"pages\":[\"https://www.irs.gov/newsroom\",\"https://www.irs.gov/newsroom/news-releases-for-current-month\",\"https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors\",\"https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency\",\"https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027\",\"https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit\"],\"recordIds\":[\"us-20261211-irs-reminder-taxpayers-can-correct-digital-asset--37\",\"us-20261211-irs-updates-the-form-exempt-organizations-use-to--38\",\"us-20261211-irs-reminder-savers-match-begins-in-2027-39\",\"us-20261211-irs-announces-new-resources-for-the-federal-schol-40\"],\"excluded\":[],\"allPagesChecked\":false,\"totalListed\":null,\"note\":\"仅核对了部分网页，原件下载失败，未核清全部日期和条目。\"}"
   }
 ]

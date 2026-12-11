@@ -2107,7 +2107,7 @@
         "美国教育捐款税收抵免：临时规章与拟议细则",
         "US scholarship donation tax credit: temporary and proposed rules"
       ],
-      "basis": "IRS release IR-2026-117 explicitly links the temporary and proposed rules implementing IRC section 25F. Federal Register documents 2026-20264 (TD 10057) and 2026-20277 (REG-117199-25) cross-reference the companion rules. The adopted temporary instrument and pending proposal retain separate stages; Public Law 119-21 as a whole is not grouped into this narrow matter.",
+      "basis": "IRS release IR-2026-117 explicitly links the temporary and proposed rules implementing IRC section 25F. Federal Register documents 2026-20264 (TD 10057) and 2026-20277 (REG-117199-25) cross-reference the companion rules. The adopted temporary instrument and pending proposal retain separate stages; Public Law 119-21 as a whole is not grouped into this narrow matter. IR-2026-147 announces the organisation portal for the same federal scholarship credit.",
       "documents": [
         {
           "region": "US",
@@ -2121,6 +2121,11 @@
         {
           "region": "US",
           "officialId": "REG-117199-25"
+        },
+        {
+          "region": "US",
+          "officialId": "IR-2026-147",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ]
     },
@@ -4560,7 +4565,7 @@
         "住宅燃气月度参考价",
         "Monthly residential gas benchmarks"
       ],
-      "basis": "Service Public A17956 explicitly cites the 10 September CRE announcement for the same October benchmark and bill estimate. This is not a separate tariff law. The rolling A17956 page now reports November and explicitly cites the 12 October CRE release. October and November observations remain separately archived; grouping does not impose a uniform tariff. The same page’s update of 10 November reports the December benchmark and is kept as a separate record.",
+      "basis": "Service Public A17956 explicitly cites the 10 September CRE announcement for the same October benchmark and bill estimate. This is not a separate tariff law. The rolling A17956 page now reports November and explicitly cites the 12 October CRE release. October and November observations remain separately archived; grouping does not impose a uniform tariff. The same page’s update of 10 November reports the December benchmark and is kept as a separate record. A19181 compares the January CRE benchmark directly with the December benchmark.",
       "appliesFromExport": "2026-10-11T01:08:18.429Z",
       "documents": [
         {
@@ -4576,6 +4581,11 @@
           "url": "https://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-66-ttc-au-1er-novembre-2026.html",
           "title": "Le prix repère de vente de gaz augmente de 6,6 % TTC au 1er novembre 2026",
           "appliesFromExport": "2026-10-13T11:39:02.686Z"
+        },
+        {
+          "region": "FR",
+          "officialId": "Service Public A19181",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ]
     },
@@ -5559,7 +5569,7 @@
         "荷兰2027年税收方案",
         "Dutch Tax Plan 2027"
       ],
-      "basis": "The government’s Tax Plan 2027 announcement lists the reduction of the transfer tax rate for non-owner-occupiers from 8% to 7% as part of the Tax Plan 2027 package (bill 37022). The transfer-tax explanation keeps its own identity.",
+      "basis": "The government’s Tax Plan 2027 announcement lists the reduction of the transfer tax rate for non-owner-occupiers from 8% to 7% as part of the Tax Plan 2027 package (bill 37022). The transfer-tax explanation keeps its own identity. The 8 December package debate lists 37022 explicitly. Letter C addresses the consequences of rejection of this bill.",
       "documents": [
         {
           "region": "NL",
@@ -5568,6 +5578,16 @@
         {
           "region": "NL",
           "officialId": "Belastingplan 2027 – overdrachtsbelasting"
+        },
+        {
+          "region": "NL",
+          "officialId": "EK 37.022, C",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "NL",
+          "officialId": "Verslag EK 2026/2027, nr. 14, item 13",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ],
       "appliesFromExport": "2026-10-20T21:02:08.810Z"
@@ -6519,7 +6539,7 @@
         "荷兰box 3实际收益法及其修订法案",
         "Dutch box 3 actual-return act and its amending bill"
       ],
-      "basis": "The amending bill 37053 states in Article I that it amends the Wet werkelijk rendement box 3 bill (Kamerstukken 36748) if enacted; the 30 September letter EK 37.020 / 36.748 B announced this amending bill.",
+      "basis": "The amending bill 37053 states in Article I that it amends the Wet werkelijk rendement box 3 bill (Kamerstukken 36748) if enacted; the 30 September letter EK 37.020 / 36.748 B announced this amending bill. Senate letter H concerns the budget estimates for 37.053, and the November correspondence addresses consideration of 37.053 and 36.748.",
       "documents": [
         {
           "region": "NL",
@@ -6528,6 +6548,16 @@
         {
           "region": "NL",
           "officialId": "Kamerstuk 37053"
+        },
+        {
+          "region": "NL",
+          "officialId": "EK 37.053/36.748, B",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "NL",
+          "officialId": "EK 37.053 / 37.022, H",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ],
       "explanations": [
@@ -6936,7 +6966,7 @@
         "德国父母津贴和孕产保护改革",
         "Germany: parental allowance and maternity protection reform"
       ],
-      "basis": "The federal government page of 13 November announces the cabinet decision that the explanation covers.",
+      "basis": "The federal government page of 13 November announces the cabinet decision that the explanation covers. BR 675/26 and BT 21/9748 are the government parental allowance and maternity protection bill. The cover letter in 21/9748 records referral to the Bundesrat.",
       "explanations": [
         "de-elterngeld-reform-2027"
       ],
@@ -6946,6 +6976,16 @@
           "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinett-reform-elterngeld-2460372",
           "title": "Elterngeld und Mutterschutz werden reformiert",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 675/26",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/9748",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -6994,7 +7034,7 @@
         "法国2027年财政法案",
         "France: 2027 finance bill"
       ],
-      "basis": "Adopted text No. 362 records the National Assembly’s first-reading rejection of finance bill No. 3210, the bill both explanations cover; the crypto amendments were committee amendments to that bill.",
+      "basis": "Adopted text No. 362 records the National Assembly’s first-reading rejection of finance bill No. 3210, the bill both explanations cover; the crypto amendments were committee amendments to that bill. Senate bill 155 and Senate text 40 are successive first-reading records of the 2027 finance bill.",
       "explanations": [
         "fr-finance-bill-2027",
         "fr-plf2027-crypto-tax-amendments"
@@ -7004,6 +7044,16 @@
           "region": "FR",
           "officialId": "T.A. n° 362",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "FR",
+          "officialId": "Sénat, texte n° 155 (2026-2027)",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "FR",
+          "officialId": "Sénat, texte n° 40 (2026-2027)",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -8094,6 +8144,50 @@
           "appliesFromExport": "2026-12-09T21:38:05.000Z"
         }
       ]
+    },
+    {
+      "id": "de-organ-donation-opt-out-2026",
+      "title": [
+        "德国器官捐献同意规则",
+        "German organ donation consent rules"
+      ],
+      "basis": "The preview and item 3 of the 9 December minutes cover the same opt-out vote. The minutes distinguish 21/7570, 21/8050 and 21/2738.",
+      "documents": [
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+          "title": "Abstimmung über Widerspruchslösung bei der Organspende",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT Amtliches Protokoll 21/114",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        }
+      ],
+      "appliesFromExport": "2026-12-11T22:30:34.747Z"
+    },
+    {
+      "id": "eu-cbam-eea-extension-2026",
+      "title": [
+        "碳边境调节机制扩展到挪威和冰岛",
+        "Extension of CBAM to Norway and Iceland"
+      ],
+      "basis": "The platform agreement expressly follows EEA Joint Committee Decision 283/2026 extending CBAM to Norway and Iceland.",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "EEA Joint Committee Decision No 283/2026",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "EU",
+          "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+          "title": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+          "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        }
+      ],
+      "appliesFromExport": "2026-12-11T22:30:34.747Z"
     }
   ]
 }

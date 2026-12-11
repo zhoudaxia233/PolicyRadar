@@ -7669,21 +7669,21 @@
   },
   {
     "url": "https://www.boe.es/diario_boe/",
-    "checked_at": "2026-10-07T20:24:55.813Z",
+    "checked_at": "2026-12-11T22:24:24.897Z",
     "last_success_at": "2026-10-07T20:24:55.813Z",
     "hash": "e4caf643062be78d8361a1050905a517ad1cbbd8ee188b436f4890e35f05c38b",
     "snapshot_key": "sources/33bb2553562d6e92a905d48b49ee662aab192d38787dc06e962243c99d31e4db/e4caf643062be78d8361a1050905a517ad1cbbd8ee188b436f4890e35f05c38b.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.boe.es"
   },
   {
     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/index.aspx",
-    "checked_at": "2026-11-20T23:00:23.893Z",
+    "checked_at": "2026-12-11T22:24:24.898Z",
     "last_success_at": "2026-11-20T23:00:23.893Z",
     "hash": "830227c71a24225ea9403b752f6f935846e93d32a3eab5aef15147f03d2338b1",
     "snapshot_key": "sources/a0d4da36be73f0400344284354a5fc6d15a77bb37e02b9e78f6b796aedd7bf4b/830227c71a24225ea9403b752f6f935846e93d32a3eab5aef15147f03d2338b1.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.lamoncloa.gob.es"
   },
   {
     "url": "https://www.juntadeandalucia.es/",
@@ -8047,21 +8047,21 @@
   },
   {
     "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html",
-    "checked_at": "2026-12-09T20:49:27.283Z",
+    "checked_at": "2026-12-11T22:24:24.898Z",
     "last_success_at": "2026-12-09T20:49:27.283Z",
     "hash": "935649b1d2e61c8d4bbbc02ed40f3211ce0ed56b83abd95156cf85a370dc4410",
     "snapshot_key": "sources/9fe089a39ec28857b7f310a09678c612ad9b5e5f605a6e4c8ceb1ffb288996de/935649b1d2e61c8d4bbbc02ed40f3211ce0ed56b83abd95156cf85a370dc4410.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.bmas.de"
   },
   {
     "url": "https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen",
-    "checked_at": "2026-12-09T20:49:27.284Z",
+    "checked_at": "2026-12-11T22:24:24.899Z",
     "last_success_at": "2026-12-09T20:49:27.284Z",
     "hash": "f5d5763157edd9c96f3a202b0af4215cd8a8da7a7f0070e3ed976f8a70be1f3e",
     "snapshot_key": "sources/874787f99ff764ffae37bd1ce2b68834eb5e8081d151faf30a782a492957e9a7/f5d5763157edd9c96f3a202b0af4215cd8a8da7a7f0070e3ed976f8a70be1f3e.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.bundesgesundheitsministerium.de"
   },
   {
     "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/digitalisierung-der-arbeits-und-sozialverwaltung-roadmap-naechste-schritte.html",
@@ -8317,12 +8317,12 @@
   },
   {
     "url": "https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html",
-    "checked_at": "2026-12-09T20:49:27.284Z",
+    "checked_at": "2026-12-11T22:24:24.899Z",
     "last_success_at": "2026-12-09T20:49:27.284Z",
     "hash": "125a0c1dafd4fe9a924a1173ac3e656cbc7480ea41894c65c9751cce6bac24ec",
     "snapshot_key": "sources/b7d13914484f607c0c0c4d895967a86cf26e17d8d572a76c6a5635f256cf81d8/125a0c1dafd4fe9a924a1173ac3e656cbc7480ea41894c65c9751cce6bac24ec.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.bundesfinanzministerium.de"
   },
   {
     "url": "https://commission.europa.eu/news-and-media_en",

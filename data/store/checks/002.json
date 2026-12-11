@@ -2062,57 +2062,57 @@
   },
   {
     "url": "https://www.whitehouse.gov/presidential-actions/",
-    "checked_at": "2026-11-04T20:52:30.257Z",
+    "checked_at": "2026-12-11T22:24:24.900Z",
     "last_success_at": "2026-11-04T20:52:30.257Z",
     "hash": "03fad26fe6a6d13d89f3e039b5a5ff28acc13c53a7dcb98e4aec7da64f3e1c7e",
     "snapshot_key": "sources/b38aed7750e779a712fab1dd0e26ef0443ab246453a324c19099ddc1e63792d0/03fad26fe6a6d13d89f3e039b5a5ff28acc13c53a7dcb98e4aec7da64f3e1c7e.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
   },
   {
     "url": "https://www.congress.gov/",
-    "checked_at": "2026-10-08T20:47:43.824Z",
+    "checked_at": "2026-12-11T22:24:24.900Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "HTTP Error 403: Forbidden"
+    "error": "getaddrinfo ENOTFOUND www.congress.gov"
   },
   {
     "url": "https://www.govinfo.gov/app/collection/PLAW/",
-    "checked_at": "2026-10-08T20:47:43.824Z",
+    "checked_at": "2026-12-11T22:24:24.900Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "Access challenge, maintenance page or client-rendered shell; no substantive source text."
+    "error": "getaddrinfo ENOTFOUND www.govinfo.gov"
   },
   {
     "url": "https://www.govinfo.gov/app/collection/FR",
-    "checked_at": "2026-10-08T20:47:43.824Z",
+    "checked_at": "2026-12-11T22:24:24.901Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "Access challenge, maintenance page or client-rendered shell; no substantive source text."
+    "error": "getaddrinfo ENOTFOUND www.govinfo.gov"
   },
   {
     "url": "https://uscode.house.gov/",
-    "checked_at": "2026-10-08T20:47:43.824Z",
+    "checked_at": "2026-12-11T22:24:24.901Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "Access challenge, maintenance page or client-rendered shell; no substantive source text."
+    "error": "getaddrinfo ENOTFOUND uscode.house.gov"
   },
   {
     "url": "https://www.ecfr.gov/",
-    "checked_at": "2026-10-08T20:47:43.824Z",
+    "checked_at": "2026-12-11T22:24:24.902Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "Access challenge, maintenance page or client-rendered shell; no substantive source text."
+    "error": "getaddrinfo ENOTFOUND www.ecfr.gov"
   },
   {
     "url": "https://www.alabama.gov/",
@@ -2827,12 +2827,12 @@
   },
   {
     "url": "https://www.irs.gov/newsroom",
-    "checked_at": "2026-10-08T20:49:10.836Z",
+    "checked_at": "2026-12-11T22:24:24.902Z",
     "last_success_at": "2026-10-08T20:49:10.836Z",
     "hash": "2a16707640f58ce22278f233d8bbad68f7a8e0b5784d58ca2c9ab7942081ab0e",
     "snapshot_key": "sources/7e0e25b06cbcd28ce7ee72d42e9918e9657c96834779a02e3a87fa3547cc71d8/2a16707640f58ce22278f233d8bbad68f7a8e0b5784d58ca2c9ab7942081ab0e.html",
     "changed": 0,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.irs.gov"
   },
   {
     "url": "https://www.ssa.gov/news/en/press/releases/",

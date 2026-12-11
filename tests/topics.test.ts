@@ -247,15 +247,16 @@ test('French courier agreement, approval and correction remain one searchable ma
  assert(!group.recordIds.includes('fr-20261011-gas-benchmark'));
 });
 
-test('French monthly gas notices count once and preserve separate October and November records',()=>{
- for(const query of ['CRE PRVG octobre 2026','住宅燃气月度参考价','Monthly residential gas benchmarks']){
+test('French monthly gas notices count once and preserve October through January records',()=>{
+ for(const query of ['CRE PRVG octobre 2026','Service Public A19181','住宅燃气月度参考价','Monthly residential gas benchmarks']){
   const result=selectListing(data.policies,data.intake.records,{...base,country:'FR',query},undefined,'2026-10-11',topics);
   assert.equal(result.count,1,query);
   assert.equal(result.progressGroups[0]?.id,'topic:fr-gas-benchmark-october-2026');
  }
  const group=topics.find(t=>t.id==='fr-gas-benchmark-october-2026')!;
- // The rolling A17956 page adds one record per monthly observation (December added on 10 November).
- assert.equal(group.recordIds.length,4);
+ // January uses a new Service Public identifier while continuing the same CRE series.
+ assert.equal(group.recordIds.length,5);
+ assert(group.recordIds.includes('fr-20261211-a19181-2'));
  assert(group.recordIds.includes('fr-20261110-sp-a17956'));
  assert(group.recordIds.includes('fr-20261011-gas-benchmark'));
  assert(group.recordIds.includes('fr-20261013-gas-november'));

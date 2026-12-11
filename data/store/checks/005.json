@@ -235,12 +235,12 @@
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027",
-    "checked_at": "2026-11-20T22:55:25.877Z",
+    "checked_at": "2026-12-11T22:29:41.230Z",
     "last_success_at": "2026-11-20T22:55:25.877Z",
     "hash": "962fae2ef189fbf897e0c0236d8df7c7dfa6000a8ba8b994719a1fbdc769a6de",
     "snapshot_key": "sources/b070880d237363cfaca4610856242c86535033bf37e1b7e567dcb41d8d65b021/962fae2ef189fbf897e0c0236d8df7c7dfa6000a8ba8b994719a1fbdc769a6de.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding",
@@ -3943,12 +3943,12 @@
   },
   {
     "url": "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
-    "checked_at": "2026-12-09T20:52:38.851Z",
+    "checked_at": "2026-12-11T22:24:24.871Z",
     "last_success_at": "2026-12-09T20:52:38.851Z",
     "hash": "fdb929fe89b68d4e299490863f7731ba815a955e736e52b7db2150a146244381",
     "snapshot_key": "sources/32bc587701a8afd748247b677a694a819a317272555be4ff37738489a3c0e371/fdb929fe89b68d4e299490863f7731ba815a955e736e52b7db2150a146244381.html",
     "changed": 1,
-    "error": null
+    "error": "getaddrinfo ENOTFOUND land-mv.de"
   },
   {
     "url": "https://www.recht.bund.de/bgbl/2/2026/283/VO.html",

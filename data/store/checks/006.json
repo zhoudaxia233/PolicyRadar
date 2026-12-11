@@ -5428,12 +5428,12 @@
   },
   {
     "url": "https://dserver.bundestag.de/btd/21/097/2109748.pdf",
-    "checked_at": "2026-12-11T22:29:41.232Z",
-    "last_success_at": null,
-    "hash": null,
-    "snapshot_key": null,
+    "checked_at": "2026-12-11T22:48:45.650Z",
+    "last_success_at": "2026-12-11T22:48:45.650Z",
+    "hash": "88f33b45dc5f1dcb873516c527bca84602e77e96a9a81662ab467fac57ed0560",
+    "snapshot_key": "sources/74f74a40751eb06b72978255be3db7e026e8ff9e58e14b6591e7a30387dd3f58/88f33b45dc5f1dcb873516c527bca84602e77e96a9a81662ab467fac57ed0560.pdf",
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND dserver.bundestag.de"
+    "error": null
   },
   {
     "url": "https://www.bundestag.de/resource/blob/1244702/amtpr21114.pdf",

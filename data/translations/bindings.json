@@ -8487,12 +8487,13 @@
       ]
     },
     "de-elterngeld-reform-2027": {
-      "version": 2,
-      "hash": "9f38d969b9a863f61db1b238dbc8c56be84fb488c51029c4f36cf6fda53d0f0d",
+      "version": 3,
+      "hash": "40546d55444773e36cdc23e7c248b0855869724b0fd0e538e42893caec759169",
       "originalLanguage": "de",
       "verbatim": [
         "Bundesregierung",
-        "BMBFSFJ"
+        "BMBFSFJ",
+        "Deutscher Bundestag"
       ]
     },
     "de-private-pension-reform-2027": {
@@ -64683,6 +64684,12 @@
     "nl-20261211-pakket-belastingplan-2027-2-47": {
       "hash": "2bca30ad4c931a052ec54060c822c7c635249d11eb099ba7a6acc8a183bb21b2",
       "originalLanguage": "nl",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-bt-219748-reviewed": {
+      "hash": "1e769682336269b33079c5de8646c0eed21c3fb41352b64eaa215d1ec8dd3c2e",
+      "originalLanguage": "de",
       "verbatim": [],
       "titleIsOriginal": true
     }

@@ -146,7 +146,7 @@ export const messages = {
   "尚未收录议题": ": no policies recorded yet",
   "这不是“没有政策变化”。该地区的官方入口可在“来源与更新”查看。": "This does not mean there are no policy changes. Official entry points are listed under Sources & updates.",
   "没有匹配的政策": "No matching policies",
-  "记录当时：": "At the time of this record: ",
+  "收录时：": "When recorded: ",
   "已确认通过或公布": "Adoption or publication confirmed",
   "内容待核实": "Content awaiting verification",
   "打开原始文件：": "Open original document: ",

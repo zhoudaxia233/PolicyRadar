@@ -12,7 +12,7 @@ function RecordContent({record:r,nested=false,policies,open,locale,localization,
  const Heading=nested?'h3':'h2';
  const language=locale!=='zh'&&localization.intake[r.id]==='current'?languageTags[locale]:r.titleZh?'zh-CN':localization.originalIntakeTitles[r.id]?(r.originalLanguage??localization.sourceLanguages[r.id]??'und'):'zh-CN';
  return <>
-  <div className="card-top"><span className={'badge '+(r.stage==='adopted'?'green':'amber')}>{tr('记录当时：')}{r.stage==='adopted'?tr('已确认通过或公布'):r.stage==='pending'?tr('待决'):tr('内容待核实')}</span><span>{regionName(r.region,locale)}</span></div>
+  <div className="card-top"><span className={'badge '+(r.stage==='adopted'?'green':'amber')}>{tr('收录时：')}{r.stage==='adopted'?tr('已确认通过或公布'):r.stage==='pending'?tr('待决'):tr('内容待核实')}</span><span>{regionName(r.region,locale)}</span></div>
   <Heading lang={language}>{r.titleZh??r.title}</Heading>
   {locale!=='zh'&&localization.intake[r.id]!=='current'&&<p className="translation-note">{tr('当前语言的解读待补充或更新，暂显示已有解读。')}</p>}
   {localization.originalIntakeTitles[r.id]&&r.titleZh&&r.titleZh!==r.title&&<p className="original-title" lang={r.originalLanguage??localization.sourceLanguages[r.id]??'und'}>{r.title}</p>}

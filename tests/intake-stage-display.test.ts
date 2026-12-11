@@ -22,7 +22,7 @@ test('CARF historical pending and adopted records have explicitly record-scoped 
  const before=JSON.stringify(group);
  for(const locale of ['zh','en']){
   const html=renderToStaticMarkup(createElement(TopicDocuments,{group,policies:data.policies,open:()=>{},locale,localization}));
-  const prefix=locale==='zh'?'记录当时：':'At the time of this record: ';
+  const prefix=locale==='zh'?'收录时：':'When recorded: ';
   assert.equal(html.split(prefix).length-1,group.records.length);
   assert(html.includes(prefix+(locale==='zh'?'待决':'Pending')));
   assert(html.includes(prefix+(locale==='zh'?'已确认通过或公布':'Adoption or publication confirmed')));
@@ -33,7 +33,7 @@ test('CARF historical pending and adopted records have explicitly record-scoped 
 test('all grouped official records scope their badges without rewriting stages',()=>{
  for(const group of groups){
   const html=renderToStaticMarkup(createElement(TopicDocuments,{group,policies:data.policies,open:()=>{},locale:'zh',localization}));
-  assert.equal(html.split('记录当时：').length-1,group.records.length,group.id);
+  assert.equal(html.split('收录时：').length-1,group.records.length,group.id);
  }
 });
 test('US temporary and proposed rules retain different record stages in one matter',()=>{
@@ -42,6 +42,6 @@ test('US temporary and proposed rules retain different record stages in one matt
  assert.equal(group.records.find(r=>r.id==='us-fr-2026-20264')?.stage,'adopted');
  assert.equal(group.records.find(r=>r.id==='us-fr-2026-20277')?.stage,'pending');
  const html=renderToStaticMarkup(createElement(TopicDocuments,{group,policies:data.policies,open:()=>{},locale:'en',localization}));
- assert(html.includes('At the time of this record: Pending'));
- assert(html.includes('At the time of this record: Adoption or publication confirmed'));
+ assert(html.includes('When recorded: Pending'));
+ assert(html.includes('When recorded: Adoption or publication confirmed'));
 });

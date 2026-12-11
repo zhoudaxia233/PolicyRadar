@@ -21,6 +21,8 @@ export const messages = {
   "即将发生": "Upcoming",
   "已经发生": "Already happened",
   "本次要求开始适用": "Requirements start applying",
+  "本次改动开始生效": "This change takes effect",
+  "最近已确认进展": "Latest confirmed development",
   "本次要求开始适用：": "Requirements start applying: ",
   "适用": "Application",
   "已通过 · 待适用": "Adopted · application pending",

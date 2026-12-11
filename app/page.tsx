@@ -15,7 +15,7 @@ import { archiveUrl } from '../lib/archive-url';
 import { readNavigation, navigationSearch } from '../lib/domain/navigation';
 import { selectListing, countrySourceUrls, timelineEvents } from '../lib/domain/listing';
 import { translator, readLocale, localeSearch, languageTags, formatDate, formatTimestamp, originalRegionName, regionName, countryName as localizedCountryName, type Locale } from '../lib/i18n/index';
-import { contentText, localizePolicy, localizeIntake, searchText, emptyLocalization, type ContentCatalog } from '../lib/i18n/content';
+import { contentText, localizePolicy, localizeIntake, searchText, emptyLocalization, keyDateLabel, type ContentCatalog } from '../lib/i18n/content';
 import { mergeSiteData, type SiteShell, type CountryBundle } from '../lib/site-data';
 type IntakeData = { trackingStart: string; records: IntakeRecord[]; coverage: ReturnType<typeof coverageRows> };
 type Status = { checks: CountryBundle['checks']; settings: Record<string, string>; coverage: string[]; discovery: { region: string; title: string; url: string; publisher: string }[] };
@@ -361,7 +361,7 @@ export default function Home() {
       <div className="card-bottom">
         <span>
           <CalendarDays size={14} />
-          {ct(keyDate(p, today).label)}
+          {keyDateLabel(p, today, locale, localization.messages)}
           {' '}
           {fmt(keyDate(p, today).date)}
         </span>

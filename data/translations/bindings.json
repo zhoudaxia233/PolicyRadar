@@ -1061,12 +1061,13 @@
       "verbatim": []
     },
     "nl-rent-commission-2027": {
-      "version": 3,
-      "hash": "5c7490c92ddd18b85004e143060e88c54f533c634125df5497290541b41cd1b7",
+      "version": 4,
+      "hash": "0a167098b5a502f0b29e3ebb4ec9f5ddaaabadc08f20da10c95ab83c86065d67",
       "originalLanguage": "nl",
       "verbatim": [
         "荷兰政府",
-        "Eerste Kamer der Staten-Generaal"
+        "Eerste Kamer der Staten-Generaal",
+        "Staatsblad"
       ]
     },
     "nl-energy-emergency-fund-2027": {
@@ -1384,11 +1385,12 @@
       ]
     },
     "nl-transfer-tax-proposal-2027": {
-      "version": 1,
-      "hash": "0e6e7987103fab90711bdf6fafb6bd332264936776098dfc1b86bb8bd617db49",
+      "version": 2,
+      "hash": "419964784a9187f1f8993a32e65795f43872265cb1e9ee5362198cde30eec7c9",
       "originalLanguage": "en",
       "verbatim": [
-        "Rijksoverheid"
+        "Rijksoverheid",
+        "Eerste Kamer"
       ]
     },
     "nl-budget-social-security-2027": {
@@ -2343,14 +2345,14 @@
       ]
     },
     "us-scholarship-tax-credit-rules-2026": {
-      "hash": "67541d449081083ef0f9afa7486492114267e08d83a01cd8978f8483fd683122",
-      "version": 1,
+      "hash": "8379b0a9a17d7fe1b8db35cdada316d3a1f1472ef4a38a26ad7f5cb7e0ed2af4",
+      "version": 2,
       "originalLanguage": "en",
       "verbatim": [
         "Federal Register",
-        "Federal Register",
         "GovInfo",
-        "Internal Revenue Service"
+        "Internal Revenue Service",
+        "IRS"
       ]
     },
     "us-ct-september-flood-sba-loans-2026": {
@@ -2429,8 +2431,8 @@
       "verbatim": []
     },
     "fr-finance-bill-2027": {
-      "version": 6,
-      "hash": "1cabc66298d816bb7948576eeb6e85fd4e3a3862a4dd2d8094a8aa97802de8f0",
+      "version": 7,
+      "hash": "5cc5e9278808dfe314210bb81da9ea258818d070a3f3506cd6d6eb76d10b0338",
       "originalLanguage": "fr",
       "verbatim": [
         "法国国民议会",
@@ -4190,14 +4192,15 @@
       ]
     },
     "fr-gas-benchmark-october-2026": {
-      "version": 4,
-      "hash": "55fcb253b6308baf81329f22431f89d1cb45f037f12291afc8716bf0909fb3ae",
+      "version": 5,
+      "hash": "7f5c3ad1bc716c0e07ac02634209d705fc31baaf3e0baf8294ddcb500a1c2edf",
       "originalLanguage": "fr",
       "verbatim": [
         "Commission de régulation de l’énergie",
         "Service Public / DILA",
         "Le prix repère de vente de gaz augmente de 6,6 % TTC au 1er novembre 2026",
-        "Prix Repère de Vente de Gaz naturel à destination des clients résidentiels"
+        "Prix Repère de Vente de Gaz naturel à destination des clients résidentiels",
+        "Service Public"
       ]
     },
     "fr-rental-models-october-2026": {
@@ -5619,8 +5622,8 @@
       ]
     },
     "fr-plf2027-crypto-tax-amendments": {
-      "version": 3,
-      "hash": "af940bc991c7675580fb0d4cbfde30700deda2d98ccb433ab844ee85d55bae54",
+      "version": 4,
+      "hash": "491b5ed18b86e6625d42a351fdbf88b054fb24f5ed977ef0aaec3e2b9bace022",
       "originalLanguage": "fr",
       "verbatim": [
         "Assemblée nationale",
@@ -5719,8 +5722,8 @@
       ]
     },
     "nl-box3-actual-return-crypto": {
-      "version": 4,
-      "hash": "33bac85ba15fd5d62ada9d02bbda5cf4bec3a91652ef3a68e6fb9d3cde73887a",
+      "version": 5,
+      "hash": "47996754678494849c35919a06c430139a2cd77ebf9c8823fbd41764038b4f3f",
       "originalLanguage": "nl",
       "verbatim": [
         "Belastingdienst",
@@ -7184,8 +7187,8 @@
       "verbatim": []
     },
     "nl-tax-plan-2027": {
-      "version": 4,
-      "hash": "fbf8d67c3e49ed80abd554e7bc05b40e09d2861f1a69df5c0820f1fa66d19bd8",
+      "version": 5,
+      "hash": "d6aadc813d4504d1db5ffe99be92129a3d5ab39f726557c8c961bf47911f46d5",
       "originalLanguage": "nl",
       "verbatim": [
         "Eerste Kamer",
@@ -8589,10 +8592,12 @@
       "verbatim": []
     },
     "es-irpf-smi-2027-deduction": {
-      "hash": "fce9e07da0c9236efda02ad578d986593335a09c5c55ea6309ea6064ba16f96e",
+      "hash": "b73e0aa38f5fd8b355898fe27a3efba6fd9ed1c1664b3c29d08e6e9f98b68948",
       "originalLanguage": "es",
-      "verbatim": [],
-      "version": 1
+      "verbatim": [
+        "BOE"
+      ],
+      "version": 2
     },
     "es-minimum-wage-2027": {
       "hash": "c2197609171fce10165b3f276bc676838b4e4906b85b5e7834e53d9ca4f0c559",
@@ -8738,6 +8743,254 @@
         "European Commission, Directorate-General for Taxation and Customs Union"
       ],
       "originalLanguage": "en"
+    },
+    "fr-tobacco-prices-2026": {
+      "originalLanguage": "fr",
+      "verbatim": [
+        "Service Public"
+      ],
+      "version": 1,
+      "hash": "d983589454e7401ab517160fa91ade0a38a992a6700011e03bb69cd8d7668639"
+    },
+    "fr-pension-calendar-2026": {
+      "originalLanguage": "fr",
+      "verbatim": [
+        "Service Public"
+      ],
+      "version": 1,
+      "hash": "e1466ae7c486b6f8517e1673a01970c2a1f93b7a68cb6f48019b71ecd2b8eff4"
+    },
+    "fr-apa-home-2026": {
+      "originalLanguage": "fr",
+      "verbatim": [
+        "Service Public"
+      ],
+      "version": 1,
+      "hash": "4d41b87f61bdadbdd0a6f8af04436c256c87b826768ebbbf05560084b35630d2"
+    },
+    "gb-mineworkers-transfer-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "GOV.UK"
+      ],
+      "version": 1,
+      "hash": "d261aeb08bed0920a29f3541520225856e8a5bc873cbd25b11b6fa20de74ded6"
+    },
+    "gb-payroll-agents-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "HMRC"
+      ],
+      "version": 1,
+      "hash": "3ae27b37c451862231c948745509db4ea031e5ac66f661b1b28860a9252a0ec6"
+    },
+    "it-inps-december-2026": {
+      "originalLanguage": "it",
+      "verbatim": [
+        "INPS"
+      ],
+      "version": 1,
+      "hash": "573024d15d7d5d5844caec44a39d9cacb5322ea7b97832473f2b14027b4e2b23"
+    },
+    "us-december-closure-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "98555675da2c1bf5fc57f66c990d133660c7445b9d83dd851f3abcccc3b491a1"
+    },
+    "us-consular-considerations-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "832db422eadd1150e76d1c8dd86b11f00cd9d1a0cb48d9645715cd8ab4f47389"
+    },
+    "us-national-compact-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "f2b38d4f2014a973e5b909b877a1588bd2458c77c87290e3301e0f7b4baeea79"
+    },
+    "us-douglas-port-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "e0fb20078807d68c112a38a8bb1c7abed61101ddfe4b018d804698e20870cb09"
+    },
+    "us-civilian-cyber-inventory-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "1d4a1e4e1ec81ee4138b04104656b40d5e1c377bf9ca4b0de659fd2efe7ac72c"
+    },
+    "us-doj-succession-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "The White House"
+      ],
+      "version": 1,
+      "hash": "8b4a4848732e00073ea067a0b40c00920017b4a0d147e08ab94f0eb4a70727c8"
+    },
+    "us-digital-asset-corrections-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "IRS"
+      ],
+      "version": 1,
+      "hash": "b9fdd1dae06cf788f9faaec1552bb488f0078aa134492da69c379f34b5ec2735"
+    },
+    "us-schedule-f-country-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "IRS"
+      ],
+      "version": 1,
+      "hash": "ba2dda2c87e67aeb7ba0aa116a152e1c582b8a1c9d637fd5e79d954a83fb770c"
+    },
+    "us-savers-match-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "IRS"
+      ],
+      "version": 1,
+      "hash": "fe96f841d739e7efe5cc8145ff6c3983974578a3fbeec1926ed25ae7b72f004c"
+    },
+    "eu-tobacco-council-2026": {
+      "originalLanguage": "en",
+      "verbatim": [],
+      "version": 1,
+      "hash": "61806790aeedcc1d749cc93829dfbb08229bf177772285b393b1d2c39de3a1e0"
+    },
+    "eu-dac-recast-2026": {
+      "originalLanguage": "en",
+      "verbatim": [],
+      "version": 1,
+      "hash": "ce2b1ae046f6948bac221fd63555c207f0cc9a75621c73000a4f587f1632a6d1"
+    },
+    "eu-cbam-eea-platform-2026": {
+      "originalLanguage": "en",
+      "verbatim": [],
+      "version": 1,
+      "hash": "a7e63969ca314adc73c9754a263e097823f9012b49f5976e78621cac320eb62e"
+    },
+    "eu-active-account-evidence-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "ESMA"
+      ],
+      "version": 1,
+      "hash": "01f2c3ed1c9a1670c0bad28bdf5649205b9945bfced250b1b0ee6e026d4fa255"
+    },
+    "eu-intangible-study-2026": {
+      "originalLanguage": "en",
+      "verbatim": [
+        "ESMA"
+      ],
+      "version": 1,
+      "hash": "6c09bbd595c479af73bd8e6a56e51c3ae41280d988a7d19cac5974bfc18eb9b8"
+    },
+    "nl-food-sugar-design-2026": {
+      "originalLanguage": "nl",
+      "verbatim": [
+        "Eerste Kamer"
+      ],
+      "version": 1,
+      "hash": "e689fd95454188c57edcd0e347429e91e4d78373638c1bf4d7d5fadc64c64755"
+    },
+    "ch-vehicle-import-consultation-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "9789522361a9bb6d190b8cd67bac9621765b52262efc7dd22a8d4e3f0c2ad20a"
+    },
+    "ch-us-devices-consultation-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "e4f3ddd79175fd0b93a8064e2aa659226990b05edeb7ae67965bd2489cf073bb"
+    },
+    "ch-un-list-december-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "93086330058224b6d7036c0f6d4db8deaa8d61922926137e74dcd49957ded4be"
+    },
+    "ch-libya-december-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "b4efc81de194d3689f7b83b752623e8987ee923a9ddbab88a1dd3647a287dbf9"
+    },
+    "ch-beyond-gravity-control-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "2e2df47bce4d078da31dbc1891fb1d7a2313203990c7ccebf62e5ad39f838e20"
+    },
+    "ch-design-treaty-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "18dbda56b2559617f8718c418803bf77d10a8fc2fb36b70481605eac85428bd1"
+    },
+    "ch-schengen-data-appeals-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "b55515b144b9b76832d91f69b873d24d2b7febe667f7b92fcb0718b043786d93"
+    },
+    "ch-lifesciences-mandate-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "6eb8430fd3bbd9541889c875ca87dd7a817aed23314b4e401fa8bfd7ecb5c1f3"
+    },
+    "de-rp-gymnasium-places-2026": {
+      "originalLanguage": "de",
+      "verbatim": [
+        "Rheinland-Pfalz"
+      ],
+      "version": 1,
+      "hash": "041dd5315e936693bed619860b7cd407515c1d2e3335a8bdf578be5c0cfa3119"
+    },
+    "de-rp-adult-school-entry-2026": {
+      "originalLanguage": "de",
+      "verbatim": [
+        "Rheinland-Pfalz"
+      ],
+      "version": 1,
+      "hash": "7fbcad5ba422c325d0caf5189a951900c17f4262fa38880764e0892d4db8e03c"
+    },
+    "de-sh-rescue-reform-2026": {
+      "originalLanguage": "de",
+      "verbatim": [
+        "Schleswig-Holstein"
+      ],
+      "version": 1,
+      "hash": "0112ce279f6d9140fc06ddadb51c8b3123e14a6c1620a8d624a696f0761a9e21"
+    },
+    "de-organ-donation-objection-2026": {
+      "originalLanguage": "de",
+      "verbatim": [],
+      "version": 1,
+      "hash": "634f4a8edb595a409b5441a9a181cf06902f62eae693f08ea3ebbcd757a8b1f0"
+    },
+    "es-property-register-fees-2026": {
+      "originalLanguage": "es",
+      "verbatim": [
+        "La Moncloa"
+      ],
+      "version": 1,
+      "hash": "94227bc0144fdf6269958652c6ef13deff816256b45bf222dc766975c2881ba2"
     }
   },
   "intake": {
@@ -64690,6 +64943,240 @@
     "de-bt-219748-reviewed": {
       "hash": "1e769682336269b33079c5de8646c0eed21c3fb41352b64eaa215d1ec8dd3c2e",
       "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "fr-20261211-a16993-3-checked": {
+      "hash": "d86331c6d7f847d4141447ed77a0f660c9a0041edb01f14a50344ed758fe1b0f",
+      "originalLanguage": "fr",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "fr-20261211-a18602-12-checked": {
+      "hash": "42b1a7526545750e7fc9f78246828d7057e68e70eebc2c7f06230060c3b85446",
+      "originalLanguage": "fr",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "fr-20261211-a17778-30-checked": {
+      "hash": "7cc7d8d7c3f29570f3b84dfb4fe0d50486861555735ce59cca8a29cbf0e30293",
+      "originalLanguage": "fr",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "gb-20261211-chancellor-ends-decades-long-injustice-for-former-25-checked": {
+      "hash": "c95252414b229e1e2507853f85ac938186cf8b5af11255882515cc28fde080f1",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "gb-20261211-december-2026-issue-of-the-employer-bulletin-31-checked": {
+      "hash": "4a9a359b2779aeac059252e05be6b7473e07b1857aefde6c6180bb5eefb40093",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "it-20261211-dettaglio-news-page-news-2026-12-date-e-scadenze--29-checked": {
+      "hash": "899e81e55cc0cb6f9aae1794ef568c42cb036f418e7256a93ec106540eef8959",
+      "originalLanguage": "it",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-providing-for-the-closing-of-executive-department-9-checked": {
+      "hash": "e165aa41de7758c9c83ece8eed9064c01465a7749898275f343c81d6f0080e90",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-protecting-americans-from-foreign-extremism-10-checked": {
+      "hash": "276d0ea332a23e6080c692112d30d87444197bad196d7479bc2389f72f1d9a1e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-establishing-the-national-compact-to-defeat-viole-11-checked": {
+      "hash": "b84f30ba81cfbbe7454d60745921f0fcf8ebb2415d77f66722ad382c498d127d",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-presidential-permit-authorizing-the-general-servi-21-checked": {
+      "hash": "15d11904de98b8abdd0f50807d543f6db52670f0b0bf3af0642352c98b9b73b5",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-national-security-presidential-memorandum-nspm-19-22-checked": {
+      "hash": "618dca7eaabda5bdb0a9f411ae494a8ff22d11fd01341879a79519c4e2a6bede",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-providing-an-order-of-succession-within-the-depar-23-checked": {
+      "hash": "2d0c8cb850ef408abbf614c876106c514c815a9cac5632c59a7088d755a4f12c",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-irs-reminder-taxpayers-can-correct-digital-asset--37-checked": {
+      "hash": "53c78e07ec9abd37095cff02db8e18fb086f7c30496f07183dc0e17ff38da588",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-irs-updates-the-form-exempt-organizations-use-to--38-checked": {
+      "hash": "74bb97e7b66179a274da449c8504bb4cf01701f1b4305d733e01e8e0201dac6e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-irs-reminder-savers-match-begins-in-2027-39-checked": {
+      "hash": "ca2899c3d7a27e09c21e27e0b05019ae6b3f9f7c73ebc19f8984cf26a1b01d41",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261211-ip-26-2805-4-checked": {
+      "hash": "681cd5c9c5f07df7767ae7a7a90e363a3c79ba32b7e9ca49375858f0f3f208e3",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261211-commission-welcomes-council-agreement-recast-dire-5-checked": {
+      "hash": "2b16ad66c21ea803da44331d6d08b7e24b600ca9e7dd0acd9ebe92e34b5f2b7a",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261211-norway-and-iceland-sign-agreement-join-cbam-commo-6-checked": {
+      "hash": "6bbf3c3a66f7945e8b5d4a9d7742c97aa9fb9f4737a9fe07cb1100212ff5a236",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261211-esma-seeks-market-input-assess-effectiveness-acti-7-checked": {
+      "hash": "f96f315a811eab18b167117fa9937b54388b66ed2ed4a308d71ced61a39a0889",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "eu-20261211-esma-identifies-areas-improvement-intangible-asse-13-checked": {
+      "hash": "13aa8be7b4f21bbb297a51318bfad98d97a11b6953b24e093c8948a08dcadc1e",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nl-20261211-info-36-checked": {
+      "hash": "d8ab4c59adaec7ffbc72fe742aea97610cfb97540e974b8dceb22f64aafcd4e3",
+      "originalLanguage": "nl",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-x7thoheajfe0-0-checked": {
+      "hash": "7116fa19fea6cefa83fc364fad7d7e1f70eb14ff1d8a75294ada5351d9a1f34c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-1vxm8vyogkfo-1-checked": {
+      "hash": "ef27539ae3fe8ed7d8976bbfedb38d82226ad37e08add8b49173ef4a92d75166",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-ejh-1wshr1fc-41-checked": {
+      "hash": "ea91ba563ea80393304e51286775321aecc68c63bf25ab8074a20ea82fc53c47",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-t3b1ajlgojuq-42-checked": {
+      "hash": "9de39726eac03776522984d36a9ef99baea884c0403cfce8f1b6b57e469aa2d3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-9cgnxolqplbe-43-checked": {
+      "hash": "8a3eb4cda744f4881c951ed09af4022cedfbf12922a16e8dbaf139a50c95249c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-kfowqfad5rj4-44-checked": {
+      "hash": "58ae239607e49f16d3c858077f85413a37be9caaef5084cd30efa013c48dacd3",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-b3ri84ntmvif-45-checked": {
+      "hash": "7c5758d4d42013688cce53d6a75df13284716640f2cd34b5a6b67337ef31eb9c",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "ch-20261211-0q2qcwi38vv6-46-checked": {
+      "hash": "036342462b8b7edc45b6582f97a2897cacc17da219221d6fe84afc42b59875ca",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-rp-20261211-gvbl-nr-46-2026-sealed-pdf-14-checked": {
+      "hash": "2647b802df0160d0b5adac1ac592d2f7201398f44c8aab05ba5b1d34dd857ecd",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-rp-20261211-gvbl-nr-45-2026-sealed-pdf-15-checked": {
+      "hash": "ad7034784561c455512db45e6b245f53bc3b95db70ee1bd9b4a3bacb3853ca50",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-sh-20261211-261211-rettungsdienstgesetz-18-checked": {
+      "hash": "7043d95c8b4ba8cde3bda991a941f45a3d6a11577521c8e435a65558dfb901fa",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "de-20261211-amtpr21114-pdf-33-checked": {
+      "hash": "34c9f233f0a71d9daa09d351ef6260191d76479a2a3f925473c85bae4718472d",
+      "originalLanguage": "de",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "es-20261211-20261209-referencia-rueda-de-prensa-ministros-asp-8-checked": {
+      "hash": "c2a5663ed537de2b800026f92bd56e502579f72d9b7b3f7b75a96235490249a1",
+      "originalLanguage": "es",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "fr-20261211-a19181-2-checked": {
+      "hash": "dff69db9f5cf82d77f1dd9c662f36ee299484ed62b091feb7467bd49bfc1471e",
+      "originalLanguage": "fr",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "fr-20261211-tas26-040-html-28-checked": {
+      "hash": "638183f6ac1239b25e25e495d13e98fc2d1c9d2a47292a78ec7114e5074e7aa8",
+      "originalLanguage": "fr",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "us-20261211-irs-announces-new-resources-for-the-federal-schol-40-checked": {
+      "hash": "f0c92f60cb150d8f53250f015c0a1a99b05eee995657d80fadec712c89dbd8e1",
+      "originalLanguage": "en",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nl-20261211-info-35-checked": {
+      "hash": "c38dba41f917bc0fd319fd7cce9e09bd214000c07363ed7c0db867d1f96dbafc",
+      "originalLanguage": "nl",
+      "verbatim": [],
+      "titleIsOriginal": true
+    },
+    "nl-20261211-pakket-belastingplan-2027-2-47-checked": {
+      "hash": "c8ffe4f525ff64ef47815286c25da4190baa5287cc2791d0eba297ffa00a4a94",
+      "originalLanguage": "nl",
       "verbatim": [],
       "titleIsOriginal": true
     }

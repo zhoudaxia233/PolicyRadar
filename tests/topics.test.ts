@@ -256,7 +256,13 @@ test('French monthly gas notices count once and preserve October through January
  const group=topics.find(t=>t.id==='fr-gas-benchmark-october-2026')!;
  // January uses a new Service Public identifier while continuing the same CRE series.
  assert.equal(group.recordIds.length,5);
- assert(group.recordIds.includes('fr-20261211-a19181-2'));
+ const january=data.intake.records.find(r=>r.officialId==='Service Public A19181')!;
+ assert(group.recordIds.includes(january.id));
+ assert.equal(january.stage,'adopted');
+ assert.match(january.note,/214\.37/);
+ const history=readExport(process.env.POLICY_RADAR_EXPORT??read('data/current-export.json').path).tables.intake;
+ assert.equal(JSON.parse(history.find(r=>r.id===january.id)!.data).supersedes,'fr-20261211-a19181-2');
+ assert(history.some(r=>r.id==='fr-20261211-a19181-2'));
  assert(group.recordIds.includes('fr-20261110-sp-a17956'));
  assert(group.recordIds.includes('fr-20261011-gas-benchmark'));
  assert(group.recordIds.includes('fr-20261013-gas-november'));

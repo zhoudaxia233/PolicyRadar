@@ -172,11 +172,11 @@
   },
   {
     "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-    "checked_at": "2026-11-20T23:04:54.326Z",
-    "last_success_at": "2026-11-20T23:04:54.326Z",
-    "hash": "90a8ccc9abc7d37a3f17645665470e34e77ae3a6dc86caad9a9dc5c86d026ab8",
-    "snapshot_key": "sources/2a9c7ba22b0853e1ff2180216300e61446e64240a337d30ddd19dfdf2414e3d9/90a8ccc9abc7d37a3f17645665470e34e77ae3a6dc86caad9a9dc5c86d026ab8.html",
-    "changed": 1,
+    "checked_at": "2026-12-12T13:07:34.636Z",
+    "last_success_at": "2026-12-12T13:07:34.636Z",
+    "hash": "fa6e0f4091b37dcedb4e62e5a3c48d8fe8de3418f9f907aaba3a05447aeb6935",
+    "snapshot_key": "sources/2a9c7ba22b0853e1ff2180216300e61446e64240a337d30ddd19dfdf2414e3d9/fa6e0f4091b37dcedb4e62e5a3c48d8fe8de3418f9f907aaba3a05447aeb6935.html",
+    "changed": 0,
     "error": null
   },
   {
@@ -235,20 +235,20 @@
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027",
-    "checked_at": "2026-12-11T22:29:41.230Z",
-    "last_success_at": "2026-11-20T22:55:25.877Z",
-    "hash": "962fae2ef189fbf897e0c0236d8df7c7dfa6000a8ba8b994719a1fbdc769a6de",
-    "snapshot_key": "sources/b070880d237363cfaca4610856242c86535033bf37e1b7e567dcb41d8d65b021/962fae2ef189fbf897e0c0236d8df7c7dfa6000a8ba8b994719a1fbdc769a6de.html",
-    "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
+    "checked_at": "2026-12-12T13:07:30.583Z",
+    "last_success_at": "2026-12-12T13:07:30.583Z",
+    "hash": "9c79844edf5ed2fd09d36039e1551d21a1969e065cb2c31afac97544939fe387",
+    "snapshot_key": "sources/b070880d237363cfaca4610856242c86535033bf37e1b7e567dcb41d8d65b021/9c79844edf5ed2fd09d36039e1551d21a1969e065cb2c31afac97544939fe387.html",
+    "changed": 0,
+    "error": null
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding",
-    "checked_at": "2026-11-20T22:55:30.528Z",
-    "last_success_at": "2026-11-20T22:55:30.528Z",
-    "hash": "b97bded7a92a7b549b19d353f626d7595e595baf248e4cdca0767cbab1f889ce",
-    "snapshot_key": "sources/c092138e39345b26dcdca62d1ac04130b8679b509e1d9821a8a8cad20f41c878/b97bded7a92a7b549b19d353f626d7595e595baf248e4cdca0767cbab1f889ce.html",
-    "changed": 1,
+    "checked_at": "2026-12-12T13:07:30.563Z",
+    "last_success_at": "2026-12-12T13:07:30.563Z",
+    "hash": "6ca525a8225c8f29d62e34f9c8e7dbe6ac6f106799f3b0a5e8f1a06a614a5cca",
+    "snapshot_key": "sources/c092138e39345b26dcdca62d1ac04130b8679b509e1d9821a8a8cad20f41c878/6ca525a8225c8f29d62e34f9c8e7dbe6ac6f106799f3b0a5e8f1a06a614a5cca.html",
+    "changed": 0,
     "error": null
   },
   {
@@ -2836,37 +2836,37 @@
   },
   {
     "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2421.html",
-    "checked_at": "2026-11-20T23:06:58.708Z",
-    "last_success_at": "2026-11-20T23:06:58.708Z",
-    "hash": "f73d7ce0436b36ac10bc1f6f3b7c2106e82f03571228f9419177f04ec71f4d4c",
-    "snapshot_key": "sources/9ef03ad9234dbe748dd38cdde5d18802ff59a6af41678511ccd746e82c4e66e8/f73d7ce0436b36ac10bc1f6f3b7c2106e82f03571228f9419177f04ec71f4d4c.html",
+    "checked_at": "2026-12-12T13:07:34.626Z",
+    "last_success_at": "2026-12-12T13:07:34.626Z",
+    "hash": "0fcdfdfbf26ba965dd459541b4790911a56ff198270abed42cca3d02ebf96d4c",
+    "snapshot_key": "sources/9ef03ad9234dbe748dd38cdde5d18802ff59a6af41678511ccd746e82c4e66e8/0fcdfdfbf26ba965dd459541b4790911a56ff198270abed42cca3d02ebf96d4c.html",
     "changed": 0,
     "error": null
   },
   {
     "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2428.html",
-    "checked_at": "2026-11-20T23:06:58.918Z",
-    "last_success_at": "2026-11-20T23:06:58.918Z",
-    "hash": "1e577c4b7b5c9f9309e406d62d6bbea1014477e3e9bb4d21dfb74b292c5ce8b9",
-    "snapshot_key": "sources/f51fdc074cfb3253b5a44995131236703f1a50d06e05ee2feeb0a10f56b31fe6/1e577c4b7b5c9f9309e406d62d6bbea1014477e3e9bb4d21dfb74b292c5ce8b9.html",
+    "checked_at": "2026-12-12T13:07:34.626Z",
+    "last_success_at": "2026-12-12T13:07:34.626Z",
+    "hash": "e286a0a878281e61420f9c6675f5df76dce1f5b5f2a94e8b8ffe01e6049e5177",
+    "snapshot_key": "sources/f51fdc074cfb3253b5a44995131236703f1a50d06e05ee2feeb0a10f56b31fe6/e286a0a878281e61420f9c6675f5df76dce1f5b5f2a94e8b8ffe01e6049e5177.html",
     "changed": 0,
     "error": null
   },
   {
     "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2447.html",
-    "checked_at": "2026-11-20T23:06:59.090Z",
-    "last_success_at": "2026-11-20T23:06:59.090Z",
-    "hash": "6107a5feb80668c583e04b2abe417fcabde390c1f30840c35b4dde358f4d3afd",
-    "snapshot_key": "sources/89e1f99e47f596926721420316637bce79a2d2f44f4be394bd0ab43d2a6ed5e5/6107a5feb80668c583e04b2abe417fcabde390c1f30840c35b4dde358f4d3afd.html",
+    "checked_at": "2026-12-12T13:07:34.398Z",
+    "last_success_at": "2026-12-12T13:07:34.398Z",
+    "hash": "77e697187ba0ddeec1fcd3a25f4ac219344c787b732b495f794b87c84e5d2a7f",
+    "snapshot_key": "sources/89e1f99e47f596926721420316637bce79a2d2f44f4be394bd0ab43d2a6ed5e5/77e697187ba0ddeec1fcd3a25f4ac219344c787b732b495f794b87c84e5d2a7f.html",
     "changed": 0,
     "error": null
   },
   {
     "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2992.html",
-    "checked_at": "2026-11-20T23:06:59.267Z",
-    "last_success_at": "2026-11-20T23:06:59.267Z",
-    "hash": "6d5016b745d0ae67b4ba66ccbd2393c766745df2e70677c66b0f6a4b863df072",
-    "snapshot_key": "sources/130c609fd2ad3a14eb0b8450bf4580da01bacd7481ade6b5c8a6f9cef9ff1917/6d5016b745d0ae67b4ba66ccbd2393c766745df2e70677c66b0f6a4b863df072.html",
+    "checked_at": "2026-12-12T13:07:34.419Z",
+    "last_success_at": "2026-12-12T13:07:34.419Z",
+    "hash": "1295be01f95d0c1e70067c95beecf37bda2a48b37806830b7275b8cdc33dcc7e",
+    "snapshot_key": "sources/130c609fd2ad3a14eb0b8450bf4580da01bacd7481ade6b5c8a6f9cef9ff1917/1295be01f95d0c1e70067c95beecf37bda2a48b37806830b7275b8cdc33dcc7e.html",
     "changed": 0,
     "error": null
   },

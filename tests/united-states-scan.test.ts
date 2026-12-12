@@ -53,7 +53,14 @@ test('scholarship temporary and proposed rules stay distinct inside one bilingua
  assert.equal(proposal.stage,'pending');assert.equal(proposal.effectiveDate,null);
  assert.equal(localizeIntake(proposal,'en',l).stage,'pending');
  const p=data.policies.find(p=>p.id===t.policyIds[0])!;
- assert.match(p.limits,/不是每名学生直接领1700/);assert.match(localizePolicy(p,'en',l).limits,/nonrefundable/);
+ assert.match(p.limits,/不是每名学生直接领1700/);assert.equal(l.policies[p.id],'stale');
+ const current=createStaticData(readExport(read('data/current-export.json').path));
+ const latest=current.policies.find(item=>item.id===p.id)!;
+ const locale=createLocalization(current,read('data/translations/content.json'),read('data/translations/bindings.json'));
+ assert.equal(locale.policies[p.id],'current');
+ assert.match(localizePolicy(latest,'en',locale).limits,/nonrefundable/);
+ assert.equal(latest.nextDate,'2026-12-14');
+ assert.match(localizePolicy(latest,'en',locale).statusNote!,/14 and 15 December/);
  for(const q of ['view=intake&q=REG-117199-25','view=pending&q=REG-117199-25']){
   const result=listing(q);assert.equal(result.count,1);
   const children=q.includes('view=intake')?result.progress:result.raw;

@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-12T13:19:57.537Z",
+  "scope": "DE-SH",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://verkuendungsportal.schleswig-holstein.de/home",
+      "region": "DE-SH",
+      "title": "石荷州官方法律与行政公报",
+      "windowStart": "2026-12-05",
+      "windowEnd": "2026-12-11",
+      "missingDays": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/",
+      "region": "DE-SH",
+      "title": "石荷州议会决议记录",
+      "windowStart": "2026-12-05",
+      "windowEnd": "2026-12-11",
+      "missingDays": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen",
+      "region": "DE-SH",
+      "title": "石荷州政府及各部新闻与决定",
+      "windowStart": "2026-12-05",
+      "windowEnd": "2026-12-11",
+      "missingDays": [
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

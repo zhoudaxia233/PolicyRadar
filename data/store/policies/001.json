@@ -337,9 +337,9 @@
     "region": "ES",
     "phase": "adopted",
     "topic": "税收",
-    "updated_at": "2026-11-21T06:08:31.000Z",
-    "version": 1,
-    "data": "{\"originalLanguage\":\"es\",\"id\":\"es-irpf-smi-2027-deduction\",\"officialId\":\"BOE-A-2026-24120; Real Decreto-ley 38/2026\",\"title\":\"西班牙：2027年起年工作收入不超过18,004欧元的雇员个税最多减1,033.58欧元，领最低工资者不缴个税、不被预扣\",\"originalTitle\":\"Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.\",\"region\":\"ES\",\"topic\":\"税收\",\"tags\":[\"税收\",\"工资\"],\"phase\":\"adopted\",\"status\":\"adopted\",\"statusNote\":\"王家法令-法规11月18日公布、11月19日生效，个税条款从2027年1月1日起计算。按宪法第86.2条，它须在颁布后30天内获众议院确认，本轮尚未看到确认结果；未获确认即失效。\",\"nextKind\":\"deadline\",\"summary\":\"在西班牙领工资、全年工作收入较低的雇员需要关注。为了让2027年领最低工资（全年18,004欧元）的人不缴个人所得税，法令提高“工作收入扣减”：从2027年起，全年工作毛收入不超过18,004欧元的，应纳个税最多减1,033.58欧元；收入在18,004至23,171.89欧元之间的，扣减逐步减少，到23,171.89欧元为零。雇主每月预扣的个税同步减少，因此领最低工资的人一般不会被预扣。\",\"before\":\"现行个税法第61条附加条款已有同名的工作收入扣减，但金额按2026年最低工资设计；2026年的具体金额和收入区间本轮未核对，此处不填。\",\"after\":\"2027年起：条件是工作毛收入（来自雇佣或公职关系）低于23,171.89欧元，且其他非免税收入不超过6,500欧元。工作毛收入≤18,004欧元：每年减1,033.58欧元；18,004—23,171.89欧元之间：减1,033.58欧元−0.2×(收入−18,004)。扣减额不能超过与工作收入对应的国家和自治区应纳税额部分（不会变成退钱）。预扣：雇主按同样的金额和公式减少全年预扣，减到零为止。\",\"impact\":\"举例（假设）：雇员甲2027年全年工作毛收入18,004欧元、没有其他收入，扣减为1,033.58欧元，但最多只能抵掉对应的应纳税额，结果一般是不缴个税、也不被预扣。雇员乙全年20,000欧元：扣减=1,033.58−0.2×(20,000−18,004)=1,033.58−399.20=634.38欧元，应纳个税因此减少634.38欧元（以他本来要缴的税额为限）。雇员丙全年23,500欧元：超过23,171.89欧元，没有这项扣减。\",\"limits\":\"这是王家法令-法规：若未在期限内获众议院确认即失效；众议院也可决定按法案程序审议修改。本站没有核对2026年的扣减金额，因此不说明比2026年多减多少。巴斯克和纳瓦拉有自己的个税制度，是否适用本站未核。法令同一文本中的地区财政拨款措施（第一章）不在本解读范围内。2027年最低工资本身见单独解读。\",\"effectiveDateKind\":\"application\",\"verifiedAt\":\"2026-11-21\",\"lastEventDate\":\"2026-11-19\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2026-12-17\",\"nextLabel\":\"众议院确认期限（颁布后30天）\",\"disputed\":false,\"dispute\":\"\",\"sources\":[{\"id\":\"rdl38\",\"title\":\"官方公报：第38/2026号王家法令-法规（最低工资者个税扣减）\",\"url\":\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120\",\"publisher\":\"Agencia Estatal Boletín Oficial del Estado\",\"kind\":\"law\",\"note\":\"序言（个税措施目的）；第5条（修改个税法第61条附加条款：1,033.58欧元、18,004和23,171.89欧元、其他收入6,500欧元）；第6条（个税条例第85条预扣）；最后条款四（11月19日生效，第一章2027年1月1日）。\"},{\"id\":\"smi\",\"title\":\"官方公报：第1013/2026号王家法令（2027年最低工资）\",\"url\":\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189\",\"publisher\":\"Agencia Estatal Boletín Oficial del Estado\",\"kind\":\"law\",\"note\":\"2027年最低工资：每月1,286欧元，全年不少于18,004欧元。\"}],\"rules\":[{\"title\":\"谁能扣\",\"detail\":\"工作毛收入低于23,171.89欧元，且其他非免税收入不超过6,500欧元的纳税人。\",\"sourceId\":\"rdl38\"},{\"title\":\"扣多少\",\"detail\":\"工作毛收入≤18,004欧元：1,033.58欧元；18,004—23,171.89欧元：1,033.58−0.2×(收入−18,004)。以对应的应纳税额为限。\",\"sourceId\":\"rdl38\"},{\"title\":\"预扣同步减少\",\"detail\":\"雇主计算预扣时按同样金额减少，不能变成负数。\",\"sourceId\":\"rdl38\"}],\"dateExplanation\":\"11月17日签署，11月18日公布，11月19日生效；个税扣减和预扣修改从2027年1月1日起计算（卡片日期）。确认期限按颁布后30天计为12月17日前后。\",\"events\":[{\"id\":\"signed-1117\",\"date\":\"2026-11-17\",\"kind\":\"adopted\",\"title\":\"部长会议通过、国王签署\",\"detail\":\"王家法令-法规第38/2026号。\",\"sourceId\":\"rdl38\"},{\"id\":\"published-1118\",\"date\":\"2026-11-18\",\"kind\":\"published\",\"title\":\"官方公报公布\",\"detail\":\"2026年第287号国家公报。\",\"sourceId\":\"rdl38\"},{\"id\":\"in-force-1119\",\"date\":\"2026-11-19\",\"kind\":\"effective\",\"title\":\"法令生效\",\"detail\":\"个税条款从2027年1月1日起计算。\",\"sourceId\":\"rdl38\"},{\"id\":\"tax-2027\",\"date\":\"2027-01-01\",\"kind\":\"scheduled\",\"title\":\"新的工作收入扣减和预扣开始计算\",\"detail\":\"第5、6条“自2027年1月1日起”。\",\"sourceId\":\"rdl38\"}]}"
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "version": 2,
+    "data": "{\"originalLanguage\":\"es\",\"id\":\"es-irpf-smi-2027-deduction\",\"officialId\":\"BOE-A-2026-24120; Real Decreto-ley 38/2026\",\"title\":\"西班牙：2027年起年工作收入不超过18,004欧元的雇员个税最多减1,033.58欧元，领最低工资者不缴个税、不被预扣\",\"originalTitle\":\"Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.\",\"region\":\"ES\",\"topic\":\"税收\",\"tags\":[\"税收\",\"工资\"],\"phase\":\"adopted\",\"status\":\"adopted\",\"statusNote\":\"众议院11月26日确认第38/2026号皇家法令法，决议11月28日刊入国家公报。个税扣减与预扣调整从2027年1月1日起适用。\",\"nextKind\":\"implementation\",\"summary\":\"在西班牙领工资、全年工作收入较低的雇员需要关注。为了让2027年领最低工资（全年18,004欧元）的人不缴个人所得税，法令提高“工作收入扣减”：从2027年起，全年工作毛收入不超过18,004欧元的，应纳个税最多减1,033.58欧元；收入在18,004至23,171.89欧元之间的，扣减逐步减少，到23,171.89欧元为零。雇主每月预扣的个税同步减少，因此领最低工资的人一般不会被预扣。\",\"before\":\"现行个税法第61条附加条款已有同名的工作收入扣减，但金额按2026年最低工资设计；2026年的具体金额和收入区间本轮未核对，此处不填。\",\"after\":\"2027年起：条件是工作毛收入（来自雇佣或公职关系）低于23,171.89欧元，且其他非免税收入不超过6,500欧元。工作毛收入≤18,004欧元：每年减1,033.58欧元；18,004—23,171.89欧元之间：减1,033.58欧元−0.2×(收入−18,004)。扣减额不能超过与工作收入对应的国家和自治区应纳税额部分（不会变成退钱）。预扣：雇主按同样的金额和公式减少全年预扣，减到零为止。\",\"impact\":\"举例（假设）：雇员甲2027年全年工作毛收入18,004欧元、没有其他收入，扣减为1,033.58欧元，但最多只能抵掉对应的应纳税额，结果一般是不缴个税、也不被预扣。雇员乙全年20,000欧元：扣减=1,033.58−0.2×(20,000−18,004)=1,033.58−399.20=634.38欧元，应纳个税因此减少634.38欧元（以他本来要缴的税额为限）。雇员丙全年23,500欧元：超过23,171.89欧元，没有这项扣减。\",\"limits\":\"扣减受工作收入对应税额限制。巴斯克和纳瓦拉适用独立税制，须另核当地规定。\",\"effectiveDateKind\":\"application\",\"verifiedAt\":\"2026-12-12\",\"lastEventDate\":\"2026-11-28\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2027-01-01\",\"nextLabel\":\"扣减和预扣调整适用\",\"disputed\":false,\"dispute\":\"\",\"sources\":[{\"id\":\"rdl38\",\"title\":\"官方公报：第38/2026号王家法令-法规（最低工资者个税扣减）\",\"url\":\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120\",\"publisher\":\"Agencia Estatal Boletín Oficial del Estado\",\"kind\":\"law\",\"note\":\"序言（个税措施目的）；第5条（修改个税法第61条附加条款：1,033.58欧元、18,004和23,171.89欧元、其他收入6,500欧元）；第6条（个税条例第85条预扣）；最后条款四（11月19日生效，第一章2027年1月1日）。\"},{\"id\":\"smi\",\"title\":\"官方公报：第1013/2026号王家法令（2027年最低工资）\",\"url\":\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189\",\"publisher\":\"Agencia Estatal Boletín Oficial del Estado\",\"kind\":\"law\",\"note\":\"2027年最低工资：每月1,286欧元，全年不少于18,004欧元。\"},{\"id\":\"review-39\",\"url\":\"https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25021.pdf\",\"publisher\":\"BOE\",\"kind\":\"law\",\"title\":\"众议院确认法令的决议已刊登\",\"note\":\"众议院11月26日确认第38/2026号皇家法令法，决议11月28日刊入国家公报。个税扣减与预扣调整从2027年1月1日起适用。\"}],\"rules\":[{\"title\":\"谁能扣\",\"detail\":\"工作毛收入低于23,171.89欧元，且其他非免税收入不超过6,500欧元的纳税人。\",\"sourceId\":\"rdl38\"},{\"title\":\"扣多少\",\"detail\":\"工作毛收入≤18,004欧元：1,033.58欧元；18,004—23,171.89欧元：1,033.58−0.2×(收入−18,004)。以对应的应纳税额为限。\",\"sourceId\":\"rdl38\"},{\"title\":\"预扣同步减少\",\"detail\":\"雇主计算预扣时按同样金额减少，不能变成负数。\",\"sourceId\":\"rdl38\"}],\"dateExplanation\":\"众议院11月26日确认第38/2026号皇家法令法，决议11月28日刊入国家公报。个税扣减与预扣调整从2027年1月1日起适用。\",\"events\":[{\"id\":\"signed-1117\",\"date\":\"2026-11-17\",\"kind\":\"adopted\",\"title\":\"部长会议通过、国王签署\",\"detail\":\"王家法令-法规第38/2026号。\",\"sourceId\":\"rdl38\"},{\"id\":\"published-1118\",\"date\":\"2026-11-18\",\"kind\":\"published\",\"title\":\"官方公报公布\",\"detail\":\"2026年第287号国家公报。\",\"sourceId\":\"rdl38\"},{\"id\":\"in-force-1119\",\"date\":\"2026-11-19\",\"kind\":\"effective\",\"title\":\"法令生效\",\"detail\":\"个税条款从2027年1月1日起计算。\",\"sourceId\":\"rdl38\"},{\"id\":\"tax-2027\",\"date\":\"2027-01-01\",\"kind\":\"scheduled\",\"title\":\"新的工作收入扣减和预扣开始计算\",\"detail\":\"第5、6条“自2027年1月1日起”。\",\"sourceId\":\"rdl38\"},{\"id\":\"review-review-39-2026-11-28\",\"date\":\"2026-11-28\",\"kind\":\"published\",\"title\":\"众议院确认法令的决议已刊登\",\"detail\":\"众议院11月26日确认第38/2026号皇家法令法，决议11月28日刊入国家公报。个税扣减与预扣调整从2027年1月1日起适用。\",\"sourceId\":\"review-39\"}]}"
   },
   {
     "id": "es-minimum-wage-2027",
@@ -529,5 +529,311 @@
     "updated_at": "2026-12-12T00:23:34.113Z",
     "version": 2,
     "data": "{\"originalLanguage\":\"en\",\"id\":\"eu-vat-oss-energy-supplies-2027\",\"officialId\":\"Council Directive (EU) 2025/516 (ViDA) – OSS for electricity, gas, heat and cooling from 1 January 2027\",\"title\":\"欧盟2027年扩大一站式增值税申报：跨境供电、供气、供热和供冷均可选择\",\"originalTitle\":\"VAT obligations for electricity suppliers made simpler\",\"region\":\"EU\",\"topic\":\"税务\",\"tags\":[\"增值税\",\"一站式申报\",\"充电桩\"],\"phase\":\"adopted\",\"status\":\"adopted\",\"nextKind\":\"implementation\",\"summary\":\"从2027年1月1日起，向其他成员国消费者供应电力、天然气、热能或冷能的企业可选择在一个成员国登记，按季度合并申报和缴纳增值税。例如，电动车跨境充电仍按充电地税率征税。2028年7月1日制度扩围后，这些供应继续适用。\",\"before\":\"在其他成员国向消费者供电（例如充电）的企业，通常须在每个相关国家分别办理增值税登记和申报。\",\"after\":\"2027年1月1日起，可以选择使用欧盟OSS：一个成员国登记、每季度一份申报、一次缴款，由登记国税务机关处理。至2028年6月30日，这些供应在OSS中按“欧盟内远程销售货物”处理；2028年7月1日起随OSS的扩大继续纳入。同日生效的其他澄清：小企业跨境销售低于每年1万欧元时可继续收本国增值税，只计算从本国发出的货物；平台“视同供应商”规则也适用于向公共机构、小企业等“四类”买方的销售。\",\"impact\":\"消费者的充电价格本身不因此改变：增值税仍按充电所在国税率收取。变化在企业的手续上。假设例子：一家在荷兰设立、在德国和比利时也运营充电桩的公司，2027年起可以只在荷兰通过OSS申报德国和比利时的增值税，按德国、比利时各自的税率计算。\",\"limits\":\"本站读了欧盟委员会税务与海关总司12月8日的新闻，未重新读指令(EU) 2025/516条文。德国税务机关的具体办理方式（联邦中央税务局的OSS登记）本站未核实。“可以选择”意味着企业也可以继续在各国分别登记。\",\"effectiveDateKind\":\"application\",\"verifiedAt\":\"2026-12-12\",\"lastEventDate\":\"2026-12-08\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2028-07-01\",\"nextLabel\":\"OSS进一步扩大（数字时代增值税下一阶段）\",\"disputed\":false,\"dispute\":\"\",\"sources\":[{\"id\":\"taxud-1208\",\"title\":\"欧盟委员会：电力供应商的增值税义务简化\",\"url\":\"https://taxation-customs.ec.europa.eu/news/vat-obligations-electricity-suppliers-made-simpler-2026-12-08_en\",\"publisher\":\"European Commission, Directorate-General for Taxation and Customs Union\",\"kind\":\"government\",\"note\":\"12月8日：2027年1月1日起跨国供电（含充电桩）、供气、供热、供冷可用OSS；至2028年6月30日按远程销售处理，7月1日起纳入扩大的OSS；税率仍按充电所在国；小企业1万欧元门槛和平台规则的澄清。\"}],\"dateExplanation\":\"2025年3月11日：理事会通过“数字时代增值税”一揽子；2027年1月1日：能源供应可用OSS；2028年7月1日：OSS进一步扩大。\",\"events\":[{\"id\":\"vida-adopted\",\"date\":\"2025-03-11\",\"kind\":\"adopted\",\"title\":\"理事会通过“数字时代增值税”一揽子\",\"detail\":\"包括本项OSS扩展。\",\"sourceId\":\"taxud-1208\"},{\"id\":\"commission-notice-1208\",\"date\":\"2026-12-08\",\"kind\":\"proposal\",\"title\":\"委员会发布适用说明\",\"detail\":\"更新增值税电商规则说明和OSS指南。\",\"sourceId\":\"taxud-1208\"},{\"id\":\"applies-0101\",\"date\":\"2027-01-01\",\"kind\":\"scheduled\",\"title\":\"能源供应可使用OSS\",\"detail\":\"企业自愿选择。\",\"sourceId\":\"taxud-1208\"},{\"id\":\"oss-extension-0701\",\"date\":\"2028-07-01\",\"kind\":\"scheduled\",\"title\":\"OSS进一步扩大\",\"detail\":\"能源供应继续纳入扩大的OSS。\",\"sourceId\":\"taxud-1208\"}]}"
+  },
+  {
+    "id": "fr-tobacco-prices-2026",
+    "region": "FR",
+    "phase": "adopted",
+    "topic": "公共卫生",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"fr-tobacco-prices-2026\",\"region\":\"FR\",\"officialId\":\"Service Public A16993\",\"originalLanguage\":\"fr\",\"originalTitle\":\"Les prix du tabac vont augmenter le 1er janvier 2027\",\"title\":\"法国本土部分卷烟及手卷烟草的零售价将于2027年1月1日上调\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共卫生\",\"summary\":\"11月25日的命令调整本土烟价，部分20支装卷烟每包最多涨1.40欧元。\",\"before\":\"现行零售价按海关价目表逐项确定。\",\"after\":\"11月25日的命令调整本土烟价，部分20支装卷烟每包最多涨1.40欧元。 雪茄、加热烟草和手卷烟草也涉及调价。\",\"impact\":\"雪茄、加热烟草和手卷烟草也涉及调价。\",\"limits\":\"具体涨幅按产品查表，后续调价日程仍属预告。\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2027-01-01\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-1\",\"url\":\"https://www.service-public.gouv.fr/particuliers/actualites/A16993\",\"publisher\":\"Service Public\",\"kind\":\"government\",\"title\":\"法国本土部分卷烟及手卷烟草的零售价将于2027年1月1日上调\",\"note\":\"11月25日的命令调整本土烟价，部分20支装卷烟每包最多涨1.40欧元。\"}],\"events\":[{\"id\":\"review-review-1-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"published\",\"title\":\"法国本土部分卷烟及手卷烟草的零售价将于2027年1月1日上调\",\"detail\":\"11月25日的命令调整本土烟价，部分20支装卷烟每包最多涨1.40欧元。\",\"sourceId\":\"review-1\"}],\"effectiveDateKind\":\"application\",\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "fr-pension-calendar-2026",
+    "region": "FR",
+    "phase": "adopted",
+    "topic": "养老金",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"fr-pension-calendar-2026\",\"region\":\"FR\",\"officialId\":\"Service Public A18602\",\"originalLanguage\":\"fr\",\"originalTitle\":\"Pensions de retraite : le calendrier des paiements en 2027\",\"title\":\"法国公布主要养老保险机构2027年养老金发放日历\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"养老金\",\"summary\":\"2027年1月，Agirc-Arrco和阿尔萨斯摩泽尔Carsat在4日发款，CNRACL在27日，国家公务员养老金在28日。\",\"before\":\"各养老机构发放周期不同。\",\"after\":\"2027年1月，Agirc-Arrco和阿尔萨斯摩泽尔Carsat在4日发款，CNRACL在27日，国家公务员养老金在28日。 Cnav和MSA一般在2月9日发放1月养老金。\",\"impact\":\"Cnav和MSA一般在2月9日发放1月养老金。\",\"limits\":\"银行入账日可能晚于发款日。\",\"effectiveDate\":null,\"nextDate\":\"2027-01-04\",\"nextLabel\":\"首批养老金发款\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-2\",\"url\":\"https://www.service-public.gouv.fr/particuliers/actualites/A18602\",\"publisher\":\"Service Public\",\"kind\":\"government\",\"title\":\"法国公布主要养老保险机构2027年养老金发放日历\",\"note\":\"2027年1月，Agirc-Arrco和阿尔萨斯摩泽尔Carsat在4日发款，CNRACL在27日，国家公务员养老金在28日。\"}],\"events\":[{\"id\":\"review-review-2-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"法国公布主要养老保险机构2027年养老金发放日历\",\"detail\":\"2027年1月，Agirc-Arrco和阿尔萨斯摩泽尔Carsat在4日发款，CNRACL在27日，国家公务员养老金在28日。\",\"sourceId\":\"review-2\"}],\"nextKind\":\"scheduled\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "fr-apa-home-2026",
+    "region": "FR",
+    "phase": "adopted",
+    "topic": "社会照护",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"fr-apa-home-2026\",\"region\":\"FR\",\"officialId\":\"Service Public A17778\",\"originalLanguage\":\"fr\",\"originalTitle\":\"Apa à domicile : la participation financière des bénéficiaires recalculée à partir du 1er janvier 2027\",\"title\":\"法国居家自主生活津贴部分领取人的自付金额将从2027年1月1日起重新计算\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"社会照护\",\"summary\":\"新标准下，月资源不超过941.37欧元免自付，超过该值至3,466.83欧元按比例自付0至90%，再高自付90%。\",\"before\":\"居家APA根据资源和获批照护计划计算自付额。\",\"after\":\"新标准下，月资源不超过941.37欧元免自付，超过该值至3,466.83欧元按比例自付0至90%，再高自付90%。 新申请从元旦适用，既有领取人从此后的年度复核起重算。\",\"impact\":\"新申请从元旦适用，既有领取人从此后的年度复核起重算。\",\"limits\":\"百分比针对获批计划内个人负担的部分。\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2027-01-01\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-4\",\"url\":\"https://www.service-public.gouv.fr/particuliers/actualites/A17778\",\"publisher\":\"Service Public\",\"kind\":\"government\",\"title\":\"法国居家自主生活津贴部分领取人的自付金额将从2027年1月1日起重新计算\",\"note\":\"新标准下，月资源不超过941.37欧元免自付，超过该值至3,466.83欧元按比例自付0至90%，再高自付90%。\"}],\"events\":[{\"id\":\"review-review-4-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"published\",\"title\":\"法国居家自主生活津贴部分领取人的自付金额将从2027年1月1日起重新计算\",\"detail\":\"新标准下，月资源不超过941.37欧元免自付，超过该值至3,466.83欧元按比例自付0至90%，再高自付90%。\",\"sourceId\":\"review-4\"}],\"effectiveDateKind\":\"application\",\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "gb-mineworkers-transfer-2026",
+    "region": "GB",
+    "phase": "adopted",
+    "topic": "养老金",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"gb-mineworkers-transfer-2026\",\"region\":\"GB\",\"officialId\":\"https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer\",\"originalLanguage\":\"en\",\"originalTitle\":\"Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer\",\"title\":\"英国矿工养老金计划将获12亿英镑转入，预计2027年4月起每周养老金增加约18英镑，追溯至2024年11月\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"养老金\",\"summary\":\"政府宣布向计划转入12亿英镑，预计从2027年4月起每周平均多领约18英镑。\",\"before\":\"本次安排涉及矿工养老金计划的储备资金。\",\"after\":\"政府宣布向计划转入12亿英镑，预计从2027年4月起每周平均多领约18英镑。 增额追溯至2024年11月。\",\"impact\":\"增额追溯至2024年11月。\",\"limits\":\"估算仅针对该计划成员，个人金额会有差别。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-04\",\"sources\":[{\"id\":\"review-5\",\"url\":\"https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer\",\"publisher\":\"GOV.UK\",\"kind\":\"government\",\"title\":\"英国矿工养老金计划将获12亿英镑转入，预计2027年4月起每周养老金增加约18英镑，追溯至2024年11月\",\"note\":\"政府宣布向计划转入12亿英镑，预计从2027年4月起每周平均多领约18英镑。\"}],\"events\":[{\"id\":\"review-review-5-2026-12-04\",\"date\":\"2026-12-04\",\"kind\":\"published\",\"title\":\"英国矿工养老金计划将获12亿英镑转入，预计2027年4月起每周养老金增加约18英镑，追溯至2024年11月\",\"detail\":\"政府宣布向计划转入12亿英镑，预计从2027年4月起每周平均多领约18英镑。\",\"sourceId\":\"review-5\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "gb-payroll-agents-2026",
+    "region": "GB",
+    "phase": "adopted",
+    "topic": "财政",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"gb-payroll-agents-2026\",\"region\":\"GB\",\"officialId\":\"https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin\",\"originalLanguage\":\"en\",\"originalTitle\":\"December 2026 issue of the employer bulletin\",\"title\":\"英国收费工资代理登记窗口将于2027年2月17日关闭\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"财政\",\"summary\":\"税务顾问登记窗口已开放，适用的收费工资代理须在2027年2月17日午夜截止前完成登记。\",\"before\":\"部分收费代理已开通代理服务账户。\",\"after\":\"税务顾问登记窗口已开放，适用的收费工资代理须在2027年2月17日午夜截止前完成登记。 代理应先用税务部门的在线工具核对适用范围。\",\"impact\":\"代理应先用税务部门的在线工具核对适用范围。\",\"limits\":\"已有代理服务账户的无需重复登记。\",\"effectiveDate\":null,\"nextDate\":\"2027-02-17\",\"nextLabel\":\"代理登记截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-6\",\"url\":\"https://www.gov.uk/government/publications/employer-bulletin-december-2026/december-2026-issue-of-the-employer-bulletin\",\"publisher\":\"HMRC\",\"kind\":\"government\",\"title\":\"英国收费工资代理登记窗口将于2027年2月17日关闭\",\"note\":\"税务顾问登记窗口已开放，适用的收费工资代理须在2027年2月17日午夜截止前完成登记。\"}],\"events\":[{\"id\":\"review-review-6-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"published\",\"title\":\"英国收费工资代理登记窗口将于2027年2月17日关闭\",\"detail\":\"税务顾问登记窗口已开放，适用的收费工资代理须在2027年2月17日午夜截止前完成登记。\",\"sourceId\":\"review-6\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "it-inps-december-2026",
+    "region": "IT",
+    "phase": "adopted",
+    "topic": "家庭补助",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"it-inps-december-2026\",\"region\":\"IT\",\"officialId\":\"https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html\",\"originalLanguage\":\"it\",\"originalTitle\":\"Date e scadenze per ADI, AUU e Carta \\\"Dedicata a te\\\" a dicembre 2026\",\"title\":\"意大利公布12月家庭补助发放安排，500欧元食品卡须在12月16日前（含当天）首次消费\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"家庭补助\",\"summary\":\"500欧元食品卡最迟12月16日须在参与商户首次购买基本食品，否则失去全部额度。\",\"before\":\"食品卡领取后仍须完成首次购物。\",\"after\":\"500欧元食品卡最迟12月16日须在参与商户首次购买基本食品，否则失去全部额度。 包容补助新批及补发安排在15日，常规发款在23日。金额无变化的子女补助在16至17日发放。\",\"impact\":\"包容补助新批及补发安排在15日，常规发款在23日。金额无变化的子女补助在16至17日发放。\",\"limits\":\"食品卡不含酒类。子女补助新增或变更通常在月底最后一周处理。\",\"effectiveDate\":null,\"nextDate\":\"2026-12-16\",\"nextLabel\":\"食品卡首次消费截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-03\",\"sources\":[{\"id\":\"review-7\",\"url\":\"https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html\",\"publisher\":\"INPS\",\"kind\":\"government\",\"title\":\"意大利公布12月家庭补助发放安排，500欧元食品卡须在12月16日前（含当天）首次消费\",\"note\":\"500欧元食品卡最迟12月16日须在参与商户首次购买基本食品，否则失去全部额度。\"}],\"events\":[{\"id\":\"review-review-7-2026-12-03\",\"date\":\"2026-12-03\",\"kind\":\"published\",\"title\":\"意大利公布12月家庭补助发放安排，500欧元食品卡须在12月16日前（含当天）首次消费\",\"detail\":\"500欧元食品卡最迟12月16日须在参与商户首次购买基本食品，否则失去全部额度。\",\"sourceId\":\"review-7\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-december-closure-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-december-closure-2026\",\"region\":\"US\",\"officialId\":\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/\",\"originalLanguage\":\"en\",\"originalTitle\":\"Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026\",\"title\":\"美国联邦行政部门12月24日原则上关闭，部分机构和人员可按要求继续工作\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共管理\",\"summary\":\"总统令安排联邦行政部门和机构在2026年12月24日关闭，原则上免除当天出勤。\",\"before\":\"12月24日原为联邦行政部门工作日。\",\"after\":\"总统令安排联邦行政部门和机构在2026年12月24日关闭，原则上免除当天出勤。 办理联邦业务前应核对当天开放安排。\",\"impact\":\"办理联邦业务前应核对当天开放安排。\",\"limits\":\"机构负责人可因公共需要等原因要求部分单位或人员照常工作。\",\"effectiveDate\":\"2026-12-24\",\"nextDate\":\"2026-12-24\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-8\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国联邦行政部门12月24日原则上关闭，部分机构和人员可按要求继续工作\",\"note\":\"总统令安排联邦行政部门和机构在2026年12月24日关闭，原则上免除当天出勤。\"}],\"events\":[{\"id\":\"review-review-8-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"美国联邦行政部门12月24日原则上关闭，部分机构和人员可按要求继续工作\",\"detail\":\"总统令安排联邦行政部门和机构在2026年12月24日关闭，原则上免除当天出勤。\",\"sourceId\":\"review-8\"}],\"effectiveDateKind\":\"application\",\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-consular-considerations-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "移民",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-consular-considerations-2026\",\"region\":\"US\",\"officialId\":\"https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/\",\"originalLanguage\":\"en\",\"originalTitle\":\"Protecting Americans from Foreign Extremism\",\"title\":\"美国发布应对境外极端主义的行政令\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"移民\",\"summary\":\"行政令第3条要求审查申请人是否参与或支持人口贩运、针对女性的暴力等列明行为。\",\"before\":\"领事官员依据移民法审查签证申请。\",\"after\":\"行政令第3条要求审查申请人是否参与或支持人口贩运、针对女性的暴力等列明行为。 移民签证还要考虑申请人是否敌视美国公民、文化、政府、制度或立国原则。\",\"impact\":\"移民签证还要考虑申请人是否敌视美国公民、文化、政府、制度或立国原则。\",\"limits\":\"该条列明审查因素，不能据此推断某一申请必然被拒。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-9\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国发布应对境外极端主义的行政令\",\"note\":\"行政令第3条要求审查申请人是否参与或支持人口贩运、针对女性的暴力等列明行为。\"}],\"events\":[{\"id\":\"review-review-9-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"美国发布应对境外极端主义的行政令\",\"detail\":\"行政令第3条要求审查申请人是否参与或支持人口贩运、针对女性的暴力等列明行为。\",\"sourceId\":\"review-9\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-national-compact-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "公共安全",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-national-compact-2026\",\"region\":\"US\",\"officialId\":\"https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/\",\"originalLanguage\":\"en\",\"originalTitle\":\"Establishing the National Compact to Defeat Violent Crime\",\"title\":\"美国发布建立全国打击暴力犯罪合作机制的行政令\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共安全\",\"summary\":\"行政令要求建立全国合作机制，推动联邦与参与州协作减少暴力犯罪。\",\"before\":\"各州参与联邦合作项目的情况不同。\",\"after\":\"行政令要求建立全国合作机制，推动联邦与参与州协作减少暴力犯罪。 参与州可能在相关联邦拨款中获得优先考虑。\",\"impact\":\"参与州可能在相关联邦拨款中获得优先考虑。\",\"limits\":\"优先安排受法律限制，参与不保证获款。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-10\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国发布建立全国打击暴力犯罪合作机制的行政令\",\"note\":\"行政令要求建立全国合作机制，推动联邦与参与州协作减少暴力犯罪。\"}],\"events\":[{\"id\":\"review-review-10-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"美国发布建立全国打击暴力犯罪合作机制的行政令\",\"detail\":\"行政令要求建立全国合作机制，推动联邦与参与州协作减少暴力犯罪。\",\"sourceId\":\"review-10\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-douglas-port-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "交通",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-douglas-port-2026\",\"region\":\"US\",\"officialId\":\"https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/\",\"originalLanguage\":\"en\",\"originalTitle\":\"Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry\",\"title\":\"美国签发道格拉斯商业陆路口岸建设和运营许可\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"交通\",\"summary\":\"许可涵盖亚利桑那州道格拉斯商业陆路口岸的建设、运营和维护。\",\"before\":\"新建跨境口岸需要总统许可。\",\"after\":\"许可涵盖亚利桑那州道格拉斯商业陆路口岸的建设、运营和维护。 获许可方须在五年内开工，否则许可失效。\",\"impact\":\"获许可方须在五年内开工，否则许可失效。\",\"limits\":\"签发许可尚不能确定通车日期。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-11\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国签发道格拉斯商业陆路口岸建设和运营许可\",\"note\":\"许可涵盖亚利桑那州道格拉斯商业陆路口岸的建设、运营和维护。\"}],\"events\":[{\"id\":\"review-review-11-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"美国签发道格拉斯商业陆路口岸建设和运营许可\",\"detail\":\"许可涵盖亚利桑那州道格拉斯商业陆路口岸的建设、运营和维护。\",\"sourceId\":\"review-11\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-civilian-cyber-inventory-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "网络安全",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-civilian-cyber-inventory-2026\",\"region\":\"US\",\"officialId\":\"NSPM-19\",\"originalLanguage\":\"en\",\"originalTitle\":\"National Security Presidential Memorandum/NSPM-19\",\"title\":\"美国发布人工智能发展背景下加强网络安全的总统备忘录\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"网络安全\",\"summary\":\"第19号国家安全总统备忘录要求在30天内建立联邦民用机构面向互联网的信息资产动态清单。\",\"before\":\"各机构分别管理联邦民用信息资产。\",\"after\":\"第19号国家安全总统备忘录要求在30天内建立联邦民用机构面向互联网的信息资产动态清单。 相关机构须配合核对所管理的信息资产。\",\"impact\":\"相关机构须配合核对所管理的信息资产。\",\"limits\":\"该期限针对政府内部任务，不能套用于所有企业。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-12\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国发布人工智能发展背景下加强网络安全的总统备忘录\",\"note\":\"第19号国家安全总统备忘录要求在30天内建立联邦民用机构面向互联网的信息资产动态清单。\"}],\"events\":[{\"id\":\"review-review-12-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"美国发布人工智能发展背景下加强网络安全的总统备忘录\",\"detail\":\"第19号国家安全总统备忘录要求在30天内建立联邦民用机构面向互联网的信息资产动态清单。\",\"sourceId\":\"review-12\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-doj-succession-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-doj-succession-2026\",\"region\":\"US\",\"officialId\":\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/\",\"originalLanguage\":\"en\",\"originalTitle\":\"Providing An Order Of Succession Within The Department of Justice\",\"title\":\"美国行政令规定司法部职务代理顺序\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共管理\",\"summary\":\"行政令将副部长、助理部长（Associate Attorney General）和联邦政府首席诉讼律师列为前三位代理人选。\",\"before\":\"司法部长无法履职时适用联邦职位空缺规则。\",\"after\":\"行政令将副部长、助理部长（Associate Attorney General）和联邦政府首席诉讼律师列为前三位代理人选。 职位空缺或暂时无法履职时依序考察资格。\",\"impact\":\"职位空缺或暂时无法履职时依序考察资格。\",\"limits\":\"须符合职位空缺法，总统可依法另行指定。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-13\",\"url\":\"https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/\",\"publisher\":\"The White House\",\"kind\":\"government\",\"title\":\"美国行政令规定司法部职务代理顺序\",\"note\":\"行政令将副部长、助理部长（Associate Attorney General）和联邦政府首席诉讼律师列为前三位代理人选。\"}],\"events\":[{\"id\":\"review-review-13-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"published\",\"title\":\"美国行政令规定司法部职务代理顺序\",\"detail\":\"行政令将副部长、助理部长（Associate Attorney General）和联邦政府首席诉讼律师列为前三位代理人选。\",\"sourceId\":\"review-13\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-digital-asset-corrections-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "财政",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-digital-asset-corrections-2026\",\"region\":\"US\",\"officialId\":\"IR-2026-151\",\"originalLanguage\":\"en\",\"originalTitle\":\"IRS reminder: Taxpayers can correct digital asset reporting errors\",\"title\":\"美国国税局提醒纳税人更正数字资产申报，即使未收到1099-DA表也须申报应税交易\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"财政\",\"summary\":\"国税局提醒，检查前及时提交符合条件的更正申报，可能避免少缴部分20%的准确性罚款。\",\"before\":\"即使没有收到1099-DA表，应税数字资产交易也须申报。\",\"after\":\"国税局提醒，检查前及时提交符合条件的更正申报，可能避免少缴部分20%的准确性罚款。 应逐笔核对交易记录并补缴税款和利息。\",\"impact\":\"应逐笔核对交易记录并补缴税款和利息。\",\"limits\":\"欺诈不适用。故意违规者须另行评估自愿披露程序。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-14\",\"url\":\"https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors\",\"publisher\":\"IRS\",\"kind\":\"government\",\"title\":\"美国国税局提醒纳税人更正数字资产申报，即使未收到1099-DA表也须申报应税交易\",\"note\":\"国税局提醒，检查前及时提交符合条件的更正申报，可能避免少缴部分20%的准确性罚款。\"}],\"events\":[{\"id\":\"review-review-14-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"美国国税局提醒纳税人更正数字资产申报，即使未收到1099-DA表也须申报应税交易\",\"detail\":\"国税局提醒，检查前及时提交符合条件的更正申报，可能避免少缴部分20%的准确性罚款。\",\"sourceId\":\"review-14\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-schedule-f-country-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "财务披露",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-schedule-f-country-2026\",\"region\":\"US\",\"officialId\":\"IR-2026-150\",\"originalLanguage\":\"en\",\"originalTitle\":\"IRS updates the form exempt organizations use to report activities outside the US to improve transparency\",\"title\":\"美国免税组织境外活动申报表改为按国家列报\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"财务披露\",\"summary\":\"2026纳税年度起，适用的990表附表F改为按国家列报。\",\"before\":\"免税组织此前按地区列报境外活动。\",\"after\":\"2026纳税年度起，适用的990表附表F改为按国家列报。 申报组织需按国家整理境外活动资料。\",\"impact\":\"申报组织需按国家整理境外活动资料。\",\"limits\":\"存在具体人身安全、拘留或运营风险时可按指引采用例外。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-08\",\"sources\":[{\"id\":\"review-15\",\"url\":\"https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency\",\"publisher\":\"IRS\",\"kind\":\"government\",\"title\":\"美国免税组织境外活动申报表改为按国家列报\",\"note\":\"2026纳税年度起，适用的990表附表F改为按国家列报。\"}],\"events\":[{\"id\":\"review-review-15-2026-12-08\",\"date\":\"2026-12-08\",\"kind\":\"published\",\"title\":\"美国免税组织境外活动申报表改为按国家列报\",\"detail\":\"2026纳税年度起，适用的990表附表F改为按国家列报。\",\"sourceId\":\"review-15\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "us-savers-match-2026",
+    "region": "US",
+    "phase": "adopted",
+    "topic": "养老金",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"us-savers-match-2026\",\"region\":\"US\",\"officialId\":\"IR-2026-148\",\"originalLanguage\":\"en\",\"originalTitle\":\"IRS reminder: Saver’s Match begins in 2027\",\"title\":\"美国国税局提醒中低收入储户关注2027年起的联邦退休储蓄配套缴款\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"养老金\",\"summary\":\"2027年起，符合条件者每人首2,000美元退休储蓄可获最高50%的联邦配套缴款。\",\"before\":\"现行储蓄优惠采用税收抵免。\",\"after\":\"2027年起，符合条件者每人首2,000美元退休储蓄可获最高50%的联邦配套缴款。 2027年缴款最早在2028年报税时申领，每人最高1,000美元。\",\"impact\":\"2027年缴款最早在2028年报税时申领，每人最高1,000美元。\",\"limits\":\"金额取决于收入和合格缴款，资金进入指定退休账户。\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2027-01-01\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-03\",\"sources\":[{\"id\":\"review-16\",\"url\":\"https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027\",\"publisher\":\"IRS\",\"kind\":\"government\",\"title\":\"美国国税局提醒中低收入储户关注2027年起的联邦退休储蓄配套缴款\",\"note\":\"2027年起，符合条件者每人首2,000美元退休储蓄可获最高50%的联邦配套缴款。\"}],\"events\":[{\"id\":\"review-review-16-2026-12-03\",\"date\":\"2026-12-03\",\"kind\":\"published\",\"title\":\"美国国税局提醒中低收入储户关注2027年起的联邦退休储蓄配套缴款\",\"detail\":\"2027年起，符合条件者每人首2,000美元退休储蓄可获最高50%的联邦配套缴款。\",\"sourceId\":\"review-16\"}],\"effectiveDateKind\":\"application\",\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "eu-tobacco-council-2026",
+    "region": "EU",
+    "phase": "pending",
+    "topic": "公共卫生",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"eu-tobacco-council-2026\",\"region\":\"EU\",\"officialId\":\"IP/26/2805\",\"originalLanguage\":\"en\",\"originalTitle\":\"Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework\",\"title\":\"欧盟财长就扩大烟草消费税范围达成谈判立场\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共卫生\",\"summary\":\"财长同意将电子烟液、尼古丁袋等纳入消费税框架的谈判立场，瑞典口含烟除外。\",\"before\":\"现行欧盟烟草消费税框架未统一覆盖多种新型产品。\",\"after\":\"财长同意将电子烟液、尼古丁袋等纳入消费税框架的谈判立场，瑞典口含烟除外。 成员国间携带超过300支卷烟拟作为判断用途的线索。\",\"impact\":\"成员国间携带超过300支卷烟拟作为判断用途的线索。\",\"limits\":\"仍需正式通过，300支并非现行硬性限额。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-56\",\"url\":\"https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2805/IP_26_2805_EN.pdf\",\"publisher\":\"European Commission\",\"kind\":\"government\",\"title\":\"欧盟财长就扩大烟草消费税范围达成谈判立场\",\"note\":\"财长同意将电子烟液、尼古丁袋等纳入消费税框架的谈判立场，瑞典口含烟除外。\"}],\"events\":[{\"id\":\"review-review-56-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"欧盟财长就扩大烟草消费税范围达成谈判立场\",\"detail\":\"财长同意将电子烟液、尼古丁袋等纳入消费税框架的谈判立场，瑞典口含烟除外。\",\"sourceId\":\"review-56\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "eu-dac-recast-2026",
+    "region": "EU",
+    "phase": "pending",
+    "topic": "国际税收",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"eu-dac-recast-2026\",\"region\":\"EU\",\"officialId\":\"https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en\",\"originalLanguage\":\"en\",\"originalTitle\":\"Commission welcomes Council agreement on the recast of the Directive on Administrative Cooperation (DAC)\",\"title\":\"欧盟理事会就税收行政合作指令重订形成谈判立场，涉及平台卖家信息报送\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"国际税收\",\"summary\":\"理事会拟让适用第二支柱的集团从2029年1月1日至2035年1月1日期间免报跨境税务安排。\",\"before\":\"大型集团可能同时承担多套跨境税务报告义务。\",\"after\":\"理事会拟让适用第二支柱的集团从2029年1月1日至2035年1月1日期间免报跨境税务安排。 2030年起拟提高平台售货报送门槛，减少二手卖家信息报送。\",\"impact\":\"2030年起拟提高平台售货报送门槛，减少二手卖家信息报送。\",\"limits\":\"仍待欧洲议会意见和正式通过。报送豁免不等于免税。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-19\",\"url\":\"https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en\",\"publisher\":\"European Commission\",\"kind\":\"government\",\"title\":\"欧盟理事会就税收行政合作指令重订形成谈判立场，涉及平台卖家信息报送\",\"note\":\"理事会拟让适用第二支柱的集团从2029年1月1日至2035年1月1日期间免报跨境税务安排。\"}],\"events\":[{\"id\":\"review-review-19-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"欧盟理事会就税收行政合作指令重订形成谈判立场，涉及平台卖家信息报送\",\"detail\":\"理事会拟让适用第二支柱的集团从2029年1月1日至2035年1月1日期间免报跨境税务安排。\",\"sourceId\":\"review-19\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "eu-cbam-eea-platform-2026",
+    "region": "EU",
+    "phase": "adopted",
+    "topic": "环境",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"eu-cbam-eea-platform-2026\",\"region\":\"EU\",\"officialId\":\"https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en\",\"originalLanguage\":\"en\",\"originalTitle\":\"Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement\",\"title\":\"挪威和冰岛签署加入欧盟碳边境调节机制中央平台采购安排的协议\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"环境\",\"summary\":\"挪威和冰岛从2027年1月起对进入各自关境的相关进口货物适用碳边境调节机制。\",\"before\":\"欧洲经济区联合委员会第283/2026号决定于11月18日生效。\",\"after\":\"挪威和冰岛从2027年1月起对进入各自关境的相关进口货物适用碳边境调节机制。 两国加入共同采购安排，当地进口商可通过中央平台买入和回购凭证。\",\"impact\":\"两国加入共同采购安排，当地进口商可通过中央平台买入和回购凭证。\",\"limits\":\"平台计划2月1日运行，进口适用时间更早。\",\"effectiveDate\":\"2027-01-01\",\"nextDate\":\"2027-01-01\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-20\",\"url\":\"https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en\",\"publisher\":\"European Commission\",\"kind\":\"government\",\"title\":\"挪威和冰岛签署加入欧盟碳边境调节机制中央平台采购安排的协议\",\"note\":\"挪威和冰岛从2027年1月起对进入各自关境的相关进口货物适用碳边境调节机制。\"}],\"events\":[{\"id\":\"review-review-20-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"挪威和冰岛签署加入欧盟碳边境调节机制中央平台采购安排的协议\",\"detail\":\"挪威和冰岛从2027年1月起对进入各自关境的相关进口货物适用碳边境调节机制。\",\"sourceId\":\"review-20\"}],\"effectiveDateKind\":\"application\",\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "eu-active-account-evidence-2026",
+    "region": "EU",
+    "phase": "pending",
+    "topic": "金融监管",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"eu-active-account-evidence-2026\",\"region\":\"EU\",\"officialId\":\"https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement\",\"originalLanguage\":\"en\",\"originalTitle\":\"ESMA seeks market input to assess the effectiveness of the Active Account Requirement\",\"title\":\"欧洲证券和市场管理局就衍生品清算活跃账户要求征集反馈，截止到2027年2月12日\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"金融监管\",\"summary\":\"监管机构征集衍生品清算活跃账户要求的实施证据和改进意见。\",\"before\":\"欧洲证券和市场管理局7月已对活跃账户要求作初步评估。\",\"after\":\"监管机构征集衍生品清算活跃账户要求的实施证据和改进意见。 中央对手方、清算会员和客户等可在2027年2月12日前通过配套表格反馈。\",\"impact\":\"中央对手方、清算会员和客户等可在2027年2月12日前通过配套表格反馈。\",\"limits\":\"征集本身没有改变现行清算义务。\",\"effectiveDate\":null,\"nextDate\":\"2027-02-12\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-21\",\"url\":\"https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement\",\"publisher\":\"ESMA\",\"kind\":\"government\",\"title\":\"欧洲证券和市场管理局就衍生品清算活跃账户要求征集反馈，截止到2027年2月12日\",\"note\":\"监管机构征集衍生品清算活跃账户要求的实施证据和改进意见。\"}],\"events\":[{\"id\":\"review-review-21-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"欧洲证券和市场管理局就衍生品清算活跃账户要求征集反馈，截止到2027年2月12日\",\"detail\":\"监管机构征集衍生品清算活跃账户要求的实施证据和改进意见。\",\"sourceId\":\"review-21\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "eu-intangible-study-2026",
+    "region": "EU",
+    "phase": "adopted",
+    "topic": "财务披露",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"eu-intangible-study-2026\",\"region\":\"EU\",\"officialId\":\"https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting\",\"originalLanguage\":\"en\",\"originalTitle\":\"ESMA identifies areas for improvement in intangible assets reporting\",\"title\":\"欧洲证券和市场管理局指出企业无形资产报告的改进方向\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"财务披露\",\"summary\":\"欧洲证券和市场管理局发布欧洲经济区专题研究，建议企业具体说明自身无形资产情况。\",\"before\":\"不同行业及公司确认的无形资产构成差异大。\",\"after\":\"欧洲证券和市场管理局发布欧洲经济区专题研究，建议企业具体说明自身无形资产情况。 发行人可检查财务报表与其他披露之间的联系是否清楚。\",\"impact\":\"发行人可检查财务报表与其他披露之间的联系是否清楚。\",\"limits\":\"研究提出改进建议，没有另设强制会计准则。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-22\",\"url\":\"https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting\",\"publisher\":\"ESMA\",\"kind\":\"government\",\"title\":\"欧洲证券和市场管理局指出企业无形资产报告的改进方向\",\"note\":\"欧洲证券和市场管理局发布欧洲经济区专题研究，建议企业具体说明自身无形资产情况。\"}],\"events\":[{\"id\":\"review-review-22-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"欧洲证券和市场管理局指出企业无形资产报告的改进方向\",\"detail\":\"欧洲证券和市场管理局发布欧洲经济区专题研究，建议企业具体说明自身无形资产情况。\",\"sourceId\":\"review-22\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "nl-food-sugar-design-2026",
+    "region": "NL",
+    "phase": "pending",
+    "topic": "财政",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"nl-food-sugar-design-2026\",\"region\":\"NL\",\"officialId\":\"EK 37.022, P\",\"originalLanguage\":\"nl\",\"originalTitle\":\"brief van de staatssecretaris van Financiën en de minister van VWS over stand van zaken suikerbelastingen\",\"title\":\"荷兰公布食品糖税分档备选方案，目标2030年实施\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"财政\",\"summary\":\"荷兰政府优先考虑的预包装食品糖税方案中，含糖不超过13%税额为零，超过13%至30%、超过30%至50%、超过50%每公斤分别为0.98、1.96、2.94欧元。\",\"before\":\"食品糖税与无酒精饮料消费税分开设计。\",\"after\":\"荷兰政府优先考虑的预包装食品糖税方案中，含糖不超过13%税额为零，超过13%至30%、超过30%至50%、超过50%每公斤分别为0.98、1.96、2.94欧元。 另有6%起征方案，产品适用范围不同。\",\"impact\":\"另有6%起征方案，产品适用范围不同。\",\"limits\":\"计划2027年提交法案，目标2030年1月实施，税档尚未定案。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-24\",\"url\":\"https://www.eerstekamer.nl/behandeling/20261210/brief_van_de_staatssecretaris_van_2/info\",\"publisher\":\"Eerste Kamer\",\"kind\":\"parliament\",\"title\":\"荷兰公布食品糖税分档备选方案，目标2030年实施\",\"note\":\"荷兰政府优先考虑的预包装食品糖税方案中，含糖不超过13%税额为零，超过13%至30%、超过30%至50%、超过50%每公斤分别为0.98、1.96、2.94欧元。\"},{\"id\":\"review-43\",\"url\":\"https://www.eerstekamer.nl/behandeling/20261210/brief_van_de_staatssecretaris_van_2/document3/f=/vn3dkr4dryzv.pdf\",\"publisher\":\"Eerste Kamer\",\"kind\":\"parliament\",\"title\":\"第37.022号文件P附件及分档表\",\"note\":\"荷兰政府优先考虑的预包装食品糖税方案中，含糖不超过13%税额为零，超过13%至30%、超过30%至50%、超过50%每公斤分别为0.98、1.96、2.94欧元。\"}],\"events\":[{\"id\":\"review-review-24-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"proposal\",\"title\":\"荷兰公布食品糖税分档备选方案，目标2030年实施\",\"detail\":\"荷兰政府优先考虑的预包装食品糖税方案中，含糖不超过13%税额为零，超过13%至30%、超过30%至50%、超过50%每公斤分别为0.98、1.96、2.94欧元。\",\"sourceId\":\"review-24\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-vehicle-import-consultation-2026",
+    "region": "CH",
+    "phase": "pending",
+    "topic": "交通",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-vehicle-import-consultation-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/X7ThOheAjFE0\",\"originalLanguage\":\"de\",\"originalTitle\":\"Vernehmlassungseröffnung UVEK: Teilrevision von sieben Verordnungen des Strassenverkehrsrechts\",\"title\":\"瑞士就七项道路交通条例修订征求意见，涉及车辆直接进口，意见截止到2027年3月31日\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"交通\",\"summary\":\"瑞士拟修订七项条例，调整车辆直接进口条件并更新国际车辆技术规定。\",\"before\":\"车辆直接进口适用现行道路交通条例。\",\"after\":\"瑞士拟修订七项条例，调整车辆直接进口条件并更新国际车辆技术规定。 进口商和各州可在2027年3月31日前提交意见。\",\"impact\":\"进口商和各州可在2027年3月31日前提交意见。\",\"limits\":\"公告未确认最终技术条件或实施日。\",\"effectiveDate\":null,\"nextDate\":\"2027-03-31\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-26\",\"url\":\"https://www.admin.ch/de/newnsb/X7ThOheAjFE0\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士就七项道路交通条例修订征求意见，涉及车辆直接进口，意见截止到2027年3月31日\",\"note\":\"瑞士拟修订七项条例，调整车辆直接进口条件并更新国际车辆技术规定。\"}],\"events\":[{\"id\":\"review-review-26-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"瑞士就七项道路交通条例修订征求意见，涉及车辆直接进口，意见截止到2027年3月31日\",\"detail\":\"瑞士拟修订七项条例，调整车辆直接进口条件并更新国际车辆技术规定。\",\"sourceId\":\"review-26\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-us-devices-consultation-2026",
+    "region": "CH",
+    "phase": "pending",
+    "topic": "公共卫生",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-us-devices-consultation-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/1vXm8VYoGkfO\",\"originalLanguage\":\"de\",\"originalTitle\":\"Vernehmlassungseröffnung EDI: Verordnung über den Marktzugang von in den Vereinigten Staaten von Amerika vermarkteten Medizinprodukten\",\"title\":\"瑞士就美国市场医疗器械的补充准入途径征求意见，截止到2027年3月25日\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共卫生\",\"summary\":\"拟为已在美国销售且符合特定程序的医疗器械增设准入途径。\",\"before\":\"现行医疗器械准入以瑞士医疗器械条例为基础。\",\"after\":\"拟为已在美国销售且符合特定程序的医疗器械增设准入途径。 制造商需关注上市条件及上市后监督要求。\",\"impact\":\"制造商需关注上市条件及上市后监督要求。\",\"limits\":\"征求意见截至2027年3月25日，在美国上市不能自动取得瑞士准入。\",\"effectiveDate\":null,\"nextDate\":\"2027-03-25\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-27\",\"url\":\"https://www.admin.ch/de/newnsb/1vXm8VYoGkfO\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士就美国市场医疗器械的补充准入途径征求意见，截止到2027年3月25日\",\"note\":\"拟为已在美国销售且符合特定程序的医疗器械增设准入途径。\"}],\"events\":[{\"id\":\"review-review-27-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"瑞士就美国市场医疗器械的补充准入途径征求意见，截止到2027年3月25日\",\"detail\":\"拟为已在美国销售且符合特定程序的医疗器械增设准入途径。\",\"sourceId\":\"review-27\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-un-list-december-2026",
+    "region": "CH",
+    "phase": "adopted",
+    "topic": "国际制裁",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-un-list-december-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/ejH-1wsHR1fc\",\"originalLanguage\":\"de\",\"originalTitle\":\"Sanktionen: Verordnung über Massnahmen gegenüber bestimmten Personen, Gruppen, Unternehmen und Organisationen, die mit den Organisationen ISIL (Da'esh) und Al-Kaida in Verbindung stehen\",\"title\":\"瑞士更新与“伊斯兰国”和基地组织有关的制裁名单\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"国际制裁\",\"summary\":\"联合国制裁委员会调整涉及伊斯兰国及基地组织的名单，瑞士已同步更新SESAM。\",\"before\":\"瑞士通过自动采纳机制执行联合国相关名单。\",\"after\":\"联合国制裁委员会调整涉及伊斯兰国及基地组织的名单，瑞士已同步更新SESAM。 合规核查应采用更新后的名单。\",\"impact\":\"合规核查应采用更新后的名单。\",\"limits\":\"具体列名以数据库中的身份资料为准。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-28\",\"url\":\"https://www.admin.ch/de/newnsb/ejH-1wsHR1fc\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士更新与“伊斯兰国”和基地组织有关的制裁名单\",\"note\":\"联合国制裁委员会调整涉及伊斯兰国及基地组织的名单，瑞士已同步更新SESAM。\"}],\"events\":[{\"id\":\"review-review-28-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"瑞士更新与“伊斯兰国”和基地组织有关的制裁名单\",\"detail\":\"联合国制裁委员会调整涉及伊斯兰国及基地组织的名单，瑞士已同步更新SESAM。\",\"sourceId\":\"review-28\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-libya-december-2026",
+    "region": "CH",
+    "phase": "adopted",
+    "topic": "国际制裁",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-libya-december-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/t3b1AJLGojuQ\",\"originalLanguage\":\"de\",\"originalTitle\":\"Schweiz weitet Sanktionsmassnahmen gegenüber Libyen aus\",\"title\":\"瑞士调整利比亚制裁措施，公告列明12月12日生效\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"国际制裁\",\"summary\":\"瑞士执行安理会第2146和2769号决议，12月12日起扩大限制，涉及非法出口利比亚石油的指定船舶。\",\"before\":\"瑞士原已对利比亚实施制裁。\",\"after\":\"瑞士执行安理会第2146和2769号决议，12月12日起扩大限制，涉及非法出口利比亚石油的指定船舶。 航运服务商应核对具体船舶及服务范围。\",\"impact\":\"航运服务商应核对具体船舶及服务范围。\",\"limits\":\"限制仅按条例规定的对象和行为适用。\",\"effectiveDate\":\"2026-12-12\",\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-29\",\"url\":\"https://www.admin.ch/de/newnsb/t3b1AJLGojuQ\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士调整利比亚制裁措施，公告列明12月12日生效\",\"note\":\"瑞士执行安理会第2146和2769号决议，12月12日起扩大限制，涉及非法出口利比亚石油的指定船舶。\"}],\"events\":[{\"id\":\"review-review-29-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"瑞士调整利比亚制裁措施，公告列明12月12日生效\",\"detail\":\"瑞士执行安理会第2146和2769号决议，12月12日起扩大限制，涉及非法出口利比亚石油的指定船舶。\",\"sourceId\":\"review-29\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-beyond-gravity-control-2026",
+    "region": "CH",
+    "phase": "pending",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-beyond-gravity-control-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/9CgnXoLQpLBE\",\"originalLanguage\":\"de\",\"originalTitle\":\"Vernehmlassungseröffnung VBS: Schaffung der rechtlichen Grundlagen für die Beteiligung des Bundes an der Beyond Gravity Holding AG\",\"title\":\"瑞士就联邦持有Beyond Gravity控股公司股份的法律依据征求意见\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共管理\",\"summary\":\"草案拟为联邦持有控股公司股份提供宪法及法律依据。\",\"before\":\"议会动议24.3477要求长期保障对Beyond Gravity的控制。\",\"after\":\"草案拟为联邦持有控股公司股份提供宪法及法律依据。 公告所列意见截止日为2027年3月25日。\",\"impact\":\"公告所列意见截止日为2027年3月25日。\",\"limits\":\"公告署期为2026年12月11日，正文却把启动年写为2027年，早晚顺序矛盾，启动日待确认。\",\"effectiveDate\":null,\"nextDate\":\"2027-03-25\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-30\",\"url\":\"https://www.admin.ch/de/newnsb/9CgnXoLQpLBE\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士就联邦持有Beyond Gravity控股公司股份的法律依据征求意见\",\"note\":\"草案拟为联邦持有控股公司股份提供宪法及法律依据。\"}],\"events\":[{\"id\":\"review-review-30-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"瑞士就联邦持有Beyond Gravity控股公司股份的法律依据征求意见\",\"detail\":\"草案拟为联邦持有控股公司股份提供宪法及法律依据。\",\"sourceId\":\"review-30\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-design-treaty-2026",
+    "region": "CH",
+    "phase": "pending",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-design-treaty-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/kfoWqFad5rJ4\",\"originalLanguage\":\"de\",\"originalTitle\":\"Vernehmlassungseröffnung EJPD: Genehmigung des Vertrags betreffend das Recht von Mustern und Modellen\",\"title\":\"瑞士就批准《外观设计法条约》征求意见\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共管理\",\"summary\":\"拟批准《外观设计法条约》，统一设计注册的手续和形式要求。\",\"before\":\"瑞士现行制度已符合条约的大部分要求。\",\"after\":\"拟批准《外观设计法条约》，统一设计注册的手续和形式要求。 联邦政府认为只需局部调整条例，无须修订设计法。\",\"impact\":\"联邦政府认为只需局部调整条例，无须修订设计法。\",\"limits\":\"意见截至2027年3月25日，批准程序尚未完成。\",\"effectiveDate\":null,\"nextDate\":\"2027-03-25\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-31\",\"url\":\"https://www.admin.ch/de/newnsb/kfoWqFad5rJ4\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士就批准《外观设计法条约》征求意见\",\"note\":\"拟批准《外观设计法条约》，统一设计注册的手续和形式要求。\"}],\"events\":[{\"id\":\"review-review-31-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"瑞士就批准《外观设计法条约》征求意见\",\"detail\":\"拟批准《外观设计法条约》，统一设计注册的手续和形式要求。\",\"sourceId\":\"review-31\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-schengen-data-appeals-2026",
+    "region": "CH",
+    "phase": "pending",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-schengen-data-appeals-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/b3ri84ntMVIF\",\"originalLanguage\":\"de\",\"originalTitle\":\"Vernehmlassungseröffnung EJPD: Bundesgesetz über die Änderungen von Bundesgesetzen im Rahmen der Umsetzung des Schengen-Acquis im Bereich des Datenschutzes\",\"title\":\"申根数据保护规则实施草案拟加强个人对监管决定的申诉保障\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共管理\",\"summary\":\"拟修改数据保护法及多部专门法律，加强个人对联邦数据保护专员决定的法律救济。\",\"before\":\"2025年申根评估提出加强数据保护救济的建议。\",\"after\":\"拟修改数据保护法及多部专门法律，加强个人对联邦数据保护专员决定的法律救济。 受数据处理影响者可在2027年4月2日前反馈。\",\"impact\":\"受数据处理影响者可在2027年4月2日前反馈。\",\"limits\":\"该日为意见截止日，新增救济尚未生效。\",\"effectiveDate\":null,\"nextDate\":\"2027-04-02\",\"nextLabel\":\"提交意见截止\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-32\",\"url\":\"https://www.admin.ch/de/newnsb/b3ri84ntMVIF\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"申根数据保护规则实施草案拟加强个人对监管决定的申诉保障\",\"note\":\"拟修改数据保护法及多部专门法律，加强个人对联邦数据保护专员决定的法律救济。\"}],\"events\":[{\"id\":\"review-review-32-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"申根数据保护规则实施草案拟加强个人对监管决定的申诉保障\",\"detail\":\"拟修改数据保护法及多部专门法律，加强个人对联邦数据保护专员决定的法律救济。\",\"sourceId\":\"review-32\"}],\"nextKind\":\"deadline\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "ch-lifesciences-mandate-2026",
+    "region": "CH",
+    "phase": "adopted",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"ch-lifesciences-mandate-2026\",\"region\":\"CH\",\"officialId\":\"https://www.admin.ch/de/newnsb/0Q2QcWi38vV6\",\"originalLanguage\":\"de\",\"originalTitle\":\"Bundesrat will Rahmenbedingungen für Lifesciences in der Schweiz stärken\",\"title\":\"瑞士联邦委员会要求各部门在2027年6月底前提出生命科学产业支持方案\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共管理\",\"summary\":\"联邦委员会要求主管部门在2027年6月底前提出具体措施。\",\"before\":\"生命科学工作组已提交产业环境报告。\",\"after\":\"联邦委员会要求主管部门在2027年6月底前提出具体措施。 下一步由各部门把报告建议转化为方案。\",\"impact\":\"下一步由各部门把报告建议转化为方案。\",\"limits\":\"已确定的是部门任务，企业尚不能据此申请补贴。\",\"effectiveDate\":null,\"nextDate\":\"2027-06-30\",\"nextLabel\":\"部门提交方案\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-33\",\"url\":\"https://www.admin.ch/de/newnsb/0Q2QcWi38vV6\",\"publisher\":\"Bundesrat\",\"kind\":\"government\",\"title\":\"瑞士联邦委员会要求各部门在2027年6月底前提出生命科学产业支持方案\",\"note\":\"联邦委员会要求主管部门在2027年6月底前提出具体措施。\"}],\"events\":[{\"id\":\"review-review-33-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"published\",\"title\":\"瑞士联邦委员会要求各部门在2027年6月底前提出生命科学产业支持方案\",\"detail\":\"联邦委员会要求主管部门在2027年6月底前提出具体措施。\",\"sourceId\":\"review-33\"}],\"nextKind\":\"scheduled\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "de-rp-gymnasium-places-2026",
+    "region": "DE-RP",
+    "phase": "adopted",
+    "topic": "教师培训",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"de-rp-gymnasium-places-2026\",\"region\":\"DE-RP\",\"officialId\":\"GVBl. RLP 2026 Nr. 46\",\"originalLanguage\":\"de\",\"originalTitle\":\"Lehramtsanwärter-Höchstzahlverordnung I/2027\",\"title\":\"莱法州规定2027年首批见习教师培训名额上限\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"教师培训\",\"summary\":\"莱法州第46号公报规定，2027年1月15日入职批次最多288个培训名额。\",\"before\":\"文理中学教师预备培训按入职批次确定名额。\",\"after\":\"莱法州第46号公报规定，2027年1月15日入职批次最多288个培训名额。 申请人还须核对分学科上限和需求领域配额。\",\"impact\":\"申请人还须核对分学科上限和需求领域配额。\",\"limits\":\"288是该批次总上限，不能按每科计算。\",\"effectiveDate\":\"2026-12-11\",\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-34\",\"url\":\"https://upload.open.rlp.de/verkuendung/430eaa43-3e46-4f69-b8d9-4b48dbaf3b03/resource/480f3932-37f7-4ff5-8a89-1bae77204dd1/download/gvbl.-nr.-46-2026_sealed.pdf\",\"publisher\":\"Rheinland-Pfalz\",\"kind\":\"law\",\"title\":\"莱法州规定2027年首批见习教师培训名额上限\",\"note\":\"莱法州第46号公报规定，2027年1月15日入职批次最多288个培训名额。\"}],\"events\":[{\"id\":\"review-review-34-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"莱法州规定2027年首批见习教师培训名额上限\",\"detail\":\"莱法州第46号公报规定，2027年1月15日入职批次最多288个培训名额。\",\"sourceId\":\"review-34\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "de-rp-adult-school-entry-2026",
+    "region": "DE-RP",
+    "phase": "adopted",
+    "topic": "教育",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"de-rp-adult-school-entry-2026\",\"region\":\"DE-RP\",\"officialId\":\"GVBl. RLP 2026 Nr. 45\",\"originalLanguage\":\"de\",\"originalTitle\":\"Dritte Landesverordnung zur Änderung der Landesverordnung über die Aufnahme und den Bildungsgang an den Abendgymnasien sowie der Landesverordnung über die Aufnahme und den Bildungsgang an den Kollegs\",\"title\":\"莱法州修订夜间高中和成人升学学校的入学与课程规定\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"教育\",\"summary\":\"莱法州修订入学规则，列明可计入的服役及志愿服务经历。劳动部门证明的失业期一般最多折算一年。\",\"before\":\"成人升学部分入学途径要求证明工作经历。\",\"after\":\"莱法州修订入学规则，列明可计入的服役及志愿服务经历。劳动部门证明的失业期一般最多折算一年。 申请人应准备相关服务或就业机构证明。\",\"impact\":\"申请人应准备相关服务或就业机构证明。\",\"limits\":\"预备课程期间失业有例外，须按具体入学途径核对。\",\"effectiveDate\":\"2027-02-01\",\"nextDate\":\"2027-02-01\",\"nextLabel\":\"开始适用\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-10\",\"sources\":[{\"id\":\"review-35\",\"url\":\"https://upload.open.rlp.de/verkuendung/658a3f81-c571-4a40-b6ee-326d39870d0d/resource/e1be69ab-f3b4-4c73-9e91-3fbd961c7d4b/download/gvbl.-nr.-45-2026_sealed.pdf\",\"publisher\":\"Rheinland-Pfalz\",\"kind\":\"law\",\"title\":\"莱法州修订夜间高中和成人升学学校的入学与课程规定\",\"note\":\"莱法州修订入学规则，列明可计入的服役及志愿服务经历。劳动部门证明的失业期一般最多折算一年。\"}],\"events\":[{\"id\":\"review-review-35-2026-12-10\",\"date\":\"2026-12-10\",\"kind\":\"published\",\"title\":\"莱法州修订夜间高中和成人升学学校的入学与课程规定\",\"detail\":\"莱法州修订入学规则，列明可计入的服役及志愿服务经历。劳动部门证明的失业期一般最多折算一年。\",\"sourceId\":\"review-35\"}],\"nextKind\":\"implementation\",\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "de-sh-rescue-reform-2026",
+    "region": "DE-SH",
+    "phase": "pending",
+    "topic": "公共卫生",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"de-sh-rescue-reform-2026\",\"region\":\"DE-SH\",\"officialId\":\"https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/261211_Rettungsdienstgesetz?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac\",\"originalLanguage\":\"de\",\"originalTitle\":\"Gesundheitsministerin von der Decken: Das neue Rettungsdienstgesetz stärkt die Notfallversorgung und verbessert eine zielgerichtete Hilfe für Patienten\",\"title\":\"石荷州介绍急救服务法改革，拟于2027年2月1日实施\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共卫生\",\"summary\":\"石荷州提交急救服务法草案，拟2027年2月1日生效，统一调度分类拟2028年1月1日启用。\",\"before\":\"现有急救调度分类需过渡到全州统一安排。\",\"after\":\"石荷州提交急救服务法草案，拟2027年2月1日生效，统一调度分类拟2028年1月1日启用。 地面和空中急救机构需与费用承担方协商分类。\",\"impact\":\"地面和空中急救机构需与费用承担方协商分类。\",\"limits\":\"州议会仍在审议，实施条例待定。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-11\",\"sources\":[{\"id\":\"review-36\",\"url\":\"https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/261211_Rettungsdienstgesetz?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac\",\"publisher\":\"Schleswig-Holstein\",\"kind\":\"government\",\"title\":\"石荷州介绍急救服务法改革，拟于2027年2月1日实施\",\"note\":\"石荷州提交急救服务法草案，拟2027年2月1日生效，统一调度分类拟2028年1月1日启用。\"}],\"events\":[{\"id\":\"review-review-36-2026-12-11\",\"date\":\"2026-12-11\",\"kind\":\"proposal\",\"title\":\"石荷州介绍急救服务法改革，拟于2027年2月1日实施\",\"detail\":\"石荷州提交急救服务法草案，拟2027年2月1日生效，统一调度分类拟2028年1月1日启用。\",\"sourceId\":\"review-36\"}],\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "de-organ-donation-objection-2026",
+    "region": "DE",
+    "phase": "pending",
+    "topic": "公共卫生",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"de-organ-donation-objection-2026\",\"region\":\"DE\",\"officialId\":\"BT Amtliches Protokoll 21/114\",\"originalLanguage\":\"de\",\"originalTitle\":\"Amtliches Protokoll der 114. Sitzung des 21. Deutschen Bundestages\",\"title\":\"德国联邦议院三读通过器官捐献推定同意法案，尚未生效\",\"phase\":\"pending\",\"status\":\"pending\",\"topic\":\"公共卫生\",\"summary\":\"联邦议院以354票赞成、212票反对、14票弃权通过21/7570号法案，拟让符合条件且未反对的成年人适用推定同意。\",\"before\":\"现行法下，没有本人明确决定时，近亲属须考虑本人的推定意愿。\",\"after\":\"联邦议院以354票赞成、212票反对、14票弃权通过21/7570号法案，拟让符合条件且未反对的成年人适用推定同意。 草案允许年满14岁反对，年满16岁同意。未成年人未表态时仍须征询近亲属。成年人未表态且在死亡认定前至少一年无同意能力的，原则上排除。\",\"impact\":\"草案允许年满14岁反对，年满16岁同意。未成年人未表态时仍须征询近亲属。成年人未表态且在死亡认定前至少一年无同意能力的，原则上排除。\",\"limits\":\"尚未生效。草案第2、4条拟于2028年11月1日施行，其余拟于2030年1月1日施行。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-37\",\"url\":\"https://www.bundestag.de/resource/blob/1244702/amtpr21114.pdf\",\"publisher\":\"Deutscher Bundestag\",\"kind\":\"parliament\",\"title\":\"德国联邦议院三读通过器官捐献推定同意法案，尚未生效\",\"note\":\"联邦议院以354票赞成、212票反对、14票弃权通过21/7570号法案，拟让符合条件且未反对的成年人适用推定同意。\"},{\"id\":\"review-52\",\"url\":\"https://dserver.bundestag.de/btd/21/075/2107570.pdf\",\"publisher\":\"Deutscher Bundestag\",\"kind\":\"parliament\",\"title\":\"第21/7570号法案全文\",\"note\":\"尚未生效。草案第2、4条拟于2028年11月1日施行，其余拟于2030年1月1日施行。\"},{\"id\":\"review-53\",\"url\":\"https://www.gesetze-im-internet.de/tpg/__3.html\",\"publisher\":\"Gesetze im Internet\",\"kind\":\"law\",\"title\":\"现行移植法第3条\",\"note\":\"现行法下，没有本人明确决定时，近亲属须考虑本人的推定意愿。\"},{\"id\":\"review-54\",\"url\":\"https://www.gesetze-im-internet.de/tpg/__4.html\",\"publisher\":\"Gesetze im Internet\",\"kind\":\"law\",\"title\":\"现行移植法第4条\",\"note\":\"现行法下，没有本人明确决定时，近亲属须考虑本人的推定意愿。\"}],\"events\":[{\"id\":\"review-review-37-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"proposal\",\"title\":\"德国联邦议院三读通过器官捐献推定同意法案，尚未生效\",\"detail\":\"联邦议院以354票赞成、212票反对、14票弃权通过21/7570号法案，拟让符合条件且未反对的成年人适用推定同意。\",\"sourceId\":\"review-37\"}],\"politics\":{\"votes\":[{\"body\":\"德国联邦议院\",\"date\":\"2026-12-09\",\"result\":\"三读通过\",\"counts\":{\"for\":354,\"against\":212,\"abstain\":14},\"note\":\"第114次会议议程第3项，表决对象为21/7570号法案。\",\"sourceId\":\"review-37\"}]},\"verifiedAt\":\"2026-12-12\"}"
+  },
+  {
+    "id": "es-property-register-fees-2026",
+    "region": "ES",
+    "phase": "adopted",
+    "topic": "公共管理",
+    "version": 1,
+    "updated_at": "2026-12-12T13:19:20.432Z",
+    "data": "{\"id\":\"es-property-register-fees-2026\",\"region\":\"ES\",\"officialId\":\"https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx\",\"originalLanguage\":\"es\",\"originalTitle\":\"Referencia del Consejo de Ministros\",\"title\":\"西班牙内阁通过不动产登记收费标准修订\",\"phase\":\"adopted\",\"status\":\"adopted\",\"topic\":\"公共管理\",\"summary\":\"12月9日内阁会议记录列出修订上述收费标准的皇家法令。\",\"before\":\"西班牙不动产登记收费标准由第1427/1989号皇家法令规定。\",\"after\":\"12月9日内阁会议记录列出修订上述收费标准的皇家法令。 办理登记前需查正式公布文本中对应收费项目。\",\"impact\":\"办理登记前需查正式公布文本中对应收费项目。\",\"limits\":\"会议记录未列费率及生效日，不能据此计算具体费用。\",\"effectiveDate\":null,\"nextDate\":null,\"nextLabel\":\"\",\"disputed\":false,\"dispute\":\"\",\"lastEventDate\":\"2026-12-09\",\"sources\":[{\"id\":\"review-38\",\"url\":\"https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx\",\"publisher\":\"La Moncloa\",\"kind\":\"government\",\"title\":\"西班牙内阁通过不动产登记收费标准修订\",\"note\":\"12月9日内阁会议记录列出修订上述收费标准的皇家法令。\"}],\"events\":[{\"id\":\"review-review-38-2026-12-09\",\"date\":\"2026-12-09\",\"kind\":\"published\",\"title\":\"西班牙内阁通过不动产登记收费标准修订\",\"detail\":\"12月9日内阁会议记录列出修订上述收费标准的皇家法令。\",\"sourceId\":\"review-38\"}],\"verifiedAt\":\"2026-12-12\"}"
   }
 ]

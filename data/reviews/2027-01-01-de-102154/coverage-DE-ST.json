@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2027-01-01T10:22:12.686Z",
+  "scope": "DE-ST",
+  "channels": 4,
+  "incompleteChannels": 4,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente",
+      "region": "DE-ST",
+      "title": "萨克森-安哈尔特议会：文件与审议记录入口",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.landtag.sachsen-anhalt.de/",
+      "region": "DE-ST",
+      "title": "萨克森-安哈尔特议会：最新政策与会议信息",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.landtag.sachsen-anhalt.de/archiv",
+      "region": "DE-ST",
+      "title": "萨克森-安哈尔特州议会全体会议与表决结果档案",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen",
+      "region": "DE-ST",
+      "title": "萨克森-安哈尔特州政府新闻公告",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "blocked"
+    }
+  ]
+}

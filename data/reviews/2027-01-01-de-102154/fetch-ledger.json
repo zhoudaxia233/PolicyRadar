@@ -1,0 +1,3795 @@
+[
+  {
+    "i": 0,
+    "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800",
+    "checkedAt": "2027-01-01T10:03:15.211Z",
+    "http": "200",
+    "error": null,
+    "hash": "d443adda9127c3be466048ef1bfcde370a825ccf2b793dc4f5e69904d621ed73",
+    "type": "html",
+    "snapshot_key": "sources/7250a9b325e70086e49364f7b9664766e5012ee433b582f834675f8263d88ff4/d443adda9127c3be466048ef1bfcde370a825ccf2b793dc4f5e69904d621ed73.html"
+  },
+  {
+    "i": 1,
+    "url": "https://www.recht.bund.de/de/home/home_node.html",
+    "checkedAt": "2027-01-01T10:03:14.350Z",
+    "http": "200",
+    "error": null,
+    "hash": "3e32a3ceb3156fcdf77a447c1c76e20949e0b491dbd21dcf242cbf22898f7e81",
+    "type": "html",
+    "snapshot_key": "sources/142036c4a9e765a783ab90bc915656996fb1b5e5e0e61e15490aee5b701709a9/3e32a3ceb3156fcdf77a447c1c76e20949e0b491dbd21dcf242cbf22898f7e81.html"
+  },
+  {
+    "i": 2,
+    "url": "https://recht.nrw.de/",
+    "checkedAt": "2027-01-01T10:03:14.686Z",
+    "http": "200",
+    "error": null,
+    "hash": "bd68c119374e30f7c9afdeb6f199f94276e012c76530660551b8511b490e42f1",
+    "type": "html",
+    "snapshot_key": "sources/04e7677e6bfcdc612c940460156b3ad8b0a417ba1d5b1f5b0114de5c53f8a832/bd68c119374e30f7c9afdeb6f199f94276e012c76530660551b8511b490e42f1.html"
+  },
+  {
+    "i": 3,
+    "url": "https://verkuendung.rlp.de/de/",
+    "checkedAt": "2027-01-01T10:03:14.377Z",
+    "http": "200",
+    "error": null,
+    "hash": "2dd4e6ff29538f65beffa0b76857993f414ff8d8c4965928340dc9b6adc34e57",
+    "type": "html",
+    "snapshot_key": "sources/4f90056c234f18e09d5c102f1c43afbbd398c5df0a10eccf34f5d719c7e81583/2dd4e6ff29538f65beffa0b76857993f414ff8d8c4965928340dc9b6adc34e57.html"
+  },
+  {
+    "i": 4,
+    "url": "https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml",
+    "checkedAt": "2027-01-01T10:03:14.884Z",
+    "http": "200",
+    "error": null,
+    "hash": "c93e015973b7db5066a868bc5a7a6e59ed4009b2898f6ab58092bbbdf87d5fd3",
+    "type": "html",
+    "snapshot_key": "sources/e2ff6058b6fd8ea405d40678307f10bf607ec91c51a97fb84262b1fe2d2c68bc/c93e015973b7db5066a868bc5a7a6e59ed4009b2898f6ab58092bbbdf87d5fd3.html"
+  },
+  {
+    "i": 5,
+    "url": "https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt",
+    "checkedAt": "2027-01-01T10:03:14.863Z",
+    "http": "200",
+    "error": null,
+    "hash": "19aa47a024fb03ac9bdd1d839c1e130005b1aa25752ec2d733dfd80d36749261",
+    "type": "html",
+    "snapshot_key": "sources/05b98c891f94b65daae45b36d2740baa58777399050b78ce74554bdb99126f53/19aa47a024fb03ac9bdd1d839c1e130005b1aa25752ec2d733dfd80d36749261.html"
+  },
+  {
+    "i": 6,
+    "url": "https://verkuendung.hessen.de/",
+    "checkedAt": "2027-01-01T10:03:14.414Z",
+    "http": "200",
+    "error": null,
+    "hash": "001327eefb32dd9b89518c6124bfb93e9023a000ce1431a578a17ae7e301e7db",
+    "type": "html",
+    "snapshot_key": "sources/a49a735776e2bc36e8c30cf06c582951be36e84cdaea986f53cc898d06743c1a/001327eefb32dd9b89518c6124bfb93e9023a000ce1431a578a17ae7e301e7db.html"
+  },
+  {
+    "i": 7,
+    "url": "https://www.verkuendung-bayern.de/",
+    "checkedAt": "2027-01-01T10:03:14.576Z",
+    "http": "200",
+    "error": null,
+    "hash": "ddc5cce0d5633d490bee377c522dfb50afc4023f61d77ba33865cbf0cba83f5e",
+    "type": "html",
+    "snapshot_key": "sources/49e6f43a71d5387c09b1c8f3753a9735ab99f0f2f313398fa848bc46722ce855/ddc5cce0d5633d490bee377c522dfb50afc4023f61d77ba33865cbf0cba83f5e.html"
+  },
+  {
+    "i": 8,
+    "url": "https://verkuendungsportal.schleswig-holstein.de/home",
+    "checkedAt": "2027-01-01T10:03:14.445Z",
+    "http": "200",
+    "error": null,
+    "hash": "918f53a7e4b30deb7b52e0d197bc4a502502b6f3961d8b4295e7a1cd6d16f542",
+    "type": "html",
+    "snapshot_key": "sources/894dc7838bf410442adf2b0b4de71473b8e9ad98c8ecf7d0e141fb9976d9fcc0/918f53a7e4b30deb7b52e0d197bc4a502502b6f3961d8b4295e7a1cd6d16f542.html"
+  },
+  {
+    "i": 9,
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/veroeffentlichungen",
+    "checkedAt": "2027-01-01T10:03:14.800Z",
+    "http": "200",
+    "error": null,
+    "hash": "59e3937d9871a091896f6fbd4b33082ce6f06b258ea674543cd01a2da942d390",
+    "type": "html",
+    "snapshot_key": "sources/7d960f09f528fc852beae9dd67974fa6333659b3faf8d4b778d56589d319e230/59e3937d9871a091896f6fbd4b33082ce6f06b258ea674543cd01a2da942d390.html"
+  },
+  {
+    "i": 10,
+    "url": "https://www.gesetzblatt.bremen.de/",
+    "checkedAt": "2027-01-01T10:03:14.757Z",
+    "http": "200",
+    "error": null,
+    "hash": "5829f939ca34528fc71d883654f2d86f09f3c7cd51a7dcbf9a0f82e03d4d32bd",
+    "type": "html",
+    "snapshot_key": "sources/8fde9f1f0bf99d4984ef960530473fcc2ea3f7de804b80137b15946e5662ad95/5829f939ca34528fc71d883654f2d86f09f3c7cd51a7dcbf9a0f82e03d4d32bd.html"
+  },
+  {
+    "i": 11,
+    "url": "https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html",
+    "checkedAt": "2027-01-01T10:03:14.930Z",
+    "http": "200",
+    "error": "Client-rendered shell",
+    "finalUrl": "https://www.verkuendung-niedersachsen.de/"
+  },
+  {
+    "i": 12,
+    "url": "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
+    "checkedAt": "2027-01-01T10:03:15.103Z",
+    "http": "200",
+    "error": null,
+    "hash": "9e89d15317ca7638f2d629599edd5be2b834ec052306056882d1b3cd25fe76af",
+    "type": "html",
+    "snapshot_key": "sources/32bc587701a8afd748247b677a694a819a317272555be4ff37738489a3c0e371/9e89d15317ca7638f2d629599edd5be2b834ec052306056882d1b3cd25fe76af.html"
+  },
+  {
+    "i": 13,
+    "url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/",
+    "checkedAt": "2027-01-01T10:03:15.088Z",
+    "http": "200",
+    "error": null,
+    "hash": "1872b01e1832e4843a915088cde57238928598d62d72a02dd8286bf7256c26de",
+    "type": "html",
+    "snapshot_key": "sources/8e3ed629721df84d0743790790f97ac391e882afa3a862893a5a1d301e69bc2f/1872b01e1832e4843a915088cde57238928598d62d72a02dd8286bf7256c26de.html"
+  },
+  {
+    "i": 14,
+    "url": "https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2026",
+    "checkedAt": "2027-01-01T10:03:14.934Z",
+    "http": "200",
+    "error": null,
+    "hash": "8f6b7886397fc3ec7a8549c3e21fa1c1c615a254f01df5591cca117d2cd8e55d",
+    "type": "html",
+    "snapshot_key": "sources/54fd95facaa2abf85831ff66be14f2d09a3cb6d5e22350c465aeab5b197b7c8d/8f6b7886397fc3ec7a8549c3e21fa1c1c615a254f01df5591cca117d2cd8e55d.html"
+  },
+  {
+    "i": 15,
+    "url": "https://www.medienservice.sachsen.de/",
+    "checkedAt": "2027-01-01T10:03:15.410Z",
+    "http": "200",
+    "error": null,
+    "finalUrl": "https://www.medienservice.sachsen.de/medien/",
+    "hash": "d7a4d9ba5e605049910976708d038e7dfd28a4b20e044611b0b6faa5d826ad82",
+    "type": "html",
+    "snapshot_key": "sources/3d61e6a4098c14180d5bb1670c5a279f186b4f16cd2de4af1b45b4e380b262ce/d7a4d9ba5e605049910976708d038e7dfd28a4b20e044611b0b6faa5d826ad82.html"
+  },
+  {
+    "i": 16,
+    "url": "https://www.revosax.sachsen.de/",
+    "checkedAt": "2027-01-01T10:03:14.936Z",
+    "http": "200",
+    "error": null,
+    "hash": "c9465b8bd52e7d30fed349e86a73f5865528562cc4e1a2e697909b81bdcca823",
+    "type": "html",
+    "snapshot_key": "sources/d68b21f558cac1a808aaddc2cffe5c6673cbf8fac90aa14fc00bdb0ae1c32680/c9465b8bd52e7d30fed349e86a73f5865528562cc4e1a2e697909b81bdcca823.html"
+  },
+  {
+    "i": 17,
+    "url": "https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente",
+    "checkedAt": "2027-01-01T10:03:15.196Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 18,
+    "url": "https://www.landtag.sachsen-anhalt.de/",
+    "checkedAt": "2027-01-01T10:03:14.963Z",
+    "http": "200",
+    "error": null,
+    "hash": "d9dcfb09fbd844dd747b160eeb6df057e78eebe94442df9cbfe9190dd0e465e4",
+    "type": "html",
+    "snapshot_key": "sources/09e377bc5958ea0da09cc56937a6e8082cf93a986ece35d76797ba6b1ebc5c91/d9dcfb09fbd844dd747b160eeb6df057e78eebe94442df9cbfe9190dd0e465e4.html"
+  },
+  {
+    "i": 19,
+    "url": "https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/",
+    "checkedAt": "2027-01-01T10:03:15.076Z",
+    "http": "200",
+    "error": null,
+    "hash": "c436074121527c88b35c03fabe4c45a28a9dcf96076613190a6da6cbfb876179",
+    "type": "html",
+    "snapshot_key": "sources/0765a2e935cb3baabca59694dd9500bb00922b49e164ba729b9f54e6bb817347/c436074121527c88b35c03fabe4c45a28a9dcf96076613190a6da6cbfb876179.html"
+  },
+  {
+    "i": 20,
+    "url": "https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/",
+    "checkedAt": "2027-01-01T10:03:15.074Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 21,
+    "url": "https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/",
+    "checkedAt": "2027-01-01T10:03:15.105Z",
+    "http": "404",
+    "error": "HTTP 404",
+    "finalUrl": "https://landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/"
+  },
+  {
+    "i": 22,
+    "url": "https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:15.428Z",
+    "http": "200",
+    "error": null,
+    "hash": "425392908f1968d30d82eccc3a8f63b48259f56741c7a46686ca199367faf1d8",
+    "type": "html",
+    "snapshot_key": "sources/100abfbb9efd959abdb6a0cbf0bbbe484d5dec71f018e8f75ae77da67e2007c6/425392908f1968d30d82eccc3a8f63b48259f56741c7a46686ca199367faf1d8.html"
+  },
+  {
+    "i": 23,
+    "url": "https://www.hamburgische-buergerschaft.de/recherche-info/protokolle",
+    "checkedAt": "2027-01-01T10:03:15.343Z",
+    "http": "200",
+    "error": null,
+    "hash": "35235e1e72a7f0f42af42854d4155c300ee681a6a6f6b53b03aec0fa36233b32",
+    "type": "html",
+    "snapshot_key": "sources/ce1dccd70a6606a59cb83a19d365d2df6089388cb693d7421ba8769b8109cf1b/35235e1e72a7f0f42af42854d4155c300ee681a6a6f6b53b03aec0fa36233b32.html"
+  },
+  {
+    "i": 24,
+    "url": "https://www.hamburg.de/politik-und-verwaltung/senat/presseservice-des-senats/pressemeldungen-des-senats",
+    "checkedAt": "2027-01-01T10:03:15.349Z",
+    "http": "200",
+    "error": null,
+    "hash": "4b3e1c5a53ac86d302f4a5b096b1ebba098c90c9092a9454958289e266ec70d1",
+    "type": "html",
+    "snapshot_key": "sources/d328044fe5a9eab829d7743b249a7b0cc3cfd1b02cc3b8e694b0cb2b57f71f80/4b3e1c5a53ac86d302f4a5b096b1ebba098c90c9092a9454958289e266ec70d1.html"
+  },
+  {
+    "i": 25,
+    "url": "https://www.bremische-buergerschaft.de/index.php?id=480",
+    "checkedAt": "2027-01-01T10:03:15.217Z",
+    "http": "404",
+    "error": "HTTP 404",
+    "finalUrl": "https://www.bremische-buergerschaft.de/index.html"
+  },
+  {
+    "i": 26,
+    "url": "https://www.senatspressestelle.bremen.de/pressemitteilungen-1464",
+    "checkedAt": "2027-01-01T10:03:15.577Z",
+    "http": "200",
+    "error": null,
+    "hash": "9f6fc5ce00a631ede75160d1ea43dd244168bb521f286c36669a5c9657c09645",
+    "type": "html",
+    "snapshot_key": "sources/418f578cbb9db66046120969317d759631dee79df64a09a6b684f541096ddd83/9f6fc5ce00a631ede75160d1ea43dd244168bb521f286c36669a5c9657c09645.html"
+  },
+  {
+    "i": 27,
+    "url": "https://www.landtag-niedersachsen.de/dokumentensuche/",
+    "checkedAt": "2027-01-01T10:03:15.273Z",
+    "http": "200",
+    "error": null,
+    "hash": "acbe6b7924e674f875bc94927c092106b4ba72809d16b8be40c7c87e37f54af0",
+    "type": "html",
+    "snapshot_key": "sources/3f29daf67476e1214da0468c66aa03dc0bff3a7857e8e5810d2d0be59ba2591a/acbe6b7924e674f875bc94927c092106b4ba72809d16b8be40c7c87e37f54af0.html"
+  },
+  {
+    "i": 28,
+    "url": "https://www.niedersachsen.de/startseite/service/presse/presseinformationen/",
+    "checkedAt": "2027-01-01T10:03:15.706Z",
+    "http": "200",
+    "error": null,
+    "hash": "8ee8dae07a934fd2c5139417348bb02ea8d1af47f7cfd2b5ede06e76a1f63da9",
+    "type": "html",
+    "snapshot_key": "sources/66e6755d4604401a31b4a94af713a9eeb359af17e50387f0c1f4bc0888dbf94a/8ee8dae07a934fd2c5139417348bb02ea8d1af47f7cfd2b5ede06e76a1f63da9.html"
+  },
+  {
+    "i": 29,
+    "url": "https://www.landtag-mv.de/plenum-und-ausschuesse/plenum/vergangene-plenarsitzungen",
+    "checkedAt": "2027-01-01T10:03:15.542Z",
+    "http": "200",
+    "error": null,
+    "hash": "cd7db3b6dc8b7866bb9879d3401f5933e8b3ca1994afe0dfb579c0e448974af0",
+    "type": "html",
+    "snapshot_key": "sources/c8fb5fc8c89843934edcb32776083300c68cd39f8f1a73870db8d2f0db3c4778/cd7db3b6dc8b7866bb9879d3401f5933e8b3ca1994afe0dfb579c0e448974af0.html"
+  },
+  {
+    "i": 30,
+    "url": "https://www.regierung-mv.de/Aktuell/",
+    "checkedAt": "2027-01-01T10:03:16.606Z",
+    "http": "200",
+    "error": null,
+    "finalUrl": "https://land-mv.de/presse",
+    "hash": "c84c3d187f8a69b56d8abad858991f902d38fb5b92fb1300eac0f157c3bcf18b",
+    "type": "html",
+    "snapshot_key": "sources/6e980ccadd265cae117614d4d746a0e4eb138d9d4e46be82e3dbc8c043b2d8f7/c84c3d187f8a69b56d8abad858991f902d38fb5b92fb1300eac0f157c3bcf18b.html"
+  },
+  {
+    "i": 31,
+    "url": "https://pardok.parlament-berlin.de/portala/start.tt.html",
+    "checkedAt": "2027-01-01T10:03:15.388Z",
+    "http": "200",
+    "error": "Maintenance page",
+    "finalUrl": "https://pardok.parlament-berlin.de/wartung.html"
+  },
+  {
+    "i": 32,
+    "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/",
+    "checkedAt": "2027-01-01T10:03:15.410Z",
+    "http": "200",
+    "error": null,
+    "hash": "b5a0e6884d396e40f9ad8471cb3b9a06c06a39c6305cf1c779b07e9dabf8368d",
+    "type": "html",
+    "snapshot_key": "sources/6b459f6f73194c9b7463818266fec5d1a398ee9a9e2d23934c493a7380031041/b5a0e6884d396e40f9ad8471cb3b9a06c06a39c6305cf1c779b07e9dabf8368d.html"
+  },
+  {
+    "i": 33,
+    "url": "https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257",
+    "checkedAt": "2027-01-01T10:03:15.741Z",
+    "http": "200",
+    "error": null,
+    "hash": "c7512c0685efd748f7b58a21fa48fe120439c24c62c5552625d8eb26bdf50bf6",
+    "type": "html",
+    "snapshot_key": "sources/ed907b96b1e1c2857f9f566aa32de8641dede289b75f888ebd3282b8ac073177/c7512c0685efd748f7b58a21fa48fe120439c24c62c5552625d8eb26bdf50bf6.html"
+  },
+  {
+    "i": 34,
+    "url": "https://landesregierung-brandenburg.de/",
+    "checkedAt": "2027-01-01T10:03:15.759Z",
+    "http": "200",
+    "error": "Client-rendered shell"
+  },
+  {
+    "i": 35,
+    "url": "https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml",
+    "checkedAt": "2027-01-01T10:03:15.700Z",
+    "http": "200",
+    "error": null,
+    "hash": "87aba6be81a98bf9c0f86f3df2d3ab21c4f0e31f7be90bbfb6424cf967a63029",
+    "type": "html",
+    "snapshot_key": "sources/0b60400dee996bf4428a319456ee426c7d4fc4e96b156ec6c6a789842cc23de6/87aba6be81a98bf9c0f86f3df2d3ab21c4f0e31f7be90bbfb6424cf967a63029.html"
+  },
+  {
+    "i": 36,
+    "url": "https://www.medienservice.sachsen.de/medien/",
+    "checkedAt": "2027-01-01T10:03:16.046Z",
+    "http": "200",
+    "error": null,
+    "hash": "47d0cd7c95362473fd93aabefd98786518292a1610cb0020b02c7c2a9d9caaf0",
+    "type": "html",
+    "snapshot_key": "sources/daf1f194601f939c5c5281cdeacf1e340e5b80a08a0c1b9dc20546e7388bff57/47d0cd7c95362473fd93aabefd98786518292a1610cb0020b02c7c2a9d9caaf0.html"
+  },
+  {
+    "i": 37,
+    "url": "https://www.landtag.sachsen-anhalt.de/archiv",
+    "checkedAt": "2027-01-01T10:03:15.496Z",
+    "http": "200",
+    "error": null,
+    "hash": "70f7338346613e71e6ad4c87f1d89d44e607fc51688660bc03a71d1aaa364eaf",
+    "type": "html",
+    "snapshot_key": "sources/4bad5cb8327088774e4d70987a1212973f9d4daab92e946749a797db3b177870/70f7338346613e71e6ad4c87f1d89d44e607fc51688660bc03a71d1aaa364eaf.html"
+  },
+  {
+    "i": 38,
+    "url": "https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:15.707Z",
+    "http": "404",
+    "error": "HTTP 404",
+    "finalUrl": "https://sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen"
+  },
+  {
+    "i": 39,
+    "url": "https://www.thueringer-landtag.de/plenum/protokolle/",
+    "checkedAt": "2027-01-01T10:03:15.676Z",
+    "http": "200",
+    "error": null,
+    "hash": "4a42e1506e40e79014dbb93fac6b3d69cb19c1af9565222650fd10a92e0b0135",
+    "type": "html",
+    "snapshot_key": "sources/780bc4c00e046c3bade3ceaca9aeab1a7ca44e008cc8a16f00fded8656c17f33/4a42e1506e40e79014dbb93fac6b3d69cb19c1af9565222650fd10a92e0b0135.html"
+  },
+  {
+    "i": 40,
+    "url": "https://thueringen.de/medienservice/medieninformationen",
+    "checkedAt": "2027-01-01T10:03:15.672Z",
+    "http": "200",
+    "error": "CAPTCHA"
+  },
+  {
+    "i": 41,
+    "url": "https://www.landtag.nrw.de/cms/render/live/de/sites/landtag-r20/home/dokumente/dokumentensuche/ubersichtsseite-reden--protoko-1/protokolle-18-wahlperiode-2022-2.html?ausschuss=Plenum",
+    "checkedAt": "2027-01-01T10:03:16.004Z",
+    "http": "200",
+    "error": null,
+    "hash": "009015f5c9dfd36a1f86c1a1f29482a88bc09675dfec13d077cc9a3fe25e2599",
+    "type": "html",
+    "snapshot_key": "sources/9fe5612612bd7f66a5e3a1d94d85b4b27959b9b0670c2d2bb3f4db41c91f7392/009015f5c9dfd36a1f86c1a1f29482a88bc09675dfec13d077cc9a3fe25e2599.html"
+  },
+  {
+    "i": 42,
+    "url": "https://www.land.nrw/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:15.761Z",
+    "http": "403",
+    "error": "HTTP 403"
+  },
+  {
+    "i": 43,
+    "url": "https://opal.rlp.de/portal/dokumente.tt.html",
+    "checkedAt": "2027-01-01T10:03:21.742Z",
+    "http": "000",
+    "error": "curl: (7) Failed to connect to opal.rlp.de port 443 after 6033 ms: Couldn't connect to server\n"
+  },
+  {
+    "i": 44,
+    "url": "https://www.rlp.de/service/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:15.815Z",
+    "http": "200",
+    "error": null,
+    "hash": "6fed381271164fde6603d366dbcc1d4f9b594c9c6f4bf608271bc25d0333f473",
+    "type": "html",
+    "snapshot_key": "sources/0748355ee924692201d8b3fbff2c6b985bef4b447ba74c7828824bbe2e395fc7/6fed381271164fde6603d366dbcc1d4f9b594c9c6f4bf608271bc25d0333f473.html"
+  },
+  {
+    "i": 45,
+    "url": "https://www.landtag-saar.de/aktuelles/",
+    "checkedAt": "2027-01-01T10:03:16.013Z",
+    "http": "200",
+    "error": null,
+    "hash": "9075580f511e9fa8201b47031f0b5280441cca802731e8e0b4ede9f97e980f72",
+    "type": "html",
+    "snapshot_key": "sources/30737609f78e3a1c678f381fffcf4f826b3a7091141214521d30daede7175dc5/9075580f511e9fa8201b47031f0b5280441cca802731e8e0b4ede9f97e980f72.html"
+  },
+  {
+    "i": 46,
+    "url": "https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos",
+    "checkedAt": "2027-01-01T10:03:15.815Z",
+    "http": "403",
+    "error": "HTTP 403"
+  },
+  {
+    "i": 47,
+    "url": "https://www.landtag-bw.de/de/aktuelles/beschluesse",
+    "checkedAt": "2027-01-01T10:03:15.936Z",
+    "http": "200",
+    "error": null,
+    "hash": "9e0e63497df72389944869481ee2069c4327565333a9ccee81f522b755c8b495",
+    "type": "html",
+    "snapshot_key": "sources/21c37fef0e80204fdbe4fe5add9b592254e57c5911b70228e9628bd5a71ac759/9e0e63497df72389944869481ee2069c4327565333a9ccee81f522b755c8b495.html"
+  },
+  {
+    "i": 48,
+    "url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:15.886Z",
+    "http": "200",
+    "error": null,
+    "hash": "fdcd9c3bd699c315cdefb5a30cba714ae018e067d5b8599eb60dfc1a17e75625",
+    "type": "html",
+    "snapshot_key": "sources/2e5b18ad458e1c9112646ead8016cd7b273443efd3a8fb666634ee727cb57d5c/fdcd9c3bd699c315cdefb5a30cba714ae018e067d5b8599eb60dfc1a17e75625.html"
+  },
+  {
+    "i": 49,
+    "url": "https://starweb.hessen.de/portal/browse.tt.html?action=link&searchgeneric1-parsed=%28WP%3D21+AND+SGEBES%3DANNAHME%29+NOT+NOWEB%3DX&type=generic1",
+    "checkedAt": "2027-01-01T10:03:17.665Z",
+    "http": "200",
+    "error": null,
+    "hash": "a16ef540f244616fc5ca5d5afd443d6d9f6f7b9dd2334a58d07b0f6b401ba58c",
+    "type": "html",
+    "snapshot_key": "sources/c8cd935c6b5c24b4364c0a65c85e49df72c81334d494ce5f420f63f941c1d42e/a16ef540f244616fc5ca5d5afd443d6d9f6f7b9dd2334a58d07b0f6b401ba58c.html"
+  },
+  {
+    "i": 50,
+    "url": "https://hessen.de/presse",
+    "checkedAt": "2027-01-01T10:03:16.795Z",
+    "http": "200",
+    "error": null,
+    "hash": "86aacbf2c01f6518e73539666af919c041cf5df358955a9c32c815d0933b2236",
+    "type": "html",
+    "snapshot_key": "sources/be0f79cef557cb01927fe177174c5585a45fce811bc73b0091bfee78a1fd64da/86aacbf2c01f6518e73539666af919c041cf5df358955a9c32c815d0933b2236.html"
+  },
+  {
+    "i": 51,
+    "url": "https://www.bayern.landtag.de/parlament/dokumente/drucksachen/?anzahl_treffer=20&beschluss=zustimmung&dknr=&dlh=BeschlosseneGesetze19&dokumentenart=Drucksache&dokumentenart=Drucksache&erfassungsdatum%5Bend%5D=&erfassungsdatum%5Bstart%5D=&ist_basisdokument=off&q=&sort=date&suchverhalten=AND&suchvorgangsart%5B%5D=Gesetze%5C%5CGesetzentwurf&suchvorgangsart%5B%5D=Gesetze%5C%5CHaushaltsgesetz,+Nachtragshaushaltsgesetz&wahlperiodeid%5B%5D=19",
+    "checkedAt": "2027-01-01T10:03:16.503Z",
+    "http": "200",
+    "error": null,
+    "hash": "8aa927c6f72b66b8887af0d56dd8aafe848dffd7684ba3dee4fd66d22c6240c6",
+    "type": "html",
+    "snapshot_key": "sources/56fcb4c20de58b5b0771247ce5731248463c2557625d673d7831ce3d52fc8052/8aa927c6f72b66b8887af0d56dd8aafe848dffd7684ba3dee4fd66d22c6240c6.html"
+  },
+  {
+    "i": 52,
+    "url": "https://www.bayern.de/presse/pressemitteilungen/",
+    "checkedAt": "2027-01-01T10:03:16.965Z",
+    "http": "200",
+    "error": null,
+    "hash": "cf0ff1f044fbce36dbeaa74af1d69ce41f51eab4deb0fac0e751820509e22c89",
+    "type": "html",
+    "snapshot_key": "sources/2ce190f02942f231de3890aa35d7c8f48a3154b3a97dbd12b0cc9b98eee254ac/cf0ff1f044fbce36dbeaa74af1d69ce41f51eab4deb0fac0e751820509e22c89.html"
+  },
+  {
+    "i": 53,
+    "url": "https://www.bundestag.de/dokumente/parlamentsdokumentation",
+    "checkedAt": "2027-01-01T10:03:16.144Z",
+    "http": "200",
+    "error": null,
+    "hash": "71193f4cf4ad7ce2472c98bbdad12570ee4e1dd96e8890465439df3050371512",
+    "type": "html",
+    "snapshot_key": "sources/1413f5509ee40af8dd9039a1f698471eb02dabecba1df811b65569df073f7f99/71193f4cf4ad7ce2472c98bbdad12570ee4e1dd96e8890465439df3050371512.html"
+  },
+  {
+    "i": 54,
+    "url": "https://www.bundestag.de/dokumente/textarchiv",
+    "checkedAt": "2027-01-01T10:03:16.139Z",
+    "http": "200",
+    "error": null,
+    "hash": "1f93c8d2c8d2759ec1e17ca32061c1e27998fd98c673386fb5869d083ebfb43d",
+    "type": "html",
+    "snapshot_key": "sources/894c74e18a53aaf73318eeb9d491d7c4fdada008ca00206327ca761e90bbf227/1f93c8d2c8d2759ec1e17ca32061c1e27998fd98c673386fb5869d083ebfb43d.html"
+  },
+  {
+    "i": 55,
+    "url": "https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen",
+    "checkedAt": "2027-01-01T10:03:16.154Z",
+    "http": "200",
+    "error": null,
+    "hash": "7d7ed4ea144213fd398ef4437eabfb34b5dadcca65a78ad521fc7e4c2423de28",
+    "type": "html",
+    "snapshot_key": "sources/f116a1e4d1b07df9d00024533058e8aee12f77ed1739da1dd1d39addb223e3c5/7d7ed4ea144213fd398ef4437eabfb34b5dadcca65a78ad521fc7e4c2423de28.html"
+  },
+  {
+    "i": 56,
+    "url": "https://www.bundesrat.de/DE/plenum/plenum-node.html",
+    "checkedAt": "2027-01-01T10:03:16.413Z",
+    "http": "200",
+    "error": null,
+    "hash": "bfecb534d3705f05e67e5a5814c8f71f8353dcb9c54d292c47fb4c9ed9aa4f54",
+    "type": "html",
+    "snapshot_key": "sources/747ea20bd166524274e4a848b99a96803f1cedbfabdf823e9531a7fd4dfa3d46/bfecb534d3705f05e67e5a5814c8f71f8353dcb9c54d292c47fb4c9ed9aa4f54.html"
+  },
+  {
+    "i": 57,
+    "url": "https://mil.brandenburg.de/mil/de/",
+    "checkedAt": "2027-01-01T10:03:16.318Z",
+    "http": "200",
+    "error": null,
+    "hash": "250f2252e96303de9c56450e9ce87ecdd60518b2f95b346e2e12ebb66515cba9",
+    "type": "html",
+    "snapshot_key": "sources/c518855ddd9351ab8abd665a847dabf26344bf20c390aae5680a859a855b2266/250f2252e96303de9c56450e9ce87ecdd60518b2f95b346e2e12ebb66515cba9.html"
+  },
+  {
+    "i": 58,
+    "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html",
+    "checkedAt": "2027-01-01T10:03:16.707Z",
+    "http": "200",
+    "error": null,
+    "hash": "11795ba3febe7d62b55438e157ae45540a464d22721548d050b5501804785166",
+    "type": "html",
+    "snapshot_key": "sources/9fe089a39ec28857b7f310a09678c612ad9b5e5f605a6e4c8ceb1ffb288996de/11795ba3febe7d62b55438e157ae45540a464d22721548d050b5501804785166.html"
+  },
+  {
+    "i": 59,
+    "url": "https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen",
+    "checkedAt": "2027-01-01T10:03:17.029Z",
+    "http": "200",
+    "error": "No results in the rendered search form"
+  },
+  {
+    "i": 60,
+    "url": "https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html",
+    "checkedAt": "2027-01-01T10:03:16.559Z",
+    "http": "200",
+    "error": null,
+    "hash": "a70eac3903511f75b3d61c11e7ba4400d7f676e0fa9703269f97397bd37142fe",
+    "type": "html",
+    "snapshot_key": "sources/b7d13914484f607c0c0c4d895967a86cf26e17d8d572a76c6a5635f256cf81d8/a70eac3903511f75b3d61c11e7ba4400d7f676e0fa9703269f97397bd37142fe.html"
+  },
+  {
+    "i": 61,
+    "url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2027/",
+    "checkedAt": "2027-01-01T10:03:16.570Z",
+    "http": "200",
+    "error": null,
+    "hash": "a8d7873a29c6c565a4de0409c44ebf1867b4bfe13dc011c45b06d2cf9c60ca54",
+    "type": "html",
+    "snapshot_key": "sources/9960690964a3b2d914e5c66aff1b7bdb61dfa0f2d783052aba902eb6b2e8680c/a8d7873a29c6c565a4de0409c44ebf1867b4bfe13dc011c45b06d2cf9c60ca54.html"
+  },
+  {
+    "i": 62,
+    "url": "https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2027",
+    "checkedAt": "2027-01-01T10:03:16.747Z",
+    "http": "200",
+    "error": null,
+    "hash": "7a072e35ce586d54f8720f29b2fa7a0356fca178b53eb79c263193b6933574d6",
+    "type": "html",
+    "snapshot_key": "sources/fe4861e2bad9f1df2242c2ead471e05da938c11b51a04f95e6c224e9ef9acc82/7a072e35ce586d54f8720f29b2fa7a0356fca178b53eb79c263193b6933574d6.html"
+  },
+  {
+    "i": 63,
+    "url": "https://www.recht.bund.de/de/bundesgesetzblatt/bgbl-1/bgbl-1_node.html",
+    "checkedAt": "2027-01-01T10:04:08.098Z",
+    "http": "200",
+    "error": null,
+    "hash": "2bce5407b9a8db0c3e4cb8d7c4b65e318a22aa268ca535b1aecd357694e081a5",
+    "type": "html",
+    "snapshot_key": "sources/68d1928195bcb623189cc3c1e5bb9306998658197909f0798cb46c990559325c/2bce5407b9a8db0c3e4cb8d7c4b65e318a22aa268ca535b1aecd357694e081a5.html"
+  },
+  {
+    "i": 64,
+    "url": "https://www.recht.bund.de/de/bundesgesetzblatt/bgbl-2/bgbl-2_node.html",
+    "checkedAt": "2027-01-01T10:04:07.910Z",
+    "http": "200",
+    "error": null,
+    "hash": "43306e5df69da61f34b5a59aea08ae8f5049658b91ad38ed908802d5d3fa4920",
+    "type": "html",
+    "snapshot_key": "sources/ba500967f8365e1636ff966e22fd064cf178d5e2dedd61e04066de97a8f5de75/43306e5df69da61f34b5a59aea08ae8f5049658b91ad38ed908802d5d3fa4920.html"
+  },
+  {
+    "i": 65,
+    "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+    "checkedAt": "2027-01-01T10:04:08.064Z",
+    "http": "200",
+    "error": null,
+    "hash": "a52f9400e7f0ea4f7333b99f9a3dcdf3c7e5ff00b045faee6eb48d4a34b2d36f",
+    "type": "html",
+    "snapshot_key": "sources/ffb5d40a4408c887fdcb71050f9ad76de9d56d91a8b680a96d8a01975cceea84/a52f9400e7f0ea4f7333b99f9a3dcdf3c7e5ff00b045faee6eb48d4a34b2d36f.html"
+  },
+  {
+    "i": 66,
+    "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+    "checkedAt": "2027-01-01T10:04:08.102Z",
+    "http": "200",
+    "error": null,
+    "hash": "3968d7ac19abda388a7bc8018d26aece8531f3cab331b35e573cc80adfc95027",
+    "type": "html",
+    "snapshot_key": "sources/4f6792fde4ce72a1534efb3e9f263a2173bf1ea6f8f3cb107fc10d25ab196986/3968d7ac19abda388a7bc8018d26aece8531f3cab331b35e573cc80adfc95027.html"
+  },
+  {
+    "i": 67,
+    "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
+    "checkedAt": "2027-01-01T10:04:08.288Z",
+    "http": "200",
+    "error": null,
+    "hash": "176499c9e347764d2c759bd92c8d3eec9d95183777f23653c4c3b1a4565eb61f",
+    "type": "html",
+    "snapshot_key": "sources/2d3b34cd1b441346536132d31d54feaa9cb9536c7d0a85777e98f338959b6343/176499c9e347764d2c759bd92c8d3eec9d95183777f23653c4c3b1a4565eb61f.html"
+  },
+  {
+    "i": 68,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl",
+    "checkedAt": "2027-01-01T10:04:08.589Z",
+    "http": "200",
+    "error": null,
+    "hash": "d157fa67241aed899c87812941e122455be3601af8253d6f0701f967553ba07a",
+    "type": "html",
+    "snapshot_key": "sources/7be69ed7ea8a187859ca3e0034fd5356c8cf971c50d94e88a9ec9b38ece72db2/d157fa67241aed899c87812941e122455be3601af8253d6f0701f967553ba07a.html"
+  },
+  {
+    "i": 69,
+    "url": "https://www.verkuendung-bayern.de/gvbl/",
+    "checkedAt": "2027-01-01T10:04:08.320Z",
+    "http": "200",
+    "error": null,
+    "hash": "007dbfb0b52382e64fbba190f92245f28f0e124dc9d4216d4af0423d8a05d648",
+    "type": "html",
+    "snapshot_key": "sources/c7aaa076c7bea2589e9eebee2e4c2d636bbeb9f371096b2cecab1a2e8f24823d/007dbfb0b52382e64fbba190f92245f28f0e124dc9d4216d4af0423d8a05d648.html"
+  },
+  {
+    "i": 70,
+    "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse",
+    "checkedAt": "2027-01-01T10:04:08.282Z",
+    "http": "200",
+    "error": null,
+    "hash": "a38d7d8dd7733aa78eb678ab962777e7c08cc73a135f1da484119cc573040db0",
+    "type": "html",
+    "snapshot_key": "sources/063e8ccd27310f03963738d4e36385c8aa01b8723d891b64a9636c024785974c/a38d7d8dd7733aa78eb678ab962777e7c08cc73a135f1da484119cc573040db0.html"
+  },
+  {
+    "i": 71,
+    "url": "https://www.gesetze-im-internet.de/estg/__23.html",
+    "checkedAt": "2027-01-01T10:04:08.020Z",
+    "http": "200",
+    "error": null,
+    "hash": "93d2dbeb5bdbeae9fa3515778d4fd9c3ec484bf0f629a99b86cb4c7f55e77e2f",
+    "type": "html",
+    "snapshot_key": "sources/8d1717754b68da943c57c89f4601670d8becff6325aed5e8383223ce587f6c26/93d2dbeb5bdbeae9fa3515778d4fd9c3ec484bf0f629a99b86cb4c7f55e77e2f.html"
+  },
+  {
+    "i": 72,
+    "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+    "checkedAt": "2027-01-01T10:04:08.109Z",
+    "http": "200",
+    "error": null,
+    "hash": "c678b59bd39424ba3ce1313fe4d92228f4fd42bbbd891ee6d2988ad40361b7af",
+    "type": "html",
+    "snapshot_key": "sources/2eaacb37a4946629358d5e1409be139c86d593a064516ca22f85ed5cb53b6e24/c678b59bd39424ba3ce1313fe4d92228f4fd42bbbd891ee6d2988ad40361b7af.html"
+  },
+  {
+    "i": 73,
+    "url": "https://www.gesetze-im-internet.de/milog/__22.html",
+    "checkedAt": "2027-01-01T10:04:08.095Z",
+    "http": "200",
+    "error": null,
+    "hash": "36337bd18a86b17478418ef61523e6d51cd07f3edad32a08aba09b0da0f6ccd8",
+    "type": "html",
+    "snapshot_key": "sources/97ef8fb6daf4c91f28559906162ab7718a25d35ba867e7ec71c5ee8caa40ff71/36337bd18a86b17478418ef61523e6d51cd07f3edad32a08aba09b0da0f6ccd8.html"
+  },
+  {
+    "i": 74,
+    "url": "https://www.gesetze-im-internet.de/stromstg/__3.html",
+    "checkedAt": "2027-01-01T10:04:08.218Z",
+    "http": "200",
+    "error": null,
+    "hash": "d37e1ee24f3ea2922548fc3834a1e12aa73d11f162e1b5563e56b7a56485a67c",
+    "type": "html",
+    "snapshot_key": "sources/473850e49202e100bf42d27bfb2d6c22a3e68aa98622c0de0031ea342165b5c8/d37e1ee24f3ea2922548fc3834a1e12aa73d11f162e1b5563e56b7a56485a67c.html"
+  },
+  {
+    "i": 75,
+    "url": "https://www.bundesrat.de/SharedDocs/TO/1071/tops/29.html?nn=20883714",
+    "checkedAt": "2027-01-01T10:04:56.661Z",
+    "http": "200",
+    "error": null,
+    "finalUrl": "https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html?nn=20883714#top-29",
+    "hash": "39e11452bcb00e99866f198595cacd585a75a2615a82ab7aa39fa7ee94d83904",
+    "type": "html",
+    "snapshot_key": "sources/e0db12952c8e4a8f547d2c56ae142dd05f9e0d6dbd5630ad34edc0b50719381c/39e11452bcb00e99866f198595cacd585a75a2615a82ab7aa39fa7ee94d83904.html"
+  },
+  {
+    "i": 76,
+    "url": "https://www.bundesrat.de/drs.html?id=675-26%28B%29",
+    "checkedAt": "2027-01-01T10:04:56.517Z",
+    "http": "200",
+    "error": null,
+    "finalUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0601-0700/675-26(B).pdf?__blob=publicationFile&v=1",
+    "hash": "b91be013a8ff62b6fb286a5c35db65bd9cf0183fb725fe6fd7c451666f59473a",
+    "type": "pdf",
+    "snapshot_key": "sources/0416674a47d1a23e2764c61960e3422be4008bef4c70c4621f7b3d0db31911a3/b91be013a8ff62b6fb286a5c35db65bd9cf0183fb725fe6fd7c451666f59473a.pdf"
+  },
+  {
+    "i": 77,
+    "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html",
+    "checkedAt": "2027-01-01T10:04:56.811Z",
+    "http": "200",
+    "error": null,
+    "hash": "bb5e32457ec29ccf662003e56d27116a233a7ae163112a5f80e87136d8db36e8",
+    "type": "html",
+    "snapshot_key": "sources/93264970ba167551218abcb68ec6c04f9286d93596f39763cffd893758b45f56/bb5e32457ec29ccf662003e56d27116a233a7ae163112a5f80e87136d8db36e8.html"
+  },
+  {
+    "i": 78,
+    "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-neuermittlung-der-regelbedarfe.html",
+    "checkedAt": "2027-01-01T10:04:56.795Z",
+    "http": "200",
+    "error": null,
+    "hash": "e4d623c11f00563c428b338b9f740ac7082159ccad368453bf8fa2884bdaca2e",
+    "type": "html",
+    "snapshot_key": "sources/c87d586006b428de8584177d7d1aa261cd45ae80cde6685fad95d3b87a8f2ff2/e4d623c11f00563c428b338b9f740ac7082159ccad368453bf8fa2884bdaca2e.html"
+  },
+  {
+    "i": 79,
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-09-30-Reform-Besteuerung-Kryptowerte-PV/0-Gesetz.html",
+    "checkedAt": "2027-01-01T10:04:56.512Z",
+    "http": "200",
+    "error": null,
+    "hash": "b2a9c56dc1b2f0bce7180ac27fc4de1b37e03fa715a7292029d1e2d2b8c85ec5",
+    "type": "html",
+    "snapshot_key": "sources/4ab5f3587eb5b2744d100d96de1594fe645dc3c838e97d147fe6878745f51ffe/b2a9c56dc1b2f0bce7180ac27fc4de1b37e03fa715a7292029d1e2d2b8c85ec5.html"
+  },
+  {
+    "i": 80,
+    "url": "https://www.gesetze-im-internet.de/stromstg/",
+    "checkedAt": "2027-01-01T10:04:56.444Z",
+    "http": "200",
+    "error": null,
+    "hash": "b1196701d2a88152909681910f9f7fc902dc0528993c3f23da731c55698f966a",
+    "type": "html",
+    "snapshot_key": "sources/a2b332a47e86c4ff311fb4f54b3e7ef6b74ec567e0a775ad8bc9ef5057305980/b1196701d2a88152909681910f9f7fc902dc0528993c3f23da731c55698f966a.html"
+  },
+  {
+    "i": 81,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/439/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.452Z",
+    "http": "200",
+    "error": null,
+    "hash": "3d6b66ef0423466580f60eed9af3ca1b2ccfc66b1479efaea01489c2d995cec6",
+    "type": "html",
+    "snapshot_key": "sources/e98446acd1e1df96ef7719d15ccaf9808e39be568f0796a7d8b381995dd0064e/3d6b66ef0423466580f60eed9af3ca1b2ccfc66b1479efaea01489c2d995cec6.html"
+  },
+  {
+    "i": 82,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/438/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.458Z",
+    "http": "200",
+    "error": null,
+    "hash": "545be9dea9b984b1379b0f8168f3a242bbb8d23d30ab5cb14f0e35a7ac4e8739",
+    "type": "html",
+    "snapshot_key": "sources/dc286196ef731c812cf89f2c88292bda869aaa70569342db798fdc83393d2984/545be9dea9b984b1379b0f8168f3a242bbb8d23d30ab5cb14f0e35a7ac4e8739.html"
+  },
+  {
+    "i": 83,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/437/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.588Z",
+    "http": "200",
+    "error": null,
+    "hash": "3cb422ac28bdbbc3b92f56d870e9b97edb613dd5d7c7d7649a4aad2f99117823",
+    "type": "html",
+    "snapshot_key": "sources/282968e41d4fa3a22df991faf3404c7b8fb75af42b601c8b8f74bda476aacda6/3cb422ac28bdbbc3b92f56d870e9b97edb613dd5d7c7d7649a4aad2f99117823.html"
+  },
+  {
+    "i": 84,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/436/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.533Z",
+    "http": "200",
+    "error": null,
+    "hash": "feb0ac9262958ee658b9f9a6cf9cede3a4a2323610d82df7799c3cab03b3e82e",
+    "type": "html",
+    "snapshot_key": "sources/0091af5ce546310dd1d7911a337592b17119c70e52f867f34fc9801433169868/feb0ac9262958ee658b9f9a6cf9cede3a4a2323610d82df7799c3cab03b3e82e.html"
+  },
+  {
+    "i": 85,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/435/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.607Z",
+    "http": "200",
+    "error": null,
+    "hash": "5af8e8775cedca19c51f937a211afaf489c42baaa66a0bd21b391aef2316caa9",
+    "type": "html",
+    "snapshot_key": "sources/a94a185f7d85acd5268b37bc3f9ed8e6c4b4eef4e405d95db4c71d294ee0e00e/5af8e8775cedca19c51f937a211afaf489c42baaa66a0bd21b391aef2316caa9.html"
+  },
+  {
+    "i": 86,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/434/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.553Z",
+    "http": "200",
+    "error": null,
+    "hash": "705c17ff351f5d97cfddc1623b0fb3660695db330e38f328d05de5e24abd496a",
+    "type": "html",
+    "snapshot_key": "sources/d40d1c981a36fd14e409002b32741177902e5745874d1ec71539f915ab6ca6cc/705c17ff351f5d97cfddc1623b0fb3660695db330e38f328d05de5e24abd496a.html"
+  },
+  {
+    "i": 87,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/433/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.617Z",
+    "http": "200",
+    "error": null,
+    "hash": "69a7ca02ed9f5a4c2b62c6f37fb95fea385c197e40b24b260f14ed09be986acf",
+    "type": "html",
+    "snapshot_key": "sources/9036f5d9a10f2249f0b517419f7b0f0b03f6003af4e094eebc72da7aca84e547/69a7ca02ed9f5a4c2b62c6f37fb95fea385c197e40b24b260f14ed09be986acf.html"
+  },
+  {
+    "i": 88,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/432/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.602Z",
+    "http": "200",
+    "error": null,
+    "hash": "0004b58bba6adff4fd30f4e2b15ebd1a288ef35b366a579c76df9a8f93d02c12",
+    "type": "html",
+    "snapshot_key": "sources/1f91d8abc6974c00324a7e4b481cbf5d2e342ea345732a068b04bc4239b7329a/0004b58bba6adff4fd30f4e2b15ebd1a288ef35b366a579c76df9a8f93d02c12.html"
+  },
+  {
+    "i": 89,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/431/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.614Z",
+    "http": "200",
+    "error": null,
+    "hash": "35f3fc46eabff0ea0e58d2a68ea2ed692609d738f05260defa8a6bdee001a1fd",
+    "type": "html",
+    "snapshot_key": "sources/947180fcaa655ddc8d067ac1036caccf70cd074ae44cdbf1738169405f9847fb/35f3fc46eabff0ea0e58d2a68ea2ed692609d738f05260defa8a6bdee001a1fd.html"
+  },
+  {
+    "i": 90,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/430/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.636Z",
+    "http": "200",
+    "error": null,
+    "hash": "e33154d57602bcdde614e97cbf290faa55c3d3a1132590f702d2474e4e440bb4",
+    "type": "html",
+    "snapshot_key": "sources/c4570db9147f38f801f2631cf3a293026d77881291e3b2408f6b03c4070fea20/e33154d57602bcdde614e97cbf290faa55c3d3a1132590f702d2474e4e440bb4.html"
+  },
+  {
+    "i": 91,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/429/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.670Z",
+    "http": "200",
+    "error": null,
+    "hash": "cd6e5ddc4e8d033c8c1e2844560e860d7fe85f636c71ce36c0f64023e08cab39",
+    "type": "html",
+    "snapshot_key": "sources/8dafb6246445d8203eeaf085965a9c226bd25edc4a5b84e8e9e9d9e4350300df/cd6e5ddc4e8d033c8c1e2844560e860d7fe85f636c71ce36c0f64023e08cab39.html"
+  },
+  {
+    "i": 92,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/428/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.688Z",
+    "http": "200",
+    "error": null,
+    "hash": "ae24237fbf58ed0861b191825330d639d3cef7afcd6825efc2b264fb4955ba7f",
+    "type": "html",
+    "snapshot_key": "sources/9a2725bc7446a2fb8a62ea83bc9cb8c1053156472b2934ae0ca293fef15addf4/ae24237fbf58ed0861b191825330d639d3cef7afcd6825efc2b264fb4955ba7f.html"
+  },
+  {
+    "i": 93,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/427/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.864Z",
+    "http": "200",
+    "error": null,
+    "hash": "5266a205673097d3ad906d7d59bd6612f017bcc2d93508880d5e4197b465f678",
+    "type": "html",
+    "snapshot_key": "sources/6941df174146e030c06039cacf36635fb6ffeddf41537a29b79f9e6de648c444/5266a205673097d3ad906d7d59bd6612f017bcc2d93508880d5e4197b465f678.html"
+  },
+  {
+    "i": 94,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/426/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.695Z",
+    "http": "200",
+    "error": null,
+    "hash": "a7fc8bb32a710ab13ee550e4d5218217a879c71fc8dce7507e554313f99bf26c",
+    "type": "html",
+    "snapshot_key": "sources/0a2d802c21ac6608a625af3641f12b818690abaaa43a8987e6a13610f77f7c1d/a7fc8bb32a710ab13ee550e4d5218217a879c71fc8dce7507e554313f99bf26c.html"
+  },
+  {
+    "i": 95,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/425/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.695Z",
+    "http": "200",
+    "error": null,
+    "hash": "e540c3eea0593879e6689474220a44d0427de648a0c39a41a9744d7d53c3376e",
+    "type": "html",
+    "snapshot_key": "sources/48799027dc7ac5d8feb65e896f9537a2df46c3cd35d1ba61303ef9cec981912d/e540c3eea0593879e6689474220a44d0427de648a0c39a41a9744d7d53c3376e.html"
+  },
+  {
+    "i": 96,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/424/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.727Z",
+    "http": "200",
+    "error": null,
+    "hash": "09c10f6c14ebc1fde7b394b2f701a226878624ea05dd894a0fbc6f37db878a2b",
+    "type": "html",
+    "snapshot_key": "sources/fee0fbafeb60b3ab4f5a6421dea6bc19575b8a7a63ed32d7141eca482d03fa33/09c10f6c14ebc1fde7b394b2f701a226878624ea05dd894a0fbc6f37db878a2b.html"
+  },
+  {
+    "i": 97,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/423/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.744Z",
+    "http": "200",
+    "error": null,
+    "hash": "04d177d2c3f41cf8225cde69d3b65328eefc26f3d6b9bd5d4e9a356fbf80fd2d",
+    "type": "html",
+    "snapshot_key": "sources/d91ea567e79727060908cf883a28f2d441d1629f31bcc7ffec285c9a339237f0/04d177d2c3f41cf8225cde69d3b65328eefc26f3d6b9bd5d4e9a356fbf80fd2d.html"
+  },
+  {
+    "i": 98,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/422/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.754Z",
+    "http": "200",
+    "error": null,
+    "hash": "636f68d52bebe7c38a7f47bb3b5c895e91dc4f294c43911ea248dceb64a626e4",
+    "type": "html",
+    "snapshot_key": "sources/5354c279947a7a1844bcb875c05364cef122ab5c9a8b12b28626277f7dbecf2a/636f68d52bebe7c38a7f47bb3b5c895e91dc4f294c43911ea248dceb64a626e4.html"
+  },
+  {
+    "i": 99,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/421/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.769Z",
+    "http": "200",
+    "error": null,
+    "hash": "9e98b92e986be91594b6160e7cfc52eb432c86fdbb3b5067b3aed1f15b48abb2",
+    "type": "html",
+    "snapshot_key": "sources/e3b333afce9884bcb589a291d41c4423ef9b18631a366d3cc26a2689f0e59ea3/9e98b92e986be91594b6160e7cfc52eb432c86fdbb3b5067b3aed1f15b48abb2.html"
+  },
+  {
+    "i": 100,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/420/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.780Z",
+    "http": "200",
+    "error": null,
+    "hash": "2eccc99e96bc2c02452c0781f733b633b468b6d08dcb68bde988a76c55e6d7e0",
+    "type": "html",
+    "snapshot_key": "sources/0ac8ef43e4ac1dca615e44797143883b0501be2b8d6a21a2c1ef27f3c17021b3/2eccc99e96bc2c02452c0781f733b633b468b6d08dcb68bde988a76c55e6d7e0.html"
+  },
+  {
+    "i": 101,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/419/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.780Z",
+    "http": "200",
+    "error": null,
+    "hash": "b3f4ac1138aa3463a61de19ea321346bf4c6c04b993b2e968f2482ba2a782279",
+    "type": "html",
+    "snapshot_key": "sources/903cefa82ded211c8af682ca998ef4d85bcc75be440d1857011e099f53fef836/b3f4ac1138aa3463a61de19ea321346bf4c6c04b993b2e968f2482ba2a782279.html"
+  },
+  {
+    "i": 102,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/418/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.816Z",
+    "http": "200",
+    "error": null,
+    "hash": "424b35876d2fac3516133028737ceb6e51d202f9c6f67762f9a3d06b10f938e8",
+    "type": "html",
+    "snapshot_key": "sources/deec62342be00a2f07ceaa85e4f16a56ff29c6a3a3eb69a728590effd1ca11fe/424b35876d2fac3516133028737ceb6e51d202f9c6f67762f9a3d06b10f938e8.html"
+  },
+  {
+    "i": 103,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/417/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.837Z",
+    "http": "200",
+    "error": null,
+    "hash": "d74f4e15d1dc2cf6425217c291e8eabb291dce42e809eca94ce8e5f0ad5bbada",
+    "type": "html",
+    "snapshot_key": "sources/eb00c2ac72adc863ff35f71dab1a56f888249745b3b8a36580b696667c21d467/d74f4e15d1dc2cf6425217c291e8eabb291dce42e809eca94ce8e5f0ad5bbada.html"
+  },
+  {
+    "i": 104,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/416/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.031Z",
+    "http": "200",
+    "error": null,
+    "hash": "ce73437fa926b1ead2d279fa251b4468802c23dac8b59987ea0eb8fa95fe8c86",
+    "type": "html",
+    "snapshot_key": "sources/59b6cfd7b10bfd9075ad6c58fd8571fb5e36eb8b40a1291a16529a3f4dfdbe89/ce73437fa926b1ead2d279fa251b4468802c23dac8b59987ea0eb8fa95fe8c86.html"
+  },
+  {
+    "i": 105,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/415/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.858Z",
+    "http": "200",
+    "error": null,
+    "hash": "035032585a869fc4de0473df8e48671557fe665d1408b0c20842ac56598f88b6",
+    "type": "html",
+    "snapshot_key": "sources/50b4264459b5945a5cad05ea8f89d3633713247a955a98bf5718d742effbc547/035032585a869fc4de0473df8e48671557fe665d1408b0c20842ac56598f88b6.html"
+  },
+  {
+    "i": 106,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/414/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.865Z",
+    "http": "200",
+    "error": null,
+    "hash": "2afbc1091ef91c6edb1fe4f45e0f368b1d70c3af82343cf73e043dab20b53aa9",
+    "type": "html",
+    "snapshot_key": "sources/e34a98f123449fd10dfb9016555288eee3365ccbfb9e46adf328067e8e45a2fa/2afbc1091ef91c6edb1fe4f45e0f368b1d70c3af82343cf73e043dab20b53aa9.html"
+  },
+  {
+    "i": 107,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/413/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.879Z",
+    "http": "200",
+    "error": null,
+    "hash": "41ef2d8bfe3f1332b318500d093f9d7fdc2e1afc91de3d9158fdedb774e413c9",
+    "type": "html",
+    "snapshot_key": "sources/9ada2cb34f12fedaabb4cc36ec99bffb53e87babf2fb1cb9379b08073245f4e5/41ef2d8bfe3f1332b318500d093f9d7fdc2e1afc91de3d9158fdedb774e413c9.html"
+  },
+  {
+    "i": 108,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/412/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.945Z",
+    "http": "200",
+    "error": null,
+    "hash": "43854f4e0391e73c8be65f0a0a4bc3226a04022b59206a84d7ced6f7f07d3f6c",
+    "type": "html",
+    "snapshot_key": "sources/79855db4724495b5d70b6beabdedbf2e44cc093b305444454ae7e38a8298db7c/43854f4e0391e73c8be65f0a0a4bc3226a04022b59206a84d7ced6f7f07d3f6c.html"
+  },
+  {
+    "i": 109,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/411/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.892Z",
+    "http": "200",
+    "error": null,
+    "hash": "948092d21350dcb56c7f1f3ba3913bd4bbcda0ff1ec36b7216cddc8ed1ad1cc0",
+    "type": "html",
+    "snapshot_key": "sources/9e2cd8f8d7ffef2ade765de7e5070a56333ac225ec8e804cba1aad36fb743b9f/948092d21350dcb56c7f1f3ba3913bd4bbcda0ff1ec36b7216cddc8ed1ad1cc0.html"
+  },
+  {
+    "i": 110,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/410/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.896Z",
+    "http": "200",
+    "error": null,
+    "hash": "f5ffd9f00eabc66a7f0177a08502f12395c6633fbb8e6fb24e6a847a78c7c325",
+    "type": "html",
+    "snapshot_key": "sources/c7a84eb9d20c30145224b74c0b20ee41f56371d5ea2acfbd9391e42b55f7d7e5/f5ffd9f00eabc66a7f0177a08502f12395c6633fbb8e6fb24e6a847a78c7c325.html"
+  },
+  {
+    "i": 111,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/409/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.920Z",
+    "http": "200",
+    "error": null,
+    "hash": "67fb7cfc57c73ba483cff4f762318f84c8fe7ade04dd373a3d0bc28975119dd3",
+    "type": "html",
+    "snapshot_key": "sources/b13bab214985d71adbaf281c266b7549c9be3bc9f05e4023503a6ac5369fac56/67fb7cfc57c73ba483cff4f762318f84c8fe7ade04dd373a3d0bc28975119dd3.html"
+  },
+  {
+    "i": 112,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/408/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.942Z",
+    "http": "200",
+    "error": null,
+    "hash": "eeec1b4741212eecb0460ba36213338e76bc046dfe2db12b444b615282052131",
+    "type": "html",
+    "snapshot_key": "sources/64f91d67a0d9c3ce496f292f8f49f92f6e07394a26ebe0aee7702aa22e554b82/eeec1b4741212eecb0460ba36213338e76bc046dfe2db12b444b615282052131.html"
+  },
+  {
+    "i": 113,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/407/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.056Z",
+    "http": "200",
+    "error": null,
+    "hash": "297ad99e91489c14eeec14bffbbd371cb9f356c769ac6b6fd2cbe54e60a1a83b",
+    "type": "html",
+    "snapshot_key": "sources/df787d8bea53f5b05e08503e796bb55159249cfd7415546f9f2e4ef9f6dd9ec9/297ad99e91489c14eeec14bffbbd371cb9f356c769ac6b6fd2cbe54e60a1a83b.html"
+  },
+  {
+    "i": 114,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/406/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.992Z",
+    "http": "200",
+    "error": null,
+    "hash": "4f320c9cb82181e239d8fd943a5966b5c4b04053144ce09b33e4e448c66a95b8",
+    "type": "html",
+    "snapshot_key": "sources/a5788b63e032a030afbc8ea6b54a1bf85655a59bde7572c121752bddc61396ce/4f320c9cb82181e239d8fd943a5966b5c4b04053144ce09b33e4e448c66a95b8.html"
+  },
+  {
+    "i": 115,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/405/VO.html",
+    "checkedAt": "2027-01-01T10:04:56.990Z",
+    "http": "200",
+    "error": null,
+    "hash": "f6bf483c5f9fd150abb65fa8306c4f8fa87c217b7413219e8ab0ba8bdb975142",
+    "type": "html",
+    "snapshot_key": "sources/e850c3f8d38f91d94bfd7c1f39e473ad55070309876d2519801785701773edb7/f6bf483c5f9fd150abb65fa8306c4f8fa87c217b7413219e8ab0ba8bdb975142.html"
+  },
+  {
+    "i": 116,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/404/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.054Z",
+    "http": "200",
+    "error": null,
+    "hash": "8c49993072d022b6aa2fbd609114b87ebac732be5b1a49cec5aa0540204e3149",
+    "type": "html",
+    "snapshot_key": "sources/bd44a99f050f05f589bf1be1081084fa4dc61fef0d1e710fa808c0199011585c/8c49993072d022b6aa2fbd609114b87ebac732be5b1a49cec5aa0540204e3149.html"
+  },
+  {
+    "i": 117,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/403/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.113Z",
+    "http": "200",
+    "error": null,
+    "hash": "fe2d3f09f222bad441f3cc76598d313857c926928d658b45892cdefd8ffd1163",
+    "type": "html",
+    "snapshot_key": "sources/8e6de8a255b5b58600025aa2f328a131b41a4df5cd5a4d3cc14cdf6534cd6186/fe2d3f09f222bad441f3cc76598d313857c926928d658b45892cdefd8ffd1163.html"
+  },
+  {
+    "i": 118,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/402/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.004Z",
+    "http": "200",
+    "error": null,
+    "hash": "d12898ed32786c77e6718703faaf8b7a395d4b88a12bbe78f1df17c4586f34b8",
+    "type": "html",
+    "snapshot_key": "sources/b7120505b6a88e7e1593845618918570b18c3161a28c925b90b6c0fd93bdc810/d12898ed32786c77e6718703faaf8b7a395d4b88a12bbe78f1df17c4586f34b8.html"
+  },
+  {
+    "i": 119,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/401/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.053Z",
+    "http": "200",
+    "error": null,
+    "hash": "8eeb8b4538f14d71ed1f787f6457ae0fd2ef5009d0e7312971ec32193c120f95",
+    "type": "html",
+    "snapshot_key": "sources/304b25654169ff30dad3dac3735ada8254d73834da52f5111f7104f6cff51a54/8eeb8b4538f14d71ed1f787f6457ae0fd2ef5009d0e7312971ec32193c120f95.html"
+  },
+  {
+    "i": 120,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/400/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.022Z",
+    "http": "200",
+    "error": null,
+    "hash": "9e04c9fd7ca286418e1e9f322ad0b731bee426dc8c592f752d376438f789b909",
+    "type": "html",
+    "snapshot_key": "sources/0c1b037aced34a246e53589a1d52000d23cacb360164fe762dc57a9200d3a3f2/9e04c9fd7ca286418e1e9f322ad0b731bee426dc8c592f752d376438f789b909.html"
+  },
+  {
+    "i": 121,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/399/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.204Z",
+    "http": "200",
+    "error": null,
+    "hash": "f4b7577f00a2fbcb32223b92dd2d8da06f3a8337d837c83a902ead966e4da3e6",
+    "type": "html",
+    "snapshot_key": "sources/16b9f10b47627388878b7c536fdc6b6ba7b52658e23efd9d8c2536012175b4eb/f4b7577f00a2fbcb32223b92dd2d8da06f3a8337d837c83a902ead966e4da3e6.html"
+  },
+  {
+    "i": 122,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/398/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.081Z",
+    "http": "200",
+    "error": null,
+    "hash": "eb0a73f75c5d768b05a6b898923bdac7f7af9ab87437370f165dbdf34fce317c",
+    "type": "html",
+    "snapshot_key": "sources/834ffd1e1348e197843f37047113dea681e204b06a5aea3b9ca24331abf08400/eb0a73f75c5d768b05a6b898923bdac7f7af9ab87437370f165dbdf34fce317c.html"
+  },
+  {
+    "i": 123,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/397/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.085Z",
+    "http": "200",
+    "error": null,
+    "hash": "45515821d10257010df879dd62714ffee41b262ec9c37fc84ed10cfacf3db3fd",
+    "type": "html",
+    "snapshot_key": "sources/09bc70d98653948fc5f7d7ad077c12f6ffcfda015b423e32a6634e050187e5e8/45515821d10257010df879dd62714ffee41b262ec9c37fc84ed10cfacf3db3fd.html"
+  },
+  {
+    "i": 124,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/396/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.102Z",
+    "http": "200",
+    "error": null,
+    "hash": "bafced5dc4ca2bb63b9940e0f643353d09e9ed0762438dadaad2b584a238b9b7",
+    "type": "html",
+    "snapshot_key": "sources/12e024c1d4284356d9916c1fbf501abc3d029aa81eb49e3c41e00c8e7813c416/bafced5dc4ca2bb63b9940e0f643353d09e9ed0762438dadaad2b584a238b9b7.html"
+  },
+  {
+    "i": 125,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/395/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.111Z",
+    "http": "200",
+    "error": null,
+    "hash": "287132ac0f6defd87eadcd81d185552ce300746f800f7ae4ca41ec7f1d7edce5",
+    "type": "html",
+    "snapshot_key": "sources/7ed9d6fcb8bb8ade674674efa58150161ee2eaf039f6932c9d0ee895fabb27e7/287132ac0f6defd87eadcd81d185552ce300746f800f7ae4ca41ec7f1d7edce5.html"
+  },
+  {
+    "i": 126,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/394/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.254Z",
+    "http": "200",
+    "error": null,
+    "hash": "4ec3ce4870e7a06f2cb5d942b7c98324d191b029e3dfed65d59b06913c4cf6a0",
+    "type": "html",
+    "snapshot_key": "sources/cf2aaf5b801a8a2ff644b350a7e7df8175db7c7237d17922e179fd865965df78/4ec3ce4870e7a06f2cb5d942b7c98324d191b029e3dfed65d59b06913c4cf6a0.html"
+  },
+  {
+    "i": 127,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/393/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.325Z",
+    "http": "200",
+    "error": null,
+    "hash": "07d895a604466ab51401c977d4857eb034226ca09e886d6a7e0e9f5b27814b74",
+    "type": "html",
+    "snapshot_key": "sources/10a58d01db7aae80b103c527890684bd40fcae85216b734ca82f2f0167abf656/07d895a604466ab51401c977d4857eb034226ca09e886d6a7e0e9f5b27814b74.html"
+  },
+  {
+    "i": 128,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/392/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.174Z",
+    "http": "200",
+    "error": null,
+    "hash": "cc28c81e0e76021c7a9fbfcf204616c7e2679f0e878d15f17253b2fdf3a93251",
+    "type": "html",
+    "snapshot_key": "sources/7ff56f7cb3d19ccfd763653ac252cb19e446bf81373791f237fe4d8ca76ec084/cc28c81e0e76021c7a9fbfcf204616c7e2679f0e878d15f17253b2fdf3a93251.html"
+  },
+  {
+    "i": 129,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/391/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.203Z",
+    "http": "200",
+    "error": null,
+    "hash": "e79b20369ed86bab61eb153027f31389369f0880841c3a701afe439fc6cca351",
+    "type": "html",
+    "snapshot_key": "sources/3ec81f25b3109666679734c84ad5aa58f6fd476f65a027712957a2ff04bd0246/e79b20369ed86bab61eb153027f31389369f0880841c3a701afe439fc6cca351.html"
+  },
+  {
+    "i": 130,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/390/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.164Z",
+    "http": "200",
+    "error": null,
+    "hash": "8fdb1c1fe93665fbe7e4193beeea27a99a4494dd5247fcd2a5796512d4020c73",
+    "type": "html",
+    "snapshot_key": "sources/152d97aa9f5f882a5f1ad51b2d05843aa32d15e496bc6c8af2e88dab095428fe/8fdb1c1fe93665fbe7e4193beeea27a99a4494dd5247fcd2a5796512d4020c73.html"
+  },
+  {
+    "i": 131,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/389/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.323Z",
+    "http": "200",
+    "error": null,
+    "hash": "ced7a84d417747acf79f4909a6d0260da8a76f910de44721d9e92b0bd92926ae",
+    "type": "html",
+    "snapshot_key": "sources/03d8f0ceab28d45a57d46c6bb786e82e6e9a8f9cbe868c08ca719ec42687909b/ced7a84d417747acf79f4909a6d0260da8a76f910de44721d9e92b0bd92926ae.html"
+  },
+  {
+    "i": 132,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/388/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.231Z",
+    "http": "200",
+    "error": null,
+    "hash": "5e673234e90e7222c3fe8c20309c933c31a46a72246f1c35a0f3327fcd4bb067",
+    "type": "html",
+    "snapshot_key": "sources/c0fbbf00c4a1dff1acb13bbd12ee51595ff46f40154760c49e010b4cca67071f/5e673234e90e7222c3fe8c20309c933c31a46a72246f1c35a0f3327fcd4bb067.html"
+  },
+  {
+    "i": 133,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/387/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.198Z",
+    "http": "200",
+    "error": null,
+    "hash": "ba6350a825f689f768b46a19007dff075d97baf3b1fe80776307e172bbb4e32f",
+    "type": "html",
+    "snapshot_key": "sources/ff43312da7a4dd04ff3c76270dbaa31413b3330cee8c34efc1cd2c4ce9cb9dca/ba6350a825f689f768b46a19007dff075d97baf3b1fe80776307e172bbb4e32f.html"
+  },
+  {
+    "i": 134,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/386/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.245Z",
+    "http": "200",
+    "error": null,
+    "hash": "58e217bd755cb9d4a92f99bbab0e96107da7e02eb5a9594dce3e797f4953d446",
+    "type": "html",
+    "snapshot_key": "sources/ac615e218cc38ab47febc88a5fd5fb52d91441ae1037dce4fa9a6f2608865666/58e217bd755cb9d4a92f99bbab0e96107da7e02eb5a9594dce3e797f4953d446.html"
+  },
+  {
+    "i": 135,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/385/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.370Z",
+    "http": "200",
+    "error": null,
+    "hash": "957bff9b68a0334fda5a430bedf9cea9f5f757f531a9664097ccc94399abe25d",
+    "type": "html",
+    "snapshot_key": "sources/35a833b6c8fd27fda93f24bff05c1857f5441e8b64604ed01e0f6e5209b54db0/957bff9b68a0334fda5a430bedf9cea9f5f757f531a9664097ccc94399abe25d.html"
+  },
+  {
+    "i": 136,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/384/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.405Z",
+    "http": "200",
+    "error": null,
+    "hash": "d1865c6c90df0aeedbb76322381fce25833e97b02387d1dd20c9b7ba16481761",
+    "type": "html",
+    "snapshot_key": "sources/45f2e86158658dfa7092f9ecda79fc7fe0dd5a1e0bf4e6c12559c7bc58a536de/d1865c6c90df0aeedbb76322381fce25833e97b02387d1dd20c9b7ba16481761.html"
+  },
+  {
+    "i": 137,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/383/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.295Z",
+    "http": "200",
+    "error": null,
+    "hash": "ed4fd1737cc7f2c69bc50bd8e6d2b8094cf4d89525d8b83df4bb4853109f2ad0",
+    "type": "html",
+    "snapshot_key": "sources/4e27570cbf5e3c330698a6e8187a98cf56a7e405e6382a675a93e160b927f191/ed4fd1737cc7f2c69bc50bd8e6d2b8094cf4d89525d8b83df4bb4853109f2ad0.html"
+  },
+  {
+    "i": 138,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/382/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.413Z",
+    "http": "200",
+    "error": null,
+    "hash": "b9c6e73b274d54513bac4e4cbfaeb6b8e5246136071827801db0743bfd5944a9",
+    "type": "html",
+    "snapshot_key": "sources/1391a04b3c1736f51b4934684eb4cac9b9d168f10fabc1aee48ec7dc3b0d89e2/b9c6e73b274d54513bac4e4cbfaeb6b8e5246136071827801db0743bfd5944a9.html"
+  },
+  {
+    "i": 139,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/381/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.501Z",
+    "http": "200",
+    "error": null,
+    "hash": "f26a8e07b2a71e7ef3b0e1c91c4921743be08b5b027e19e09204a8f8e0fb3cf1",
+    "type": "html",
+    "snapshot_key": "sources/59ebd1cb8448064c8c033857620cb4740db36f765cd0ce2573f18f5ab1f10582/f26a8e07b2a71e7ef3b0e1c91c4921743be08b5b027e19e09204a8f8e0fb3cf1.html"
+  },
+  {
+    "i": 140,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/380/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.331Z",
+    "http": "200",
+    "error": null,
+    "hash": "d8b6cbf0e05d36916cd6e0848a3c9240dc25351c771972882c07737bd9e8572e",
+    "type": "html",
+    "snapshot_key": "sources/207893413957d5af52633c0f6521bd609a52f9845aec54aeab49312ec2a09b4b/d8b6cbf0e05d36916cd6e0848a3c9240dc25351c771972882c07737bd9e8572e.html"
+  },
+  {
+    "i": 141,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/379/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.340Z",
+    "http": "200",
+    "error": null,
+    "hash": "85f62fccf2f640c2a14a80e86242c4bfce2f3323d21f4aa3fb0ba97fdf9b8b7b",
+    "type": "html",
+    "snapshot_key": "sources/4567d5904d837c972d0dc2f1d3f3f7021b8eefc1f6bd5e068277d41e82ad2800/85f62fccf2f640c2a14a80e86242c4bfce2f3323d21f4aa3fb0ba97fdf9b8b7b.html"
+  },
+  {
+    "i": 142,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/378/VO.html",
+    "checkedAt": "2027-01-01T10:05:32.312Z",
+    "http": "200",
+    "error": "curl: (28) Operation timed out after 35006 milliseconds with 40102 bytes received\n"
+  },
+  {
+    "i": 143,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/377/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.410Z",
+    "http": "200",
+    "error": null,
+    "hash": "499f977c9c54345ffb23f42cb73a238ae6b5aca53c9c83335e9878cc5e0a1c80",
+    "type": "html",
+    "snapshot_key": "sources/0d6c85f8822db798e47e919745fdc4ab85a74fdd4bc39a2ee4e5182ee1f068b0/499f977c9c54345ffb23f42cb73a238ae6b5aca53c9c83335e9878cc5e0a1c80.html"
+  },
+  {
+    "i": 144,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/376/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.433Z",
+    "http": "200",
+    "error": null,
+    "hash": "5432ffea541683bcaa0a4be5333d241441de4a952c35fb6c8afefe03c9b7bf27",
+    "type": "html",
+    "snapshot_key": "sources/8e9c20d0fb9d5b44dbbd56f40188447a5cf32685258ed84ebb573d773cbf6608/5432ffea541683bcaa0a4be5333d241441de4a952c35fb6c8afefe03c9b7bf27.html"
+  },
+  {
+    "i": 145,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/375/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.528Z",
+    "http": "200",
+    "error": null,
+    "hash": "bafd466fd65742ce699cebc62ff648dd35d8f3829e3906dc84763442fc93d681",
+    "type": "html",
+    "snapshot_key": "sources/b139d878193e83b9fc86486df4102d8c125fc3d72c351c1435aac7d6260ae714/bafd466fd65742ce699cebc62ff648dd35d8f3829e3906dc84763442fc93d681.html"
+  },
+  {
+    "i": 146,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/374/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.424Z",
+    "http": "200",
+    "error": null,
+    "hash": "dd84c28936feef8300e0dbb8171221e014258b5e6490aec156c460278be56b19",
+    "type": "html",
+    "snapshot_key": "sources/827e2ca29e4526ab8ef81c06662f4c1ecbf8f6af1e0270f0b3bf29b4adfda715/dd84c28936feef8300e0dbb8171221e014258b5e6490aec156c460278be56b19.html"
+  },
+  {
+    "i": 147,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/373/VO.html",
+    "checkedAt": "2027-01-01T10:05:32.382Z",
+    "http": "200",
+    "error": "curl: (28) Operation timed out after 35001 milliseconds with 40102 bytes received\n"
+  },
+  {
+    "i": 148,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/372/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.490Z",
+    "http": "200",
+    "error": null,
+    "hash": "2f923b55479a8e521d79cbc4b6f6123aa1109fe9807bf786c9d2fc95dfbab564",
+    "type": "html",
+    "snapshot_key": "sources/8e6962a76c607b61822272616318034cbb762d869cbbcbfbef2fd4d0424f090b/2f923b55479a8e521d79cbc4b6f6123aa1109fe9807bf786c9d2fc95dfbab564.html"
+  },
+  {
+    "i": 149,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/371/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.511Z",
+    "http": "200",
+    "error": null,
+    "hash": "e88de2060c25b5c6e5f4a0e8cf9b3ce0a8216ed8299147a9e88d13fbf0524cb7",
+    "type": "html",
+    "snapshot_key": "sources/893376a413e6dc08ae226b660db5882932e362a7189efb680c85ec3d74a34e40/e88de2060c25b5c6e5f4a0e8cf9b3ce0a8216ed8299147a9e88d13fbf0524cb7.html"
+  },
+  {
+    "i": 150,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/370/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.113Z",
+    "http": "200",
+    "error": null,
+    "hash": "3ad010fbc8f29d16b5f1e7b262f5c5f7ffdbd3f040c648dc9b79017318c9fe27",
+    "type": "html",
+    "snapshot_key": "sources/b0109762961f8dec545f0470579b25409f3206aff472816c30ade3d30539f273/3ad010fbc8f29d16b5f1e7b262f5c5f7ffdbd3f040c648dc9b79017318c9fe27.html"
+  },
+  {
+    "i": 151,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/438a/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.511Z",
+    "http": "200",
+    "error": null,
+    "hash": "a261d0fb9303c766bfeea13b4d5da5958515997733cc2780c87b506b0692b3fc",
+    "type": "html",
+    "snapshot_key": "sources/32539ea70ae3be3848b8f58709ba76e4314f4a8378cedcabcfdbc57af4c7f761/a261d0fb9303c766bfeea13b4d5da5958515997733cc2780c87b506b0692b3fc.html"
+  },
+  {
+    "i": 152,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/430a/VO.html",
+    "checkedAt": "2027-01-01T10:04:57.514Z",
+    "http": "200",
+    "error": null,
+    "hash": "b2a15fc0ba2ce197bad615c3490f11cc85f498fb67a696cf5075c58e9a28b59c",
+    "type": "html",
+    "snapshot_key": "sources/cdd2b9f41eae7d1d15d8bd24345a869a01278822bdf9450b24e3e36ea9c48e4f/b2a15fc0ba2ce197bad615c3490f11cc85f498fb67a696cf5075c58e9a28b59c.html"
+  },
+  {
+    "i": 153,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/316/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.398Z",
+    "http": "200",
+    "error": null,
+    "hash": "0b02d37edcb148182449139192b520bf5d21bdf13a808c583469cec3d96d2d20",
+    "type": "html",
+    "snapshot_key": "sources/377647246d9e1290a9f32534c960cf3162e3eb9599fdbfe4ce223191916ebe39/0b02d37edcb148182449139192b520bf5d21bdf13a808c583469cec3d96d2d20.html"
+  },
+  {
+    "i": 154,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/315/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.120Z",
+    "http": "200",
+    "error": null,
+    "hash": "6c0f269483277e7ad8f3ce089846ccf17412a3187c5b3cad529623439e3c7117",
+    "type": "html",
+    "snapshot_key": "sources/a7a8c341a7ff4dc32928f0ca023ec89850cdbbd8f39964be8e15e52f8773003b/6c0f269483277e7ad8f3ce089846ccf17412a3187c5b3cad529623439e3c7117.html"
+  },
+  {
+    "i": 155,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/314/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.306Z",
+    "http": "200",
+    "error": null,
+    "hash": "fe71c2ed0d7eb1f3953bf5c3f23cd13b0c23ef4a6a716324ff2302b84a33c9a4",
+    "type": "html",
+    "snapshot_key": "sources/726acd16625de8f6320d37bad5113d7f9c1d7ce64d3647ad697e97a77494ecd0/fe71c2ed0d7eb1f3953bf5c3f23cd13b0c23ef4a6a716324ff2302b84a33c9a4.html"
+  },
+  {
+    "i": 156,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/313/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.350Z",
+    "http": "200",
+    "error": null,
+    "hash": "cd9458f031be130052fddce21406efd4aa4d25cbee44e09264a34f9b5d363d80",
+    "type": "html",
+    "snapshot_key": "sources/b24b30bb8b7cf203f0d9bd487f83f08483ad50d23853f1d92fca47703aed0e21/cd9458f031be130052fddce21406efd4aa4d25cbee44e09264a34f9b5d363d80.html"
+  },
+  {
+    "i": 157,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/312/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.538Z",
+    "http": "200",
+    "error": null,
+    "hash": "182f0b86bd162e4b4d8fb0dfbed45203fca9584439b1bf0d09b9e19840018b12",
+    "type": "html",
+    "snapshot_key": "sources/820f1327af60012a1aee745d9700da389683a221b247600051d67e713d0adcda/182f0b86bd162e4b4d8fb0dfbed45203fca9584439b1bf0d09b9e19840018b12.html"
+  },
+  {
+    "i": 158,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/311/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.466Z",
+    "http": "200",
+    "error": null,
+    "hash": "187bb0a969c2996a6661111393010edaf426c2301dd1a8fbb4f475179c7f2686",
+    "type": "html",
+    "snapshot_key": "sources/6f4cad1790b37c978ef2c4e18096e4dfd5a5a48f98719c58884f03485af21488/187bb0a969c2996a6661111393010edaf426c2301dd1a8fbb4f475179c7f2686.html"
+  },
+  {
+    "i": 159,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/310/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.636Z",
+    "http": "200",
+    "error": null,
+    "hash": "84b564d3f75968a10d6eaecfce6b1a612810e234c7b5778e773f5606354e5069",
+    "type": "html",
+    "snapshot_key": "sources/c77307a7fd0f83e8129fc69fa3ae101586daf75f112ca11dac7220ad8a95eaa3/84b564d3f75968a10d6eaecfce6b1a612810e234c7b5778e773f5606354e5069.html"
+  },
+  {
+    "i": 160,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/309/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.849Z",
+    "http": "200",
+    "error": null,
+    "hash": "3a514c140ff4cf795bf7da68ce29bf82476a0c503748080d9acf3b836ae65444",
+    "type": "html",
+    "snapshot_key": "sources/dadbc552020c17373669008b58beb0aaa01c9c49f5998072b54b3c027877c128/3a514c140ff4cf795bf7da68ce29bf82476a0c503748080d9acf3b836ae65444.html"
+  },
+  {
+    "i": 161,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/308/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.758Z",
+    "http": "200",
+    "error": null,
+    "hash": "4cf8acea804cd623dd51cc44871daf4875d36dd3fcf4e634be29947f40e587b4",
+    "type": "html",
+    "snapshot_key": "sources/a2f6ff84f5538365cbcf99953836467850714d97b909bca2461bcdec22ff72ff/4cf8acea804cd623dd51cc44871daf4875d36dd3fcf4e634be29947f40e587b4.html"
+  },
+  {
+    "i": 162,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/307/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.911Z",
+    "http": "200",
+    "error": null,
+    "hash": "d7694e99ae095a16d94cc2af8c2616ee7dcaaff5febf8969d82626f0fcc17330",
+    "type": "html",
+    "snapshot_key": "sources/ba821d8c24936855d2c2944de3731d8694fc22c2cb5453f7196d16565680681f/d7694e99ae095a16d94cc2af8c2616ee7dcaaff5febf8969d82626f0fcc17330.html"
+  },
+  {
+    "i": 163,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/306/VO.html",
+    "checkedAt": "2027-01-01T10:06:40.067Z",
+    "http": "200",
+    "error": null,
+    "hash": "8b10d0b961c7e23a2126b3440842df37d4b1eba7a6caffb2ffa29e130bcad452",
+    "type": "html",
+    "snapshot_key": "sources/e2ca5c031178979997159ec50427c04c0299c08348f3c68612db617bbb4f54f9/8b10d0b961c7e23a2126b3440842df37d4b1eba7a6caffb2ffa29e130bcad452.html"
+  },
+  {
+    "i": 164,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/305/VO.html",
+    "checkedAt": "2027-01-01T10:06:39.940Z",
+    "http": "200",
+    "error": null,
+    "hash": "372f975c43df7f15d6d7f65e52fd6ecaf5c1af97551669aa01417b0b9340e1df",
+    "type": "html",
+    "snapshot_key": "sources/b886a76bd253b3ff8838d773e59c25991c6052b2cede6d6e6825528b29a73452/372f975c43df7f15d6d7f65e52fd6ecaf5c1af97551669aa01417b0b9340e1df.html"
+  },
+  {
+    "i": 165,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/304/VO.html",
+    "checkedAt": "2027-01-01T10:06:40.154Z",
+    "http": "200",
+    "error": null,
+    "hash": "032ca071ce26a18e6072df9a1961eada2db86efa5a56c0624ae478002d6c4780",
+    "type": "html",
+    "snapshot_key": "sources/a97e8f1289f5613b8c6f921b0e95627c782038a137fa57f736beca0127849b39/032ca071ce26a18e6072df9a1961eada2db86efa5a56c0624ae478002d6c4780.html"
+  },
+  {
+    "i": 166,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/303/VO.html",
+    "checkedAt": "2027-01-01T10:06:40.139Z",
+    "http": "200",
+    "error": null,
+    "hash": "29056fd9a20958775581acbb77d569cc09c033eadaf92aa4c0f168bc6e44903b",
+    "type": "html",
+    "snapshot_key": "sources/8308baf3e8b5e904d1f8f37c4a8892056ac2e1a50beaabf7d084e18791af18ae/29056fd9a20958775581acbb77d569cc09c033eadaf92aa4c0f168bc6e44903b.html"
+  },
+  {
+    "i": 167,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/302/VO.html",
+    "checkedAt": "2027-01-01T10:06:40.353Z",
+    "http": "200",
+    "error": null,
+    "hash": "4ab7161028874317467eda55461b399aa662460bb7fb0cb6444e540dffa910ac",
+    "type": "html",
+    "snapshot_key": "sources/172796688c024ac06652b2d0324bd678e780e6d2766e1eb13d7c18ee6c82130b/4ab7161028874317467eda55461b399aa662460bb7fb0cb6444e540dffa910ac.html"
+  },
+  {
+    "i": 168,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/301/VO.html",
+    "checkedAt": "2027-01-01T10:06:02.255Z",
+    "http": "200",
+    "error": null,
+    "hash": "c02b2bf2602a792ed5f2abc94c110512bf08ceaa1ca53cd9a493aeab2fa9c2ff",
+    "type": "html",
+    "snapshot_key": "sources/cc8ccb081d51590d9db510eca8a399a1a2d9e295df50c867afa8b70732ed3bae/c02b2bf2602a792ed5f2abc94c110512bf08ceaa1ca53cd9a493aeab2fa9c2ff.html"
+  },
+  {
+    "i": 169,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/300/VO.html",
+    "checkedAt": "2027-01-01T10:05:59.740Z",
+    "http": "200",
+    "error": null,
+    "hash": "1cffbb40c5fe8aa321d0291ce7c617fb2692a3f90cdd3384dcbc43f4e9cbd88f",
+    "type": "html",
+    "snapshot_key": "sources/b26a78526a163681308b7488a17c7ac306107748b57faff61b8220bf8004fa5e/1cffbb40c5fe8aa321d0291ce7c617fb2692a3f90cdd3384dcbc43f4e9cbd88f.html"
+  },
+  {
+    "i": 170,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/299/VO.html",
+    "checkedAt": "2027-01-01T10:05:59.964Z",
+    "http": "200",
+    "error": null,
+    "hash": "b5a5f5525b5f76550ade72277f2a52087bedd786b8e5e2aa94a37ffa808066ae",
+    "type": "html",
+    "snapshot_key": "sources/65580641db0737d0adb535252baff2678448383753a6d8f4700c59abbab784ce/b5a5f5525b5f76550ade72277f2a52087bedd786b8e5e2aa94a37ffa808066ae.html"
+  },
+  {
+    "i": 171,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/298/VO.html",
+    "checkedAt": "2027-01-01T10:06:00.191Z",
+    "http": "200",
+    "error": null,
+    "hash": "bedcd3c9f46348f4dd12b65a2016185201607d68e2edc8d8002b3881cc9a6c9c",
+    "type": "html",
+    "snapshot_key": "sources/d56711ed65f609774527f8cdbc03a7c22ec33e001dae71372d6b93a8950f4e9c/bedcd3c9f46348f4dd12b65a2016185201607d68e2edc8d8002b3881cc9a6c9c.html"
+  },
+  {
+    "i": 172,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/297/VO.html",
+    "checkedAt": "2027-01-01T10:06:00.436Z",
+    "http": "200",
+    "error": null,
+    "hash": "6805754e85fadb700509034b6eba9fca805d3278b23e15bd012d2174a10b9d36",
+    "type": "html",
+    "snapshot_key": "sources/42e9fa9ae22687bc32ffcad6f8ae86e58ff5dff4c8a52f88d89fb460fe873082/6805754e85fadb700509034b6eba9fca805d3278b23e15bd012d2174a10b9d36.html"
+  },
+  {
+    "i": 173,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/296/VO.html",
+    "checkedAt": "2027-01-01T10:06:00.681Z",
+    "http": "200",
+    "error": null,
+    "hash": "284f18bb89d56bb460ebd54a4ca689768e9c829ea44c8006d4284f5681c37369",
+    "type": "html",
+    "snapshot_key": "sources/5f117b0bca1cc05eadafd40818ec0e454045d851c49571e43e203672fcab536b/284f18bb89d56bb460ebd54a4ca689768e9c829ea44c8006d4284f5681c37369.html"
+  },
+  {
+    "i": 174,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/295/VO.html",
+    "checkedAt": "2027-01-01T10:06:00.782Z",
+    "http": "200",
+    "error": null,
+    "hash": "1b86960bbc2f17282be5ae775ca3eb1ba719a1d11a55403664b1f57a55027d2b",
+    "type": "html",
+    "snapshot_key": "sources/b12e13da13ae90d515ac73a4fa74822cf3a40da62e7ba30745f3033ffdd19ed5/1b86960bbc2f17282be5ae775ca3eb1ba719a1d11a55403664b1f57a55027d2b.html"
+  },
+  {
+    "i": 175,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/294/VO.html",
+    "checkedAt": "2027-01-01T10:06:00.883Z",
+    "http": "200",
+    "error": null,
+    "hash": "337266fdf2189a71c05cf7ea21ed6cdc754a0c4c16cd3da3b9a44bcf2142c966",
+    "type": "html",
+    "snapshot_key": "sources/5259bccf21cdd3264569037cde59c5fe6d2142347976712fd211358fca11d077/337266fdf2189a71c05cf7ea21ed6cdc754a0c4c16cd3da3b9a44bcf2142c966.html"
+  },
+  {
+    "i": 176,
+    "url": "https://www.gesetze-im-internet.de/stromstg/__16.html",
+    "checkedAt": "2027-01-01T10:05:21.711Z",
+    "http": "200",
+    "error": null,
+    "hash": "833228c364545ea9115ba14e60765d1fe778515fa8e4cb5668c43b7496c500ec",
+    "type": "html",
+    "snapshot_key": "sources/c21c6b6692664a46ff08f62d840e3920a3f0617ad41e6f6f3106a1f1870cb1c3/833228c364545ea9115ba14e60765d1fe778515fa8e4cb5668c43b7496c500ec.html"
+  },
+  {
+    "i": 177,
+    "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2466770",
+    "checkedAt": "2027-01-01T10:05:21.936Z",
+    "http": "200",
+    "error": null,
+    "hash": "fd576ddb3e842756c25afb25b85d2a0b013558510f74f8a3047606328b8fd699",
+    "type": "html",
+    "snapshot_key": "sources/5b9e824107874e7756cccaa84a991bbe48110dea685bcf2adc033b8cdcc01aa3/fd576ddb3e842756c25afb25b85d2a0b013558510f74f8a3047606328b8fd699.html"
+  },
+  {
+    "i": 178,
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__134.html",
+    "checkedAt": "2027-01-01T10:05:21.715Z",
+    "http": "200",
+    "error": null,
+    "hash": "3e2066a12fd1cb8a4eeb16ee4c85f67bb9bac9a88c6f354aacb35b33b4ae86aa",
+    "type": "html",
+    "snapshot_key": "sources/1758a7d23b2bc5835cd59326c7ceb7555a04d02fd93d05ea7b403ec75218cc4f/3e2066a12fd1cb8a4eeb16ee4c85f67bb9bac9a88c6f354aacb35b33b4ae86aa.html"
+  },
+  {
+    "i": 179,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__55.html",
+    "checkedAt": "2027-01-01T10:05:21.714Z",
+    "http": "200",
+    "error": null,
+    "hash": "54f486a52eec8b6545f6b25c372e382291338450c8384a39ab93edb6b2f92e30",
+    "type": "html",
+    "snapshot_key": "sources/9fdc085631b6a324d81e422a1de5a8f73e71b924f346f24347f918d284d92737/54f486a52eec8b6545f6b25c372e382291338450c8384a39ab93edb6b2f92e30.html"
+  },
+  {
+    "i": 180,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__57.html",
+    "checkedAt": "2027-01-01T10:05:21.711Z",
+    "http": "200",
+    "error": null,
+    "hash": "4567c065aababfa0fba1c62fcbd2280fa299ecac15a09c1b693334d0712c36c1",
+    "type": "html",
+    "snapshot_key": "sources/ed99bfbb879ecf1b0a97179b24a1a072449099153f2f33f1f1b58e9306846109/4567c065aababfa0fba1c62fcbd2280fa299ecac15a09c1b693334d0712c36c1.html"
+  },
+  {
+    "i": 181,
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__20.html",
+    "checkedAt": "2027-01-01T10:05:21.715Z",
+    "http": "200",
+    "error": null,
+    "hash": "4e154b58d12018dd59543b9808408de6ee0af080374a73a30516e6814051de38",
+    "type": "html",
+    "snapshot_key": "sources/b3b657d76d72cc6d6caee402de1569bda63ca606d63896d127868410806dd83c/4e154b58d12018dd59543b9808408de6ee0af080374a73a30516e6814051de38.html"
+  },
+  {
+    "i": 182,
+    "url": "https://www.gesetze-im-internet.de/beeg/__2.html",
+    "checkedAt": "2027-01-01T10:05:21.714Z",
+    "http": "200",
+    "error": null,
+    "hash": "728d0b5a7463f3d5051f76b0612f256a27e5b8e96c5591283e3a3f688176eece",
+    "type": "html",
+    "snapshot_key": "sources/56c5009d3efe6e4aa79d4c8cba37bcd7cc34af2108dc9d644a43f0ef220ea2e7/728d0b5a7463f3d5051f76b0612f256a27e5b8e96c5591283e3a3f688176eece.html"
+  },
+  {
+    "i": 183,
+    "url": "https://www.gesetze-im-internet.de/sgb_5/__223.html",
+    "checkedAt": "2027-01-01T10:05:21.714Z",
+    "http": "200",
+    "error": null,
+    "hash": "74b2b0a02c8cbf18874372dc0a8e16f3a9049814b61542eaa141135f392510bf",
+    "type": "html",
+    "snapshot_key": "sources/c9fb465ba767d198bb220d84c31125662cba6cb362bc0bf3e5aeaba5275606d4/74b2b0a02c8cbf18874372dc0a8e16f3a9049814b61542eaa141135f392510bf.html"
+  },
+  {
+    "i": 184,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/393/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:13.768Z",
+    "http": "200",
+    "error": null,
+    "hash": "9189a847717bd8d358d999e831b6daf23bec8d8f26905260949c8d22573209a1",
+    "type": "pdf",
+    "snapshot_key": "sources/8fd19d71c200f4ab12ab6e2050f4684987065007b2c74262db0b7da592528a28/9189a847717bd8d358d999e831b6daf23bec8d8f26905260949c8d22573209a1.pdf"
+  },
+  {
+    "i": 185,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/387/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:13.744Z",
+    "http": "200",
+    "error": null,
+    "hash": "40b32b5fb816feb739b15feaa3e614cecb1ff21afaabfa1cac7cf86638642d5a",
+    "type": "pdf",
+    "snapshot_key": "sources/0a7bcc938f9c1135d2034ccf288afc68f42741104cf18b7e9083de89d40d2366/40b32b5fb816feb739b15feaa3e614cecb1ff21afaabfa1cac7cf86638642d5a.pdf"
+  },
+  {
+    "i": 186,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/438/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:13.775Z",
+    "http": "200",
+    "error": null,
+    "hash": "6185761a1991643f5ea51d02809f11d814058fbae84c66bd0aa1426e793010a9",
+    "type": "pdf",
+    "snapshot_key": "sources/24cac855f78a99a9972f6d668659a33957819643168f13ac92f3dffea67c548c/6185761a1991643f5ea51d02809f11d814058fbae84c66bd0aa1426e793010a9.pdf"
+  },
+  {
+    "i": 187,
+    "url": "https://www.bundesregierung.de/breg-de/suche/beitragsbemessungsgrenzen-2027-2454638",
+    "checkedAt": "2027-01-01T10:06:12.880Z",
+    "http": "200",
+    "error": null,
+    "hash": "7f2a3de8166693a0de8520a077ab5d594b6aab92ad4b5e63cf48604f04c08c08",
+    "type": "html",
+    "snapshot_key": "sources/4c2b5462e9fef236dd32b478422f3b82abb4be9c79e401b3d041475218b4a7c4/7f2a3de8166693a0de8520a077ab5d594b6aab92ad4b5e63cf48604f04c08c08.html"
+  },
+  {
+    "i": 188,
+    "url": "https://www.bundesregierung.de/breg-de/suche/fruehstartrente-2449404",
+    "checkedAt": "2027-01-01T10:06:12.929Z",
+    "http": "200",
+    "error": null,
+    "hash": "d2bc0a0a2356f80dfb80620dc57ed6cdfd307ea7e86904c35b97d989db3634ec",
+    "type": "html",
+    "snapshot_key": "sources/1f5fc87c8576999baf0971611308c83bd08293ed5044ce8a0e189ea5b96d6a18/d2bc0a0a2356f80dfb80620dc57ed6cdfd307ea7e86904c35b97d989db3634ec.html"
+  },
+  {
+    "i": 189,
+    "url": "https://www.bundesregierung.de/breg-de/suche/spritpreisdeckel-beschlossen-2463468",
+    "checkedAt": "2027-01-01T10:06:12.882Z",
+    "http": "200",
+    "error": null,
+    "hash": "110bba909f21901b73d85dd5e1bfc4e2a52e0c8b5f6f51160b39da1a52b7c2ab",
+    "type": "html",
+    "snapshot_key": "sources/c0525ecbc637726a46fbed24c0ce048d71ffaab89730ed8b38ad634df27baf8a/110bba909f21901b73d85dd5e1bfc4e2a52e0c8b5f6f51160b39da1a52b7c2ab.html"
+  },
+  {
+    "i": 190,
+    "url": "https://www.bundesregierung.de/breg-de/suche/pflegeneuordnungsgesetz-2454862",
+    "checkedAt": "2027-01-01T10:06:12.835Z",
+    "http": "200",
+    "error": null,
+    "hash": "71316f35f6e2b315f8161762d5fa5d914645459dde8a4183ffaaa1e89c610ade",
+    "type": "html",
+    "snapshot_key": "sources/16434f83146330006bdac91e9d652d58f3c54c273dfbb0b283887f20a5ba98ca/71316f35f6e2b315f8161762d5fa5d914645459dde8a4183ffaaa1e89c610ade.html"
+  },
+  {
+    "i": 191,
+    "url": "https://www.gesetze-im-internet.de/zuckgetrstg/__3.html",
+    "checkedAt": "2027-01-01T10:06:12.675Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 192,
+    "url": "https://www.gesetze-im-internet.de/woGG/__43.html",
+    "checkedAt": "2027-01-01T10:06:12.675Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 193,
+    "url": "https://www.gesetze-im-internet.de/wogg/__43.html",
+    "checkedAt": "2027-01-01T10:06:12.680Z",
+    "http": "200",
+    "error": null,
+    "hash": "24624ded7dc62eb9e69716455dcc7cd3afb65ac7071f38c732639fee3f060dce",
+    "type": "html",
+    "snapshot_key": "sources/d97f57c5195806391ab3064546b7b79a1672df36842bd1bf6a923a19d44f0787/24624ded7dc62eb9e69716455dcc7cd3afb65ac7071f38c732639fee3f060dce.html"
+  },
+  {
+    "i": 194,
+    "url": "https://www.gesetze-im-internet.de/ao_1977/__238.html",
+    "checkedAt": "2027-01-01T10:06:12.678Z",
+    "http": "200",
+    "error": null,
+    "hash": "5d297251150aefa3f9e1a7dd22f2dc5cd740ee952bd1fdfc3150e00d6716312a",
+    "type": "html",
+    "snapshot_key": "sources/15527adfa30c407403a916cd9b5306c8cdbc6ec83cdbc2865f0574e8c30dcc8c/5d297251150aefa3f9e1a7dd22f2dc5cd740ee952bd1fdfc3150e00d6716312a.html"
+  },
+  {
+    "i": 195,
+    "url": "https://www.gesetze-im-internet.de/estg/__62.html",
+    "checkedAt": "2027-01-01T10:06:12.678Z",
+    "http": "200",
+    "error": null,
+    "hash": "340885fcabe3b45b75c031759a7d3d061ea856a490fe23a6365c2f708f594d7a",
+    "type": "html",
+    "snapshot_key": "sources/ad09a534e2b2e2d7d21c1632461bc0d7a6a0ad6a2acbd69aeb70f500beff856a/340885fcabe3b45b75c031759a7d3d061ea856a490fe23a6365c2f708f594d7a.html"
+  },
+  {
+    "i": 196,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+    "checkedAt": "2027-01-01T10:06:12.755Z",
+    "http": "200",
+    "error": null,
+    "hash": "2f86e438b1f68d8ff30be0968fde0247b82e93b242d3056da7ae065ea4348ce6",
+    "type": "html",
+    "snapshot_key": "sources/759dd926a7dc4323b36a850dd531ad9b5429d7acf1cb67c82d61e4438ce54ba5/2f86e438b1f68d8ff30be0968fde0247b82e93b242d3056da7ae065ea4348ce6.html"
+  },
+  {
+    "i": 197,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__39.html",
+    "checkedAt": "2027-01-01T10:06:12.755Z",
+    "http": "200",
+    "error": null,
+    "hash": "8ae9ff8b13509a0437dc8da9c7c82beee09a4ac9580814e02ef33f929c2d26a2",
+    "type": "html",
+    "snapshot_key": "sources/d473e4281ea2a4b18a2d38526ba7e6513eaab7e759e3bfdcd2e8287fb1bb327d/8ae9ff8b13509a0437dc8da9c7c82beee09a4ac9580814e02ef33f929c2d26a2.html"
+  },
+  {
+    "i": 198,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__14.html",
+    "checkedAt": "2027-01-01T10:06:12.755Z",
+    "http": "200",
+    "error": null,
+    "hash": "f4067bde57d9974f0991e8a5659b152850a491cf2b5c9c5f3f7668899c87f996",
+    "type": "html",
+    "snapshot_key": "sources/6ffb7c90e0f8b20c5474038ac03246e481015c07eabbde0153240fec8e9cb80b/f4067bde57d9974f0991e8a5659b152850a491cf2b5c9c5f3f7668899c87f996.html"
+  },
+  {
+    "i": 199,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__15.html",
+    "checkedAt": "2027-01-01T10:06:12.755Z",
+    "http": "200",
+    "error": null,
+    "hash": "59e16c119505353c47bf6efbd5f58b2511bd00894d0805c9c9aa58f9919708ff",
+    "type": "html",
+    "snapshot_key": "sources/ca4f1a9e1da9e0d8e150fe4b835dac202482529f68825c4b0cf0b2652ac7a540/59e16c119505353c47bf6efbd5f58b2511bd00894d0805c9c9aa58f9919708ff.html"
+  },
+  {
+    "i": 200,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__59.html",
+    "checkedAt": "2027-01-01T10:06:12.755Z",
+    "http": "200",
+    "error": null,
+    "hash": "e3e5c4942d6838c35680f776e3502ed797737324040845d20bb349c255cffd72",
+    "type": "html",
+    "snapshot_key": "sources/4c268b94dcb505e6b7c488edcf54284046aae54f1c318d3dbe397015f9fcfb8a/e3e5c4942d6838c35680f776e3502ed797737324040845d20bb349c255cffd72.html"
+  },
+  {
+    "i": 201,
+    "url": "https://www.gesetze-im-internet.de/milov5/__1.html",
+    "checkedAt": "2027-01-01T10:06:12.835Z",
+    "http": "200",
+    "error": null,
+    "hash": "486c1093af7fa7b7f0e66b75a0967f91c773aaafe38460d9e0810cc996a0a11b",
+    "type": "html",
+    "snapshot_key": "sources/7542a4708cc0237b45ab9c139826c425aad470fd8511fdd0907278f7c69673b4/486c1093af7fa7b7f0e66b75a0967f91c773aaafe38460d9e0810cc996a0a11b.html"
+  },
+  {
+    "i": 202,
+    "url": "https://www.gesetze-im-internet.de/wogg/__12.html",
+    "checkedAt": "2027-01-01T10:06:12.834Z",
+    "http": "200",
+    "error": null,
+    "hash": "951d99f3513ab675ae965b20a54171e9dea8f3a85467517e04087606323e889f",
+    "type": "html",
+    "snapshot_key": "sources/dba693478cdeda2f0b111d7d619749b68354d8f715fedf949a9278f11c525940/951d99f3513ab675ae965b20a54171e9dea8f3a85467517e04087606323e889f.html"
+  },
+  {
+    "i": 203,
+    "url": "https://www.gesetze-im-internet.de/wogg/__39.html",
+    "checkedAt": "2027-01-01T10:06:12.832Z",
+    "http": "200",
+    "error": null,
+    "hash": "abfccfcdca13cc6c7368a3433d18a1f8f32d00311f4d35e42d24d8b7a3a57096",
+    "type": "html",
+    "snapshot_key": "sources/eb085599bbb236680aade4f1fe1fcea3c6ea25ad00397472778d566353d2fb60/abfccfcdca13cc6c7368a3433d18a1f8f32d00311f4d35e42d24d8b7a3a57096.html"
+  },
+  {
+    "i": 204,
+    "url": "https://www.gesetze-im-internet.de/energiestg/__68.html",
+    "checkedAt": "2027-01-01T10:06:12.831Z",
+    "http": "200",
+    "error": null,
+    "hash": "8478b3824c58181a04dfe3f824a5957fe62df766f7072dbc8aebaeea37d1f78b",
+    "type": "html",
+    "snapshot_key": "sources/f5426b6e9e539341d8dd352526ebbc986bf7c52c5f3f12f0e7d069efa9d8c27e/8478b3824c58181a04dfe3f824a5957fe62df766f7072dbc8aebaeea37d1f78b.html"
+  },
+  {
+    "i": 205,
+    "url": "https://upload.open.rlp.de/verkuendung/35d55780-2fa8-490f-b027-334ae7dc6e55/resource/1767c1b7-d731-471a-8d2b-1b28eb901d99/download/gvbl.-nr.-54-2026_sealed-1.pdf",
+    "checkedAt": "2027-01-01T10:06:12.909Z",
+    "http": "200",
+    "error": null,
+    "hash": "567cfa5ab97d6b8bb37de1db474cca32c44ab86b553ffc34178bbb66ba409c43",
+    "type": "pdf",
+    "snapshot_key": "sources/e0f77f98ff029472289e262547afd2ae9f17c9528d5b3cae9c82f4423cf4e4f0/567cfa5ab97d6b8bb37de1db474cca32c44ab86b553ffc34178bbb66ba409c43.pdf"
+  },
+  {
+    "i": 206,
+    "url": "https://upload.open.rlp.de/verkuendung/6dd786d8-188a-4bb1-b76e-a3f7a613fbdf/resource/03655e16-0c12-4778-8ba2-f4d750bdc32a/download/gvbl.-nr.-53-2026_sealed.pdf",
+    "checkedAt": "2027-01-01T10:06:12.994Z",
+    "http": "200",
+    "error": null,
+    "hash": "8023e6131f11d133c6f1f3f80be38706147882e4e6756f517bfa18d34db977d6",
+    "type": "pdf",
+    "snapshot_key": "sources/82f716a1cbd04f2f70b67661e623bbe30200fc25988ee5e363a9c1ea3a83b0f6/8023e6131f11d133c6f1f3f80be38706147882e4e6756f517bfa18d34db977d6.pdf"
+  },
+  {
+    "i": 207,
+    "url": "https://upload.open.rlp.de/verkuendung/4a3e63a7-816d-41bd-905c-1bd9a181e0ee/resource/b51f5455-309f-4e46-9d7f-c1e2a5efa062/download/gvbl.-nr.-52-2026_sealed.pdf",
+    "checkedAt": "2027-01-01T10:06:12.958Z",
+    "http": "200",
+    "error": null,
+    "hash": "bc288b56017beb6fbc4809c479a4ed9f2d693223e400a8725bcf78633073af10",
+    "type": "pdf",
+    "snapshot_key": "sources/aa3a2c4ee875dddcb1200d43a53b310fe6c045d19616e9ff2bec71a78ac986df/bc288b56017beb6fbc4809c479a4ed9f2d693223e400a8725bcf78633073af10.pdf"
+  },
+  {
+    "i": 208,
+    "url": "https://upload.open.rlp.de/verkuendung/1628be96-b615-4540-93e2-ad35f2b0e777/resource/437383ea-0174-4190-b059-c3b07af0cfc9/download/gvbl.-nr.-51-2026_sealed.pdf",
+    "checkedAt": "2027-01-01T10:06:12.953Z",
+    "http": "200",
+    "error": null,
+    "hash": "b2c546c9e32afb744603204376692a8aba4d45444c8ca31b7c4974c3ccd6ab8b",
+    "type": "pdf",
+    "snapshot_key": "sources/427ff641f978a586bfff37be64694be8e3ce3a2cb7ea953753a2bb01d1ac11c4/b2c546c9e32afb744603204376692a8aba4d45444c8ca31b7c4974c3ccd6ab8b.pdf"
+  },
+  {
+    "i": 209,
+    "url": "https://upload.open.rlp.de/verkuendung/468eb6c0-203f-46af-a980-beca6a93e374/resource/e4c01ad1-72d9-41f6-9398-7899e0427195/download/gvbl.-nr.-50-2026_sealed.pdf",
+    "checkedAt": "2027-01-01T10:06:13.064Z",
+    "http": "200",
+    "error": null,
+    "hash": "d68f10d2cbac920ddaab7a46af86507a13fa6f7c4146ca16c2b3ef79de692a9b",
+    "type": "pdf",
+    "snapshot_key": "sources/24b5de3076dccaf2587400148b2c2bfe7bbb798518757ccebb7c0b722c9685e7/d68f10d2cbac920ddaab7a46af86507a13fa6f7c4146ca16c2b3ef79de692a9b.pdf"
+  },
+  {
+    "i": 210,
+    "url": "https://upload.open.rlp.de/verkuendung/4dc62126-650c-464c-86c9-2ab818e6dd28/resource/10403c0c-4f6c-4493-a717-be0bc2c248bc/download/minblatt-nr.-69-2026_sealed.pdf",
+    "checkedAt": "2027-01-01T10:06:12.982Z",
+    "http": "200",
+    "error": null,
+    "hash": "9374bf667deed9f331e54abd895c75130f8e6ae2ce649d91e72291258595b125",
+    "type": "pdf",
+    "snapshot_key": "sources/e1195fbc3228471515bbc465e13d720cda10def6e7efbc251f64bf9bc0c1edc3/9374bf667deed9f331e54abd895c75130f8e6ae2ce649d91e72291258595b125.pdf"
+  },
+  {
+    "i": 211,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-920/",
+    "checkedAt": "2027-01-01T10:06:13.428Z",
+    "http": "200",
+    "error": null,
+    "hash": "c865ee98da740bdb9282aaf96dfc9d8dc632d77130ef261f047efb2d78dd71cd",
+    "type": "html",
+    "snapshot_key": "sources/19e81749d9587c0c1ee1c944f54d7f00bd9cdde523c167c135d3e3eb0014a546/c865ee98da740bdb9282aaf96dfc9d8dc632d77130ef261f047efb2d78dd71cd.html"
+  },
+  {
+    "i": 212,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-918/",
+    "checkedAt": "2027-01-01T10:06:13.412Z",
+    "http": "200",
+    "error": null,
+    "hash": "df7e48d65800a2a718e9b210a7b28224ea8b5723a85633c12d499642722ace84",
+    "type": "html",
+    "snapshot_key": "sources/c8856e518c2db8c1b1589dee637fad31ccfd79216c33fbc4658f735594d23581/df7e48d65800a2a718e9b210a7b28224ea8b5723a85633c12d499642722ace84.html"
+  },
+  {
+    "i": 213,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-917/",
+    "checkedAt": "2027-01-01T10:06:13.342Z",
+    "http": "200",
+    "error": null,
+    "hash": "043f610acec857183b2415424bd85f1e35fa686ae4c7eb77156ecc86088437ce",
+    "type": "html",
+    "snapshot_key": "sources/37901d1b2aa237637eea5b28122c02da7f7b9b01227ace5cb3628a631c90fade/043f610acec857183b2415424bd85f1e35fa686ae4c7eb77156ecc86088437ce.html"
+  },
+  {
+    "i": 214,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-915/",
+    "checkedAt": "2027-01-01T10:06:13.366Z",
+    "http": "200",
+    "error": null,
+    "hash": "331ee57dd2d527834050df10693f6956ed0da91cc5b865db187637e314c31330",
+    "type": "html",
+    "snapshot_key": "sources/0529be7000a36a54e49531da98c478ea3c78fd20430a6173d893974380f1a4a6/331ee57dd2d527834050df10693f6956ed0da91cc5b865db187637e314c31330.html"
+  },
+  {
+    "i": 215,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-907/",
+    "checkedAt": "2027-01-01T10:06:13.560Z",
+    "http": "200",
+    "error": null,
+    "hash": "ee8c1a4871e6bfc0ec25bc9cb4c701394ecc7c44298627c0484367db04de7a3d",
+    "type": "html",
+    "snapshot_key": "sources/e322c54b7c308c8e50302d79c28fbd3d65e9294fb95d12501d6f56dfc5247673/ee8c1a4871e6bfc0ec25bc9cb4c701394ecc7c44298627c0484367db04de7a3d.html"
+  },
+  {
+    "i": 216,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-906/",
+    "checkedAt": "2027-01-01T10:06:13.514Z",
+    "http": "200",
+    "error": null,
+    "hash": "00acac6489486842e0d7f4b316795cbc8984916bd5291dba123cf80ca253972c",
+    "type": "html",
+    "snapshot_key": "sources/c2c986409af0336457c1e90b0b4f1246ab89547d121cb55be12f3ce6618856f9/00acac6489486842e0d7f4b316795cbc8984916bd5291dba123cf80ca253972c.html"
+  },
+  {
+    "i": 217,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-905/",
+    "checkedAt": "2027-01-01T10:06:13.528Z",
+    "http": "200",
+    "error": null,
+    "hash": "56d8d99226003ac247da872d963bdae5acb0e4387341585454ea075a6f08bc07",
+    "type": "html",
+    "snapshot_key": "sources/6fe6c05e9b437d3967dad58303dbe416c4f756c2c580be5a1ef4eb0062db9f4b/56d8d99226003ac247da872d963bdae5acb0e4387341585454ea075a6f08bc07.html"
+  },
+  {
+    "i": 218,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/431/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.484Z",
+    "http": "200",
+    "error": null,
+    "hash": "3d14fcf14e1e91e409195e6e022a76962caac6570c07aac8749e8a2f8b747ce7",
+    "type": "pdf",
+    "snapshot_key": "sources/3cefecf4f36ed89313e1cd8c339598a6d91d90064a0cba9f313bae1a184120cd/3d14fcf14e1e91e409195e6e022a76962caac6570c07aac8749e8a2f8b747ce7.pdf"
+  },
+  {
+    "i": 219,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/423/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.494Z",
+    "http": "200",
+    "error": null,
+    "hash": "5f3adec843e3641adbbc6a95c2170482d0241ccc7b3fed9b5592738edc26b4cd",
+    "type": "pdf",
+    "snapshot_key": "sources/81ce322d94019b0da03356184e0c03435955d57395ab21ff2809ebc4671ee310/5f3adec843e3641adbbc6a95c2170482d0241ccc7b3fed9b5592738edc26b4cd.pdf"
+  },
+  {
+    "i": 220,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/412/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.476Z",
+    "http": "200",
+    "error": null,
+    "hash": "c8d574b8299d419fa5d3f0258e135ef6d7ff5f030decfb1e3de6f9bea41aa375",
+    "type": "pdf",
+    "snapshot_key": "sources/c002a4730959819b18e8e1c497ce332a373986b8cf64180cebe0012a504cccbe/c8d574b8299d419fa5d3f0258e135ef6d7ff5f030decfb1e3de6f9bea41aa375.pdf"
+  },
+  {
+    "i": 221,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/408/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.637Z",
+    "http": "200",
+    "error": null,
+    "hash": "af9ff9f94e28011146f92f1505173c10098d8088187a4561a55730da689aaf55",
+    "type": "pdf",
+    "snapshot_key": "sources/ca9b21a5d733edb97eca29e8fb0de03c481221514d8515808d2cb2157b2f6611/af9ff9f94e28011146f92f1505173c10098d8088187a4561a55730da689aaf55.pdf"
+  },
+  {
+    "i": 222,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/383/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.644Z",
+    "http": "200",
+    "error": null,
+    "hash": "6f1458604dc8fb2c04d459da64204005c438a998d97d73f0df3aff29292bbcf3",
+    "type": "pdf",
+    "snapshot_key": "sources/e316c1f5d737b8b7540cc1ea1172f5dbace2f9a5dda4125e90a6561eb4d86908/6f1458604dc8fb2c04d459da64204005c438a998d97d73f0df3aff29292bbcf3.pdf"
+  },
+  {
+    "i": 223,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/376/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.660Z",
+    "http": "200",
+    "error": null,
+    "hash": "0e8094f7b788da51a70bafba3d6088135712f8ae237be9e58547e607484ab6b4",
+    "type": "pdf",
+    "snapshot_key": "sources/ec70dcd1da6ded4d2ec8b6ede72acd767c28496ccebd23b47ff159b80c6078ed/0e8094f7b788da51a70bafba3d6088135712f8ae237be9e58547e607484ab6b4.pdf"
+  },
+  {
+    "i": 224,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/371/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.791Z",
+    "http": "200",
+    "error": null,
+    "hash": "5db0cdedaf88dbf2bb4343396a5d36e7149c4065a53b70d826b1027f7f5284b0",
+    "type": "pdf",
+    "snapshot_key": "sources/49669e062f27e6ffed547a81ae4c51365d564a59a01002f7c1b6fba0628335f2/5db0cdedaf88dbf2bb4343396a5d36e7149c4065a53b70d826b1027f7f5284b0.pdf"
+  },
+  {
+    "i": 225,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/375/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.822Z",
+    "http": "200",
+    "error": null,
+    "hash": "94a00a19e8759b495ed2c8094579694975600fb184db145e4210bd91e689b4db",
+    "type": "pdf",
+    "snapshot_key": "sources/71a4c038fd48324a52da0afd053839e3feb3d861817d228d750726c450ea4faf/94a00a19e8759b495ed2c8094579694975600fb184db145e4210bd91e689b4db.pdf"
+  },
+  {
+    "i": 226,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/394/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.810Z",
+    "http": "200",
+    "error": null,
+    "hash": "ca3b01a1465c61f1b176e6205a6edeec09daa94f93d44363fb1acca86fabcaf8",
+    "type": "pdf",
+    "snapshot_key": "sources/75ba64f433a265c2dd39afd3622b1b8f21970c0ad24630f5064d72afa16d35e7/ca3b01a1465c61f1b176e6205a6edeec09daa94f93d44363fb1acca86fabcaf8.pdf"
+  },
+  {
+    "i": 227,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/411/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:06:38.938Z",
+    "http": "200",
+    "error": null,
+    "hash": "f87b09b707f25e138a40a4db2c429338065cdbe4b720e8812f511ab58f2d6e43",
+    "type": "pdf",
+    "snapshot_key": "sources/c8618add50e1c6ecd51663ae30bebf2c75765af48518b2e8141b424b249dc32f/f87b09b707f25e138a40a4db2c429338065cdbe4b720e8812f511ab58f2d6e43.pdf"
+  },
+  {
+    "i": 228,
+    "url": "https://www.gesetze-im-internet.de/wogg/__42.html",
+    "checkedAt": "2027-01-01T10:06:38.891Z",
+    "http": "200",
+    "error": null,
+    "hash": "3f69307ec84d6b4368c2348621a6726a21416fc0656231f4869d4fc2e04f4935",
+    "type": "html",
+    "snapshot_key": "sources/df1b8bee5be2862d29799603e6e05a41333ea82ee0920e6b5873d18a649c863f/3f69307ec84d6b4368c2348621a6726a21416fc0656231f4869d4fc2e04f4935.html"
+  },
+  {
+    "i": 229,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__140.html",
+    "checkedAt": "2027-01-01T10:06:38.902Z",
+    "http": "200",
+    "error": null,
+    "hash": "00490b67a51aa288e9f01216b86bd56405da92764621e69507e0b2035984d407",
+    "type": "html",
+    "snapshot_key": "sources/ce3ecf46ac3ff56c31a2958dda32518a8ed659ba3e6a847e1e4dbb0326e7521b/00490b67a51aa288e9f01216b86bd56405da92764621e69507e0b2035984d407.html"
+  },
+  {
+    "i": 230,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__61.html",
+    "checkedAt": "2027-01-01T10:06:38.971Z",
+    "http": "200",
+    "error": null,
+    "hash": "d1919ef0a67fa874f2394475a86b1a99e8323b83820bae26a6c05212258f8e7c",
+    "type": "html",
+    "snapshot_key": "sources/f4110dae8c52c542a6291c759bdc12c8b16f74e40ec6cc0c01d0063270357de4/d1919ef0a67fa874f2394475a86b1a99e8323b83820bae26a6c05212258f8e7c.html"
+  },
+  {
+    "i": 231,
+    "url": "https://www.gesetze-im-internet.de/ksttg/BJNR1600B0025.html",
+    "checkedAt": "2027-01-01T10:07:47.017Z",
+    "http": "200",
+    "error": null,
+    "hash": "ae8cffaabcf22072cb5c2f37bc78c3f6de333602b4bf94b187bebe0f1c57864d",
+    "type": "html",
+    "snapshot_key": "sources/33c67943ce545c40256c0cc56921aaaa971684361b9a8caf291486be5f1f1d02/ae8cffaabcf22072cb5c2f37bc78c3f6de333602b4bf94b187bebe0f1c57864d.html"
+  },
+  {
+    "i": 232,
+    "url": "https://www.gesetze-im-internet.de/estg/__32.html",
+    "checkedAt": "2027-01-01T10:07:46.886Z",
+    "http": "200",
+    "error": null,
+    "hash": "46ea9613eac791ce13867b6afffceb05f17ae990ffecffa6979c82276818bcfb",
+    "type": "html",
+    "snapshot_key": "sources/24c88ab04271431d836264853b569968975764541cfee46afb67d487f8f2b5e6/46ea9613eac791ce13867b6afffceb05f17ae990ffecffa6979c82276818bcfb.html"
+  },
+  {
+    "i": 233,
+    "url": "https://www.gesetze-im-internet.de/estg/__33a.html",
+    "checkedAt": "2027-01-01T10:07:46.886Z",
+    "http": "200",
+    "error": null,
+    "hash": "9d756a03859e61c9d8e272ad592f83e0583b120e8682927af3c59c8a9ff96bdd",
+    "type": "html",
+    "snapshot_key": "sources/b43f13b914ffebf51f690d5d1a719852e2412033c969ae6683fa02a396a5c0f0/9d756a03859e61c9d8e272ad592f83e0583b120e8682927af3c59c8a9ff96bdd.html"
+  },
+  {
+    "i": 234,
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__72.html",
+    "checkedAt": "2027-01-01T10:07:46.963Z",
+    "http": "200",
+    "error": null,
+    "hash": "589ebea52bdb535c3a03778872c6b1eb1ccffb03ad1892f46895f5f585eb7abc",
+    "type": "html",
+    "snapshot_key": "sources/5d22105d5486053adb7dbeb2b6d4cc5066c6d76fc019f5e8050b31c7eaaf8d94/589ebea52bdb535c3a03778872c6b1eb1ccffb03ad1892f46895f5f585eb7abc.html"
+  },
+  {
+    "i": 235,
+    "url": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html",
+    "checkedAt": "2027-01-01T10:07:46.963Z",
+    "http": "200",
+    "error": null,
+    "hash": "034b2f99d67139340d382003a362d6aa9505abe94c701424e98c9ef752803979",
+    "type": "html",
+    "snapshot_key": "sources/ac5944e63cae462f04b197c9ec935d7bd6afc690fcfffca0fdcf8278c5ac85b7/034b2f99d67139340d382003a362d6aa9505abe94c701424e98c9ef752803979.html"
+  },
+  {
+    "i": 236,
+    "url": "https://www.gesetze-im-internet.de/asylblg/__16.html",
+    "checkedAt": "2027-01-01T10:07:47.045Z",
+    "http": "200",
+    "error": null,
+    "hash": "5d9fc07f1b7cece5c8cba45820b6bff1334ca1d0c11d3c9544d217bef52e922d",
+    "type": "html",
+    "snapshot_key": "sources/1d4d83a5ff58cce9811eb79bfa414d1219e185c6654463b40374d31323eaf6eb/5d9fc07f1b7cece5c8cba45820b6bff1334ca1d0c11d3c9544d217bef52e922d.html"
+  },
+  {
+    "i": 237,
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__145.html",
+    "checkedAt": "2027-01-01T10:07:47.045Z",
+    "http": "200",
+    "error": null,
+    "hash": "0010bf023d39fb2ebe38bdfa1ed080fc7dd51fc795fee934f4861143557f16a6",
+    "type": "html",
+    "snapshot_key": "sources/a2bb593c753f20ae9f2b515ed0fc9f96f7755548eb343e7470ea8e232f95a2a9/0010bf023d39fb2ebe38bdfa1ed080fc7dd51fc795fee934f4861143557f16a6.html"
+  },
+  {
+    "i": 238,
+    "url": "https://www.gesetze-im-internet.de/bgb/__1612a.html",
+    "checkedAt": "2027-01-01T10:07:47.092Z",
+    "http": "200",
+    "error": null,
+    "hash": "ab9706162365e1779ef0d091dd6987229346ac14748ba7e1e538c5fcef6e2089",
+    "type": "html",
+    "snapshot_key": "sources/9e31372cb0fa0c36c389ce7b2108936fd68dedcfc0007578a37be3eb8808492a/ab9706162365e1779ef0d091dd6987229346ac14748ba7e1e538c5fcef6e2089.html"
+  },
+  {
+    "i": 239,
+    "url": "https://www.gesetze-im-internet.de/bgb/__1612b.html",
+    "checkedAt": "2027-01-01T10:07:47.123Z",
+    "http": "200",
+    "error": null,
+    "hash": "e558182f7d1e0c36d59887c9095346af8c853d5e17dcc3a95be6fb84ff7f8866",
+    "type": "html",
+    "snapshot_key": "sources/e961fd0a1557e3197efc6e97ceff88e3b528fab219d59ab413ca9670e950dcc3/e558182f7d1e0c36d59887c9095346af8c853d5e17dcc3a95be6fb84ff7f8866.html"
+  },
+  {
+    "i": 240,
+    "url": "https://www.gesetze-im-internet.de/energiestg/__2.html",
+    "checkedAt": "2027-01-01T10:07:47.140Z",
+    "http": "200",
+    "error": null,
+    "hash": "dcf17244d110058502a7afbc0df0ea8812e5193f53b4ffa102b7bf93acdc3e1b",
+    "type": "html",
+    "snapshot_key": "sources/7098b648a2f7952e61ec962dac23a3baa25b0758b8e9a8e49e87ab24e860811b/dcf17244d110058502a7afbc0df0ea8812e5193f53b4ffa102b7bf93acdc3e1b.html"
+  },
+  {
+    "i": 241,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/372/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.231Z",
+    "http": "200",
+    "error": null,
+    "hash": "77890e73c2fa679930e976cf91bdc2c675281e3a4d11ca2772c5f63e39792dbe",
+    "type": "pdf",
+    "snapshot_key": "sources/cafa4a20bd870e8ac606843385ccb8f8a024b6772cd467663b2d43db471c3ecf/77890e73c2fa679930e976cf91bdc2c675281e3a4d11ca2772c5f63e39792dbe.pdf"
+  },
+  {
+    "i": 242,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/370/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.310Z",
+    "http": "200",
+    "error": null,
+    "hash": "60f0c31293c26597ce3355a08955ebadd4ebcca334d1286e862ebf707fedd0de",
+    "type": "pdf",
+    "snapshot_key": "sources/ec7cf46cded6abf9918e55ab0fc692915c9ca868a4fb45bf9ebe8d8832751346/60f0c31293c26597ce3355a08955ebadd4ebcca334d1286e862ebf707fedd0de.pdf"
+  },
+  {
+    "i": 243,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/313/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.284Z",
+    "http": "200",
+    "error": null,
+    "hash": "0cb10330e6c50c6235b08f00b5fe108e4a213e38bf07cafe3b82023d5d18b5f1",
+    "type": "pdf",
+    "snapshot_key": "sources/819a2f5d390e1101f1cfc55befd4937d78c1df6f0e6b10f2523a70c21701f86e/0cb10330e6c50c6235b08f00b5fe108e4a213e38bf07cafe3b82023d5d18b5f1.pdf"
+  },
+  {
+    "i": 244,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/305/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.359Z",
+    "http": "200",
+    "error": null,
+    "hash": "f1d12252ad0bd98c77d05ecdedcf43e5e99dac17fa28b819143b60fca9890ac2",
+    "type": "pdf",
+    "snapshot_key": "sources/82cf2a4823024030c4ab0efa175da0509e82e47bfa170dff01f8b7fb0b1aa6e7/f1d12252ad0bd98c77d05ecdedcf43e5e99dac17fa28b819143b60fca9890ac2.pdf"
+  },
+  {
+    "i": 245,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/311/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.566Z",
+    "http": "200",
+    "error": null,
+    "hash": "966ac28ed541c59c7bea48d69899abee37fa338ca210f1848838059e7b41b100",
+    "type": "pdf",
+    "snapshot_key": "sources/f29c87ea90fdc5a2eb1f7e126acd6788ef6c690b1fea5b0da25cc796a95f5761/966ac28ed541c59c7bea48d69899abee37fa338ca210f1848838059e7b41b100.pdf"
+  },
+  {
+    "i": 246,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/294/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.460Z",
+    "http": "200",
+    "error": null,
+    "hash": "2cf8ac763fde684345dc27f3a5f0adb1a6cd6455259b1165e31a15428f0a4592",
+    "type": "pdf",
+    "snapshot_key": "sources/d32b3dbed236a536060fbf1a22604b9808d8387303d291ef54852a84f6f36518/2cf8ac763fde684345dc27f3a5f0adb1a6cd6455259b1165e31a15428f0a4592.pdf"
+  },
+  {
+    "i": 247,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/304/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.491Z",
+    "http": "200",
+    "error": null,
+    "hash": "f0c8458d62b4ceb3ce7c8f6c1fa12866eb2c7ea2efa0167443e10b1281642326",
+    "type": "pdf",
+    "snapshot_key": "sources/82f9a833e291dae5647232bf47e325318cd1bef8f90c3cc185af92ff760d31c4/f0c8458d62b4ceb3ce7c8f6c1fa12866eb2c7ea2efa0167443e10b1281642326.pdf"
+  },
+  {
+    "i": 248,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/302/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:07:47.602Z",
+    "http": "200",
+    "error": null,
+    "hash": "2c2e13921fa20636b080a3b09ae5176657100752913c39d32612c1a47202f3b0",
+    "type": "pdf",
+    "snapshot_key": "sources/6286f23a422e9ddacd9a3f8a30d6143c564ced0ec9c4621c3c78f7e3632adafd/2c2e13921fa20636b080a3b09ae5176657100752913c39d32612c1a47202f3b0.pdf"
+  },
+  {
+    "i": 249,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00127",
+    "checkedAt": "2027-01-01T10:07:47.653Z",
+    "http": "200",
+    "error": null,
+    "hash": "9c565bb70f4ac2ad71038f371161e11a87956dc2105ba2c899abfe4ade288e8d",
+    "type": "html",
+    "snapshot_key": "sources/796f64a44a22d638c764c9982bf0c38b630971b9e704cd957534b10ed3e81472/9c565bb70f4ac2ad71038f371161e11a87956dc2105ba2c899abfe4ade288e8d.html"
+  },
+  {
+    "i": 250,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00126",
+    "checkedAt": "2027-01-01T10:07:47.742Z",
+    "http": "200",
+    "error": null,
+    "hash": "9e5d76d1fb01467efb79a32426741b2560b825df4267a6e49f481934488b652b",
+    "type": "html",
+    "snapshot_key": "sources/8d1a86ab047bf33933f73a07e232a9c56aefccadcd526601bb02c13b87fef17e/9e5d76d1fb01467efb79a32426741b2560b825df4267a6e49f481934488b652b.html"
+  },
+  {
+    "i": 251,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00125",
+    "checkedAt": "2027-01-01T10:07:47.776Z",
+    "http": "200",
+    "error": null,
+    "hash": "25cb0606447b68f2924bbf4daf6f8ab3320d36faf8314830ac7b05c9d0d8f505",
+    "type": "html",
+    "snapshot_key": "sources/60d6e5b5f82bd6487363a2055456f9f04b82b5476fe0d7c5b5200254c149f833/25cb0606447b68f2924bbf4daf6f8ab3320d36faf8314830ac7b05c9d0d8f505.html"
+  },
+  {
+    "i": 252,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00124",
+    "checkedAt": "2027-01-01T10:07:47.833Z",
+    "http": "200",
+    "error": null,
+    "hash": "e2d49e7c149db8c11fd3bfad58cc13afe3b2250cf84ab2d9bcfd6d7c79ed6067",
+    "type": "html",
+    "snapshot_key": "sources/6973a64deee884e6788bdb21687ecb868fe77587d252e3cd9a52962bc8e3d153/e2d49e7c149db8c11fd3bfad58cc13afe3b2250cf84ab2d9bcfd6d7c79ed6067.html"
+  },
+  {
+    "i": 253,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00123",
+    "checkedAt": "2027-01-01T10:07:47.923Z",
+    "http": "200",
+    "error": null,
+    "hash": "7fc1222b5ada5d673480c83c78ed94413a8f54567d14f72747386d778fd37a2c",
+    "type": "html",
+    "snapshot_key": "sources/50bd3e130b18cdd38d683fa605c195cc17b9b7d83c28fe285c59aa53fe9a31cf/7fc1222b5ada5d673480c83c78ed94413a8f54567d14f72747386d778fd37a2c.html"
+  },
+  {
+    "i": 254,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00122",
+    "checkedAt": "2027-01-01T10:07:47.965Z",
+    "http": "200",
+    "error": null,
+    "hash": "bea4fb0963d8cbcb3bfd8fb073ade25b1963d8bc8c22856e768be501631c12e8",
+    "type": "html",
+    "snapshot_key": "sources/4377edc41663c1c2bf4e12b51337c8314242d1a58d3ca89d2d9af799a6c80ffb/bea4fb0963d8cbcb3bfd8fb073ade25b1963d8bc8c22856e768be501631c12e8.html"
+  },
+  {
+    "i": 255,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00121",
+    "checkedAt": "2027-01-01T10:07:48.016Z",
+    "http": "200",
+    "error": null,
+    "hash": "3119e6aa698db846b04dee827a3009831512dfc14cea522ac9f2891a09fb9a42",
+    "type": "html",
+    "snapshot_key": "sources/07843e774875aa6128cd12538ac60c5095da8654391daa6f89a5488f64258def/3119e6aa698db846b04dee827a3009831512dfc14cea522ac9f2891a09fb9a42.html"
+  },
+  {
+    "i": 256,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00120",
+    "checkedAt": "2027-01-01T10:07:48.105Z",
+    "http": "200",
+    "error": null,
+    "hash": "d2124e75bb5f2564bbb5230b61f0717ed7852f6bab928a8542ba131fdc35bd96",
+    "type": "html",
+    "snapshot_key": "sources/fdd429a70fc921e74e184578beb9b697bbbb7ad58008176b073a4d6eaceaecab/d2124e75bb5f2564bbb5230b61f0717ed7852f6bab928a8542ba131fdc35bd96.html"
+  },
+  {
+    "i": 257,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00119",
+    "checkedAt": "2027-01-01T10:07:48.150Z",
+    "http": "200",
+    "error": null,
+    "hash": "593be400490dc000b031e9107d68c193f10603327d13e108ee0f6f431efbd5a4",
+    "type": "html",
+    "snapshot_key": "sources/abc262bb348ceb1423eb007dd951ff1658abb8f25bdd95f02c08e7670cdbbc52/593be400490dc000b031e9107d68c193f10603327d13e108ee0f6f431efbd5a4.html"
+  },
+  {
+    "i": 258,
+    "url": "https://verkuendung.hessen.de/uebersicht-der-gesetz-und-verordnungsblaetter-fuer-das-land-hessen-gvbl/gvbl-2026-nr00118",
+    "checkedAt": "2027-01-01T10:07:48.179Z",
+    "http": "200",
+    "error": null,
+    "hash": "a140d3e3110b8fff408f3d6d031c06c0063167331ccb6673a1db048be1d99e10",
+    "type": "html",
+    "snapshot_key": "sources/a4ff0376f3bd493d872dff35f7adb80610eb9842997d28e055b2c2b28b74f806/a140d3e3110b8fff408f3d6d031c06c0063167331ccb6673a1db048be1d99e10.html"
+  },
+  {
+    "i": 259,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-904/",
+    "checkedAt": "2027-01-01T10:07:48.510Z",
+    "http": "200",
+    "error": null,
+    "hash": "cc3992e156df63446fba655a6e37bcd8b54e11988816b6b26ae0d7f6771ef78e",
+    "type": "html",
+    "snapshot_key": "sources/3e9acb99fa667606ce8d200b5a1abca112e8a15cefb8dab4a20d7b3741213e88/cc3992e156df63446fba655a6e37bcd8b54e11988816b6b26ae0d7f6771ef78e.html"
+  },
+  {
+    "i": 260,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-898/",
+    "checkedAt": "2027-01-01T10:07:48.609Z",
+    "http": "200",
+    "error": null,
+    "hash": "bcb44dec624f8f88ae5c31f906491fb5b4f8972ecafa583272225b91eecf4ad5",
+    "type": "html",
+    "snapshot_key": "sources/dea6cbe7bbe4d966ecc5e6cbf7df6bdc2e1d18eef12680ca57f9051bcbf4b092/bcb44dec624f8f88ae5c31f906491fb5b4f8972ecafa583272225b91eecf4ad5.html"
+  },
+  {
+    "i": 261,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-897/",
+    "checkedAt": "2027-01-01T10:07:48.626Z",
+    "http": "200",
+    "error": null,
+    "hash": "1d6f994416db090dfb0b527ccfe89a264398065529948d7db3e852ba772e27c2",
+    "type": "html",
+    "snapshot_key": "sources/9cf1b9b7730fe824bd831dccc87304e7bffb0cd6659e98b87666247b32e020a7/1d6f994416db090dfb0b527ccfe89a264398065529948d7db3e852ba772e27c2.html"
+  },
+  {
+    "i": 262,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-896/",
+    "checkedAt": "2027-01-01T10:07:48.895Z",
+    "http": "200",
+    "error": null,
+    "hash": "5d66cdd015d4f2be555c513e0ef8dbf8a65bd9ac7b360a100dd0e7b6c20c3910",
+    "type": "html",
+    "snapshot_key": "sources/8779ac4775a4aed78a257e4364ba79b1562bb02791508836d929341a3def718d/5d66cdd015d4f2be555c513e0ef8dbf8a65bd9ac7b360a100dd0e7b6c20c3910.html"
+  },
+  {
+    "i": 263,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-895/",
+    "checkedAt": "2027-01-01T10:07:49.022Z",
+    "http": "200",
+    "error": null,
+    "hash": "2980d26be7c8255f770a8ca185a1c659bb0d61aeca86f2b37c738b3b18213a5f",
+    "type": "html",
+    "snapshot_key": "sources/d31e537c3dfa9cd8f93d7e1619335a3bdef444f0c95147310d5f23c072de6835/2980d26be7c8255f770a8ca185a1c659bb0d61aeca86f2b37c738b3b18213a5f.html"
+  },
+  {
+    "i": 264,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-893/",
+    "checkedAt": "2027-01-01T10:07:49.029Z",
+    "http": "200",
+    "error": null,
+    "hash": "fee9198f3b240701dcc0b75a61b2be066653eac4ef6c8a7cd14548632ce9ed8e",
+    "type": "html",
+    "snapshot_key": "sources/d40bedff357869f0a3e54eaaf9b3e36e50d0897c84e2193fc626a79fde297f15/fee9198f3b240701dcc0b75a61b2be066653eac4ef6c8a7cd14548632ce9ed8e.html"
+  },
+  {
+    "i": 265,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-890/",
+    "checkedAt": "2027-01-01T10:07:49.277Z",
+    "http": "200",
+    "error": null,
+    "hash": "ebfb86be3ba127e43ad579ca8cdfc5e3dc40f8b4e281ac035f9d724d942f26e6",
+    "type": "html",
+    "snapshot_key": "sources/826372b95a0a2d6ea78e0643c2f2e2c0393728d33012c648e3a3df7677232001/ebfb86be3ba127e43ad579ca8cdfc5e3dc40f8b4e281ac035f9d724d942f26e6.html"
+  },
+  {
+    "i": 266,
+    "url": "https://www.verkuendung-bayern.de/gvbl/2026-880/",
+    "checkedAt": "2027-01-01T10:07:49.410Z",
+    "http": "200",
+    "error": null,
+    "hash": "1f8ae0cdcdb4ebb7d82caaf9829d90d771c553a12c4cda6aaeac3b113b499913",
+    "type": "html",
+    "snapshot_key": "sources/9701b35fd84494b82eaea85fd1d6aabc8f2739722e2fbc7efa7c4597ce0bf259/1f8ae0cdcdb4ebb7d82caaf9829d90d771c553a12c4cda6aaeac3b113b499913.html"
+  },
+  {
+    "i": 267,
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243058",
+    "checkedAt": "2027-01-01T10:08:13.742Z",
+    "http": "200",
+    "error": null,
+    "hash": "68f41edfc1555eca7dbc91af6727c13c615578c0888740d44796569268848ee2",
+    "type": "html",
+    "snapshot_key": "sources/93fdc633c8b1ad131adb063f343c012bd6bb4f5a96b3df9cf487f864d58623c5/68f41edfc1555eca7dbc91af6727c13c615578c0888740d44796569268848ee2.html"
+  },
+  {
+    "i": 268,
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244930",
+    "checkedAt": "2027-01-01T10:08:13.752Z",
+    "http": "200",
+    "error": null,
+    "hash": "e285e0c55fc770a08597b069ececc8820331dec690b36a83a67dde67bdf979e3",
+    "type": "html",
+    "snapshot_key": "sources/08ea05b91561127213b1c2eccc43b69ec5f7f3939c31248c16d978688f6e45aa/e285e0c55fc770a08597b069ececc8820331dec690b36a83a67dde67bdf979e3.html"
+  },
+  {
+    "i": 269,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
+    "checkedAt": "2027-01-01T10:08:14.541Z",
+    "http": "200",
+    "error": null,
+    "hash": "1d6aacd0c77b253ab9c283bcf84a76e54d1ace9e12c1797435a006d5d3785307",
+    "type": "html",
+    "snapshot_key": "sources/8623461444598176fa6758035b324f60a169625890e19470f2ac15a6ed2a5ff6/1d6aacd0c77b253ab9c283bcf84a76e54d1ace9e12c1797435a006d5d3785307.html"
+  },
+  {
+    "i": 270,
+    "url": "https://www.landtag.sachsen-anhalt.de/artikel/geschwisterbonus-bis-2028-verlaengert",
+    "checkedAt": "2027-01-01T10:08:13.814Z",
+    "http": "200",
+    "error": null,
+    "hash": "ef84dd9368d17a18a9a0556c991f4e0883754bd904bb24a8a335a04bf1f44604",
+    "type": "html",
+    "snapshot_key": "sources/44d4b63d9cdb725ecbc1c25acd1f2612d8c9ca537600a7eef65e4f64ff3fdd76/ef84dd9368d17a18a9a0556c991f4e0883754bd904bb24a8a335a04bf1f44604.html"
+  },
+  {
+    "i": 271,
+    "url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/ausgabe-nr-41-vom-23122026-s-1117-1132.pdf?ts=1797921558",
+    "checkedAt": "2027-01-01T10:08:13.864Z",
+    "http": "200",
+    "error": null,
+    "hash": "1d8e19c3afc3f5bd7c1b3924cf675ae9f7fd036a2703a733eaab261211779f15",
+    "type": "pdf",
+    "snapshot_key": "sources/25f087c60f6fa881a0b0367308c3408be3717130c81e043828c5205444e5f83e/1d8e19c3afc3f5bd7c1b3924cf675ae9f7fd036a2703a733eaab261211779f15.pdf"
+  },
+  {
+    "i": 272,
+    "url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/ausgabe-nr-42-vom-30122026-s-1133-1136.pdf?ts=1798461017",
+    "checkedAt": "2027-01-01T10:08:13.981Z",
+    "http": "200",
+    "error": null,
+    "hash": "f0f3371e5d707ad7b84c9a2de44ea035284b5f9f25d309c4c46ecb82cb488eda",
+    "type": "pdf",
+    "snapshot_key": "sources/e9acd6be8072819d5a44a95f20fd928c829626fb9e23eed2b6b4563618cc01a1/f0f3371e5d707ad7b84c9a2de44ea035284b5f9f25d309c4c46ecb82cb488eda.pdf"
+  },
+  {
+    "i": 273,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1643/GVBl_2026_Nr_127_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:13.999Z",
+    "http": "200",
+    "error": null,
+    "hash": "86b86c8af3baeee92b46702cee4669b31fd23d53e3f6b8c219ca8d654a161d09",
+    "type": "pdf",
+    "snapshot_key": "sources/975f9dc0ee2e8e6d8434dfe2e7fcada049df065a6e409740b90912593dc02934/86b86c8af3baeee92b46702cee4669b31fd23d53e3f6b8c219ca8d654a161d09.pdf"
+  },
+  {
+    "i": 274,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1642/GVBl_2026_Nr_126_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:14.097Z",
+    "http": "200",
+    "error": null,
+    "hash": "d87f621154607ef6b95026c0120efd45cdc866e51dd303bb9ea03f400d347d7b",
+    "type": "pdf",
+    "snapshot_key": "sources/be13b59217135eb19bf9d13012bb64f99ae72d6c575db3eb831b63df2f863d86/d87f621154607ef6b95026c0120efd45cdc866e51dd303bb9ea03f400d347d7b.pdf"
+  },
+  {
+    "i": 275,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1635/GVBl_2026_Nr_119_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:14.162Z",
+    "http": "200",
+    "error": null,
+    "hash": "d1d0670f7c541ea6820cdcd95c5223b118941f6429df08d847ad7b11c080f1de",
+    "type": "pdf",
+    "snapshot_key": "sources/3395e66dc99fb12ad50fe522a4ac098e8bd3bb2516fb9c8cf16398f29463b9ff/d1d0670f7c541ea6820cdcd95c5223b118941f6429df08d847ad7b11c080f1de.pdf"
+  },
+  {
+    "i": 276,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1635/GVBl_2026_Nr_119_Regelungstext-Anlage-1.pdf",
+    "checkedAt": "2027-01-01T10:08:14.241Z",
+    "http": "200",
+    "error": null,
+    "hash": "f945196283034f9ae6f513474af1180a30874a8b728b05595034dbf1abcf8231",
+    "type": "pdf",
+    "snapshot_key": "sources/9360ed807e775c50951679e6473f5621e0ca924cc35c6b3d3191a8a23123741a/f945196283034f9ae6f513474af1180a30874a8b728b05595034dbf1abcf8231.pdf"
+  },
+  {
+    "i": 277,
+    "url": "https://www.gesetze-im-internet.de/baugb/__201a.html",
+    "checkedAt": "2027-01-01T10:08:14.243Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 278,
+    "url": "https://www.gesetze-im-internet.de/baugb/__25.html",
+    "checkedAt": "2027-01-01T10:08:14.323Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 279,
+    "url": "https://www.gesetze-im-internet.de/baugb/__176.html",
+    "checkedAt": "2027-01-01T10:08:14.324Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 280,
+    "url": "https://dserver.bundestag.de/btd/21/094/2109451.pdf",
+    "checkedAt": "2027-01-01T10:08:56.059Z",
+    "http": "200",
+    "error": null,
+    "hash": "29b60ca34ce714f705819ffe0e08da2b3e6589b1fbab8490adb5901a89aa3895",
+    "type": "pdf",
+    "snapshot_key": "sources/3e53afa6cdaaa8c323f1bdf4e549a20c5d08143ef062c28177b648f40dbc574b/29b60ca34ce714f705819ffe0e08da2b3e6589b1fbab8490adb5901a89aa3895.pdf"
+  },
+  {
+    "i": 281,
+    "url": "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1",
+    "checkedAt": "2027-01-01T10:08:56.007Z",
+    "http": "200",
+    "error": null,
+    "hash": "36a404e4ac5fc70131f60787919c04efbf250fa4b2ce3f83568c1820e8d9c48f",
+    "type": "html",
+    "snapshot_key": "sources/1107f5e009c450f97505d1224944c34162cabd5a7e56d2894a99f2083fd9a16d/36a404e4ac5fc70131f60787919c04efbf250fa4b2ce3f83568c1820e8d9c48f.html"
+  },
+  {
+    "i": 282,
+    "url": "https://www.verkuendung-bayern.de/baymbl/2026-586/",
+    "checkedAt": "2027-01-01T10:08:56.184Z",
+    "http": "200",
+    "error": null,
+    "hash": "b3697d743a3033198bd37a9989f6856003c7fab39d9228c6bf308031610cb61e",
+    "type": "html",
+    "snapshot_key": "sources/a38116429d6f598124c44b24e3e366a7325985d61473d1ae2644be233942ccb0/b3697d743a3033198bd37a9989f6856003c7fab39d9228c6bf308031610cb61e.html"
+  },
+  {
+    "i": 283,
+    "url": "https://www.gesetze-bayern.de/Content/Document/BayGBestV_Bau",
+    "checkedAt": "2027-01-01T10:08:56.103Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 284,
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf",
+    "checkedAt": "2027-01-01T10:08:56.223Z",
+    "http": "200",
+    "error": null,
+    "hash": "67dfa0b17ee34d586e1ab843cc95abfd95fd5fced83d8f2fdf4507d262f51b76",
+    "type": "pdf",
+    "snapshot_key": "sources/c58f3755447337687c6b594255a083d5b14b4d1eca6c2dcadb61738a162a3163/67dfa0b17ee34d586e1ab843cc95abfd95fd5fced83d8f2fdf4507d262f51b76.pdf"
+  },
+  {
+    "i": 285,
+    "url": "https://dserver.bundestag.de/btp/21/21120.pdf",
+    "checkedAt": "2027-01-01T10:08:56.167Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 286,
+    "url": "https://dserver.bundestag.de/btp/21/21121.pdf",
+    "checkedAt": "2027-01-01T10:08:56.238Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 287,
+    "url": "https://dserver.bundestag.de/btp/21/21122.pdf",
+    "checkedAt": "2027-01-01T10:08:56.252Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 288,
+    "url": "https://dserver.bundestag.de/btp/21/21123.pdf",
+    "checkedAt": "2027-01-01T10:08:56.283Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 289,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1641/GVBl_2026_Nr_125_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.355Z",
+    "http": "200",
+    "error": null,
+    "hash": "f0177ef1d9e14c5fbbfccc65bff223a7cf554213d82e4b81baec7375a1989f85",
+    "type": "pdf",
+    "snapshot_key": "sources/149de256f1695404a5cc92eabfbd2b3140f37e1384d9f6bbd5891d429b28784a/f0177ef1d9e14c5fbbfccc65bff223a7cf554213d82e4b81baec7375a1989f85.pdf"
+  },
+  {
+    "i": 290,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1640/GVBl_2026_Nr_124_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.372Z",
+    "http": "200",
+    "error": null,
+    "hash": "cdc9badbc84c29c60a67d60af802e2438222c4d853deee72f90c46f88b03b789",
+    "type": "pdf",
+    "snapshot_key": "sources/9235de46492571f2eac402c7a0f299a865f2b7f9350d1b031217dc55e871bb11/cdc9badbc84c29c60a67d60af802e2438222c4d853deee72f90c46f88b03b789.pdf"
+  },
+  {
+    "i": 291,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1639/GVBl_2026_Nr_123_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.409Z",
+    "http": "200",
+    "error": null,
+    "hash": "1a7e9550ac3ea76ffa7a6b61627a2263e2c9609090b046bc14f90024778fbd94",
+    "type": "pdf",
+    "snapshot_key": "sources/588265cf74df5a0875a99ca28cc4a0f8798a4b0ff6fbc81a4676de73bd32354f/1a7e9550ac3ea76ffa7a6b61627a2263e2c9609090b046bc14f90024778fbd94.pdf"
+  },
+  {
+    "i": 292,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1638/GVBl_2026_Nr_122_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.516Z",
+    "http": "200",
+    "error": null,
+    "hash": "836e08974c7a02b6461bd4b1f3b2f18054bf796c8dcb49345798a1133bc2c9fc",
+    "type": "pdf",
+    "snapshot_key": "sources/f71e4974b65b10fce068487c3f9b6c437c961224b8634b5e6f1a5f8b8ef40d03/836e08974c7a02b6461bd4b1f3b2f18054bf796c8dcb49345798a1133bc2c9fc.pdf"
+  },
+  {
+    "i": 293,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1637/GVBl_2026_Nr_121_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.608Z",
+    "http": "200",
+    "error": null,
+    "hash": "8f237d15db9ac2eb8487a320ce1a2e2eee457626927c769d611191611b6ea455",
+    "type": "pdf",
+    "snapshot_key": "sources/9d574868e4ad961bc3403c98e294e84c799c4d3428ac67254b60ae469dea37b7/8f237d15db9ac2eb8487a320ce1a2e2eee457626927c769d611191611b6ea455.pdf"
+  },
+  {
+    "i": 294,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1636/GVBl_2026_Nr_120_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.563Z",
+    "http": "200",
+    "error": null,
+    "hash": "178c6afabde728327ff096f1b47fa24a0c4fe8ad2e1146648b42bb31b1391bf0",
+    "type": "pdf",
+    "snapshot_key": "sources/5fadbc4978dbd934595c3902864574d3cf976edab4bc1e12da87376e9d4421c7/178c6afabde728327ff096f1b47fa24a0c4fe8ad2e1146648b42bb31b1391bf0.pdf"
+  },
+  {
+    "i": 295,
+    "url": "https://verkuendung.hessen.de/sites/verkuendung.hessen.de/files/veroeffentlichungsplattform_plugin/published/1634/GVBl_2026_Nr_118_Regelungstext.pdf",
+    "checkedAt": "2027-01-01T10:08:56.675Z",
+    "http": "200",
+    "error": null,
+    "hash": "57d60da03c6fb540827a45e523c9afe03e73fb6d515b40d4c86160e5b4749bd8",
+    "type": "pdf",
+    "snapshot_key": "sources/fa521f2e622e4e267987485020f2c218effad3b1ea62e551a5ad83fd6c1958aa/57d60da03c6fb540827a45e523c9afe03e73fb6d515b40d4c86160e5b4749bd8.pdf"
+  },
+  {
+    "i": 296,
+    "url": "https://www.gesetze-im-internet.de/sgb_4/__8.html",
+    "checkedAt": "2027-01-01T10:08:56.668Z",
+    "http": "200",
+    "error": null,
+    "hash": "51043975307e6eef847ebfa5bbd2679f22c21122a58fa81fd2fe95a9823e6043",
+    "type": "html",
+    "snapshot_key": "sources/0807260aa5dcc9688e6d1adf0d1683a8c8b6f8f1e30c7cf0fd037351344bd295/51043975307e6eef847ebfa5bbd2679f22c21122a58fa81fd2fe95a9823e6043.html"
+  },
+  {
+    "i": 297,
+    "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html",
+    "checkedAt": "2027-01-01T10:08:56.700Z",
+    "http": "200",
+    "error": null,
+    "hash": "727cbb7420b848a6ce1868463af4b25ded2e7c159253a2baaefe1458c740b07e",
+    "type": "html",
+    "snapshot_key": "sources/cdb432962214948619ee9ce43d78f5ecee2cc06465e91dd4452b0b5b99c6321e/727cbb7420b848a6ce1868463af4b25ded2e7c159253a2baaefe1458c740b07e.html"
+  },
+  {
+    "i": 298,
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html",
+    "checkedAt": "2027-01-01T10:08:56.757Z",
+    "http": "200",
+    "error": null,
+    "hash": "eaf446ba529d56b7e3bf1e04a5c2dbbd6adf3519132347d57b947dd72f62baa4",
+    "type": "html",
+    "snapshot_key": "sources/d531565bf9e4d16f3b11fbe3f19d635b977ad97ff48976b3d6cfc07023d60543/eaf446ba529d56b7e3bf1e04a5c2dbbd6adf3519132347d57b947dd72f62baa4.html"
+  },
+  {
+    "i": 299,
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf",
+    "checkedAt": "2027-01-01T10:09:31.392Z",
+    "http": "200",
+    "error": null,
+    "hash": "04920c618375fd1a9f18db3272568333053c114df6e26e432831dc488db02485",
+    "type": "pdf",
+    "snapshot_key": "sources/c65fe001011dfe4741ebfc677bec330f072c100bbb02555963fbd42e767586b9/04920c618375fd1a9f18db3272568333053c114df6e26e432831dc488db02485.pdf"
+  },
+  {
+    "i": 300,
+    "url": "https://dserver.bundestag.de/btp/21/21117.pdf",
+    "checkedAt": "2027-01-01T10:09:31.357Z",
+    "http": "200",
+    "error": null,
+    "hash": "91d69f651c875895afc397b90a2488a499e3a42d00b4925f1d9f5ded49a190c4",
+    "type": "pdf",
+    "snapshot_key": "sources/4bd7d3d0d074db330edea122ee3cd089891df13b45d266abe017cdb6a46197bb/91d69f651c875895afc397b90a2488a499e3a42d00b4925f1d9f5ded49a190c4.pdf"
+  },
+  {
+    "i": 301,
+    "url": "https://www.gesetze-im-internet.de/bbaug/__201a.html",
+    "checkedAt": "2027-01-01T10:09:31.207Z",
+    "http": "200",
+    "error": null,
+    "hash": "4a14d7c2329114184993047db3e5cc9797cb222de02cc3f1fd25c7595903c162",
+    "type": "html",
+    "snapshot_key": "sources/c3f1cbd17dd795f9e4b6776f36c1faeaae11257e9c241452d685166d0350627a/4a14d7c2329114184993047db3e5cc9797cb222de02cc3f1fd25c7595903c162.html"
+  },
+  {
+    "i": 302,
+    "url": "https://www.gesetze-im-internet.de/bbaug/__25.html",
+    "checkedAt": "2027-01-01T10:09:31.317Z",
+    "http": "200",
+    "error": null,
+    "hash": "a8fd5f1fd39625cfaeef383abcd8307a71c0b34000ab9b01a8eb6aab0453daec",
+    "type": "html",
+    "snapshot_key": "sources/e888c17820bf75ce74f5374c13e0427a5388770764dccd08bd0e97c430522c5d/a8fd5f1fd39625cfaeef383abcd8307a71c0b34000ab9b01a8eb6aab0453daec.html"
+  },
+  {
+    "i": 303,
+    "url": "https://www.gesetze-im-internet.de/bbaug/__176.html",
+    "checkedAt": "2027-01-01T10:09:31.430Z",
+    "http": "200",
+    "error": null,
+    "hash": "784f11cb7badba011d5f7c5cbf0960dfd1e74dc21cc90c2de6f37fbf95c3ee6b",
+    "type": "html",
+    "snapshot_key": "sources/9b760e3dffe775c80d394d18ae89a01c242ea8075a24d23fe1b703eff88f9189/784f11cb7badba011d5f7c5cbf0960dfd1e74dc21cc90c2de6f37fbf95c3ee6b.html"
+  },
+  {
+    "i": 304,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-aktuelle-stunde-entlastungen-1245334",
+    "checkedAt": "2027-01-01T10:09:31.495Z",
+    "http": "200",
+    "error": null,
+    "hash": "f53effd9e8752b26ae825feb3df6a6d185f0a92947c55963ea6eebd1a4260817",
+    "type": "html",
+    "snapshot_key": "sources/b1494fa958e5ff65497e82b5a333427f004a4a6136732a3571d2a58d76dcaefc/f53effd9e8752b26ae825feb3df6a6d185f0a92947c55963ea6eebd1a4260817.html"
+  },
+  {
+    "i": 305,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-jugendliche-taeter-1244662",
+    "checkedAt": "2027-01-01T10:09:31.520Z",
+    "http": "200",
+    "error": null,
+    "hash": "5afa110eb98f8ce4e36cea085d45bb4acf05b3cf200dcdec43b48cc4ba228383",
+    "type": "html",
+    "snapshot_key": "sources/d11c4216a7c87abef5f4c1865486d3efa932388f437a66fb071e4692db04918a/5afa110eb98f8ce4e36cea085d45bb4acf05b3cf200dcdec43b48cc4ba228383.html"
+  },
+  {
+    "i": 306,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332",
+    "checkedAt": "2027-01-01T10:09:31.569Z",
+    "http": "200",
+    "error": null,
+    "hash": "8ce2312eb14b7e2be48a7e0f4621d35898e45acd09ab77239d86e7e2201c51e0",
+    "type": "html",
+    "snapshot_key": "sources/a14d718f001e431576aa8721fac2c02bfc762edb938c33feb74d69370caf4fb8/8ce2312eb14b7e2be48a7e0f4621d35898e45acd09ab77239d86e7e2201c51e0.html"
+  },
+  {
+    "i": 307,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-boeller-1245330",
+    "checkedAt": "2027-01-01T10:09:31.636Z",
+    "http": "200",
+    "error": null,
+    "hash": "78b188288cdf1adae224c18f5eb7eb832324df1421cc191806f68272fa699798",
+    "type": "html",
+    "snapshot_key": "sources/0ae55981e54c929890dfd2b3c3af1120cdbd79c3d3d247dc7966567289d8e396/78b188288cdf1adae224c18f5eb7eb832324df1421cc191806f68272fa699798.html"
+  },
+  {
+    "i": 308,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640",
+    "checkedAt": "2027-01-01T10:09:32.696Z",
+    "http": "200",
+    "error": null,
+    "hash": "7e3aa505a544bf1e5cb59659567a067a5854043736a6bf3d5a0be636397eabd0",
+    "type": "html",
+    "snapshot_key": "sources/e76a4ec9a04d46f297f2dd848107b8fa52fd563c15ffd822d0e3dadb5ce58557/7e3aa505a544bf1e5cb59659567a067a5854043736a6bf3d5a0be636397eabd0.html"
+  },
+  {
+    "i": 309,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-regelaltersgrenze-1244656",
+    "checkedAt": "2027-01-01T10:09:31.719Z",
+    "http": "200",
+    "error": null,
+    "hash": "2e4b8f4e0e6399c50f303cf3e89e2480f9bfddb1e3d97b155448616bdc795a81",
+    "type": "html",
+    "snapshot_key": "sources/6919499f6b7dbe1b979232e55e1e647f86fa87d1fcde00f6c44c1ecd885f1553/2e4b8f4e0e6399c50f303cf3e89e2480f9bfddb1e3d97b155448616bdc795a81.html"
+  },
+  {
+    "i": 310,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "checkedAt": "2027-01-01T10:09:32.953Z",
+    "http": "200",
+    "error": null,
+    "hash": "1d28ce52f998e3a8bebbfe6e4c4173bcd3d16ebc38d1785091286a746e7570ed",
+    "type": "html",
+    "snapshot_key": "sources/cdad49cf9370fcc80d8b193ed4d59b046592ce24e8ccb338f3e8d49655c94509/1d28ce52f998e3a8bebbfe6e4c4173bcd3d16ebc38d1785091286a746e7570ed.html"
+  },
+  {
+    "i": 311,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-georgien-1244654",
+    "checkedAt": "2027-01-01T10:09:31.851Z",
+    "http": "200",
+    "error": null,
+    "hash": "90a5661ae6decac42c4a61a71211d002f58a4ef1b07c1e5260782c969fc337a2",
+    "type": "html",
+    "snapshot_key": "sources/3454f14c6cdbaf4edea418152416e6dd8b33d04b85e1de78c3346a2a0333aa44/90a5661ae6decac42c4a61a71211d002f58a4ef1b07c1e5260782c969fc337a2.html"
+  },
+  {
+    "i": 312,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-kolumbien-1244650",
+    "checkedAt": "2027-01-01T10:09:33.153Z",
+    "http": "200",
+    "error": null,
+    "hash": "113dfbca064ef0af50879e6129d3b26c821328fd3fe1c7049b85ee0df6c03566",
+    "type": "html",
+    "snapshot_key": "sources/85fad819d8dd89a538552ba1612c222bdb7bc2b909ebcc86144bd2c4e5bc2f7a/113dfbca064ef0af50879e6129d3b26c821328fd3fe1c7049b85ee0df6c03566.html"
+  },
+  {
+    "i": 313,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-menschenhandel-1245326",
+    "checkedAt": "2027-01-01T10:09:34.768Z",
+    "http": "200",
+    "error": null,
+    "hash": "d1a0965c0c424a25bb25e17f96c03aade78570bc7ec0359b9ab857630537f126",
+    "type": "html",
+    "snapshot_key": "sources/1833aa5841237f37bb62340b947000cb5701c049e9cf1ac3737f55a5add04c72/d1a0965c0c424a25bb25e17f96c03aade78570bc7ec0359b9ab857630537f126.html"
+  },
+  {
+    "i": 314,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-versorgungsausgleich-1245324",
+    "checkedAt": "2027-01-01T10:09:33.763Z",
+    "http": "200",
+    "error": null,
+    "hash": "f124905401162c7aa7b6deb6a8cb88864c60336e5912c8e13117464f13b19d08",
+    "type": "html",
+    "snapshot_key": "sources/214b651024a5635fa03880a9606d967041b8fa3cc768503b25072764cd0483af/f124905401162c7aa7b6deb6a8cb88864c60336e5912c8e13117464f13b19d08.html"
+  },
+  {
+    "i": 315,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-strafrecht-umwelt-1245322",
+    "checkedAt": "2027-01-01T10:09:34.047Z",
+    "http": "200",
+    "error": null,
+    "hash": "8c9ea384fbebcaf76286075f1bb216d6c97a9a00136fd46a551556ab962448d3",
+    "type": "html",
+    "snapshot_key": "sources/309e34cdc40fbcb4cd7df004c6e5a31bee1cd0ef2b3bd85c0a472cd100cdd83c/8c9ea384fbebcaf76286075f1bb216d6c97a9a00136fd46a551556ab962448d3.html"
+  },
+  {
+    "i": 316,
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-abfallverbringungsgesetz-1244644",
+    "checkedAt": "2027-01-01T10:09:33.909Z",
+    "http": "200",
+    "error": null,
+    "hash": "7334af6852a3fb05faeefb238919fc3dc1eee310c574781a560af77fb10d463c",
+    "type": "html",
+    "snapshot_key": "sources/be7b5ecb9b3788835b108e9e207226376aad4dc33df62704a3e980f164c107de/7334af6852a3fb05faeefb238919fc3dc1eee310c574781a560af77fb10d463c.html"
+  },
+  {
+    "i": 317,
+    "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0155vbe.pdf",
+    "checkedAt": "2027-01-01T10:10:14.008Z",
+    "http": "301",
+    "error": "curl: (7) Failed to connect to padoka.landtag.sachsen-anhalt.de port 443 after 4086 ms: Couldn't connect to server\n",
+    "finalUrl": "https://padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/d0155vbe.pdf"
+  },
+  {
+    "i": 318,
+    "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0063rge.pdf",
+    "checkedAt": "2027-01-01T10:10:14.008Z",
+    "http": "301",
+    "error": "curl: (7) Failed to connect to padoka.landtag.sachsen-anhalt.de port 443 after 4085 ms: Couldn't connect to server\n",
+    "finalUrl": "https://padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/d0063rge.pdf"
+  },
+  {
+    "i": 319,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/439/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.018Z",
+    "http": "200",
+    "error": null,
+    "hash": "a2a394b25a771bdd888684d45329e995e626e7edb2d7fff3f39896a4ac80597b",
+    "type": "pdf",
+    "snapshot_key": "sources/aaf4336b0a3da929e0fb6e68afe039b1d76226b9fe1df1299e637e2c126be9bb/a2a394b25a771bdd888684d45329e995e626e7edb2d7fff3f39896a4ac80597b.pdf"
+  },
+  {
+    "i": 320,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.159Z",
+    "http": "200",
+    "error": null,
+    "hash": "49e4ef5359294e68f8d570bbe9324ac28ceea5629b4d88cc45246cf75d7dc9e6",
+    "type": "pdf",
+    "snapshot_key": "sources/649dd8f01b901b26f38b19501ce9cd2c466b97c72b3744c0234af7a5319830d6/49e4ef5359294e68f8d570bbe9324ac28ceea5629b4d88cc45246cf75d7dc9e6.pdf"
+  },
+  {
+    "i": 321,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.303Z",
+    "http": "200",
+    "error": null,
+    "hash": "d20e2064de8fa848aab36a96858b09879d2b6835fde6b71aef5eb89db900afa0",
+    "type": "pdf",
+    "snapshot_key": "sources/9adc1930b6fe09799a64bc117bdd1e138f61e9adb97d30aba8683c0662544ad8/d20e2064de8fa848aab36a96858b09879d2b6835fde6b71aef5eb89db900afa0.pdf"
+  },
+  {
+    "i": 322,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/434/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.438Z",
+    "http": "200",
+    "error": null,
+    "hash": "55fd1b3b3512650711bacf2f04c199e6962a38cf39433d2cef370db284e93c9e",
+    "type": "pdf",
+    "snapshot_key": "sources/781fb680687c595ee6e3f223efb78d9f2e1d98b4fad82f0612c63895128a90b2/55fd1b3b3512650711bacf2f04c199e6962a38cf39433d2cef370db284e93c9e.pdf"
+  },
+  {
+    "i": 323,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/433/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.575Z",
+    "http": "200",
+    "error": null,
+    "hash": "a4fb46f03f20f5829595fab5a85069ef91dff9276ec108d1211de2891c4f76e4",
+    "type": "pdf",
+    "snapshot_key": "sources/775bc77fd869f93b13e3f777fa924c8d71bba2fdd9970645baa1f4712daaf655/a4fb46f03f20f5829595fab5a85069ef91dff9276ec108d1211de2891c4f76e4.pdf"
+  },
+  {
+    "i": 324,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/432/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.759Z",
+    "http": "200",
+    "error": null,
+    "hash": "3bd48d38248b41b8bab556a42fb40bbbf07af8a7281a36466acf252750d2fc58",
+    "type": "pdf",
+    "snapshot_key": "sources/a14ebbf9754e2f9954a34adba605224d8dc0ce60522624d050a64e3196f85673/3bd48d38248b41b8bab556a42fb40bbbf07af8a7281a36466acf252750d2fc58.pdf"
+  },
+  {
+    "i": 325,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/429/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:10.943Z",
+    "http": "200",
+    "error": null,
+    "hash": "46d0676b8224360a03c81644d9ee7f20ecbaa7c191d6f01e02f67036eb4264a1",
+    "type": "pdf",
+    "snapshot_key": "sources/13501b998ec8252a8b1fd2797f5aecc2949bc7ff13246bf1334a5837083cd1a7/46d0676b8224360a03c81644d9ee7f20ecbaa7c191d6f01e02f67036eb4264a1.pdf"
+  },
+  {
+    "i": 326,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/428/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.084Z",
+    "http": "200",
+    "error": null,
+    "hash": "a227a5aa519ced09f1f1085e9a00dcc641dfead459d45abf097f5a2cf947d2da",
+    "type": "pdf",
+    "snapshot_key": "sources/06417ac7b8f677da1476e8932e88f21c59d127c79261c9c17a2b0ae1cf9a2198/a227a5aa519ced09f1f1085e9a00dcc641dfead459d45abf097f5a2cf947d2da.pdf"
+  },
+  {
+    "i": 327,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/427/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.223Z",
+    "http": "200",
+    "error": null,
+    "hash": "abf3e8fbc2ddcac0eaf815fd7af29f478ea1ffff0d13d1cfef230af7109413aa",
+    "type": "pdf",
+    "snapshot_key": "sources/a1f8fab97da2c2f095e4734d7b7c3e58caeef93a7f7362260ce30927b6a0776b/abf3e8fbc2ddcac0eaf815fd7af29f478ea1ffff0d13d1cfef230af7109413aa.pdf"
+  },
+  {
+    "i": 328,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/426/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.388Z",
+    "http": "200",
+    "error": null,
+    "hash": "38f581ed61c07cbe58432ad7318c635dfeceda12a0e2eeeece99b51aad1dcbba",
+    "type": "pdf",
+    "snapshot_key": "sources/a2b54facde363717333f5f4960baf6d7b9cdc600fefed41c2c41bff3f64d6a04/38f581ed61c07cbe58432ad7318c635dfeceda12a0e2eeeece99b51aad1dcbba.pdf"
+  },
+  {
+    "i": 329,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.536Z",
+    "http": "200",
+    "error": null,
+    "hash": "f202d672e2d8066ebdadd7ddce20fe2768bc6bd95fa7f63698f2fe79bfd9a7bc",
+    "type": "pdf",
+    "snapshot_key": "sources/53aa1edeffbf067aea1ff2f548cc097e431a04a2dcc9a7726025643a3a329c62/f202d672e2d8066ebdadd7ddce20fe2768bc6bd95fa7f63698f2fe79bfd9a7bc.pdf"
+  },
+  {
+    "i": 330,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/424/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.681Z",
+    "http": "200",
+    "error": null,
+    "hash": "21510b2f143d8967ceb5f2138235fb5417da689986bdcebe1a16559d7fe7d2f8",
+    "type": "pdf",
+    "snapshot_key": "sources/7a703fb327ef128489d4ee754fb5920ee8e2fb8c890a5003a86e0938a778efd9/21510b2f143d8967ceb5f2138235fb5417da689986bdcebe1a16559d7fe7d2f8.pdf"
+  },
+  {
+    "i": 331,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/421/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.833Z",
+    "http": "200",
+    "error": null,
+    "hash": "ea507b299ef0af33117cab51323868fccc2bd28e14be233e8690a33b9307323c",
+    "type": "pdf",
+    "snapshot_key": "sources/f7900b0656f77823b07ae6fe11547ad2f0f81b100f0c7d00aaeeea758a44fd17/ea507b299ef0af33117cab51323868fccc2bd28e14be233e8690a33b9307323c.pdf"
+  },
+  {
+    "i": 332,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/410/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:11.992Z",
+    "http": "200",
+    "error": null,
+    "hash": "c441ee0b37e5703373c1afc7bbc5f21d5428f4ca7fd641f761b790e2e41f3021",
+    "type": "pdf",
+    "snapshot_key": "sources/40bd2bb0377c9cb5c093c648613e00004c55488578327348d04a665589355688/c441ee0b37e5703373c1afc7bbc5f21d5428f4ca7fd641f761b790e2e41f3021.pdf"
+  },
+  {
+    "i": 333,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/396/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:12.122Z",
+    "http": "200",
+    "error": null,
+    "hash": "6f409af838973dcf4de1d8b9543da0d1b82249cf8536b0919ba304d0bb9514e3",
+    "type": "pdf",
+    "snapshot_key": "sources/20669c89d702d0510d9e272babb37c61f413231886b2a569d50f5f389113a969/6f409af838973dcf4de1d8b9543da0d1b82249cf8536b0919ba304d0bb9514e3.pdf"
+  },
+  {
+    "i": 334,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/392/regelungstext.pdf?__blob=publicationFile&v=1",
+    "checkedAt": "2027-01-01T10:10:12.272Z",
+    "http": "200",
+    "error": null,
+    "hash": "6cdc1773e8671689f7fc6c3a87352c3b65cbf58a5b882d8d8fb836e878d2bc5a",
+    "type": "pdf",
+    "snapshot_key": "sources/c4dd59598f817e5bcf965a28c8cd45a07e6575b2a5c00ef8ff17b0925c53d1f3/6cdc1773e8671689f7fc6c3a87352c3b65cbf58a5b882d8d8fb836e878d2bc5a.pdf"
+  },
+  {
+    "i": 335,
+    "url": "https://www.gesetze-im-internet.de/ao_1977/__146a.html",
+    "checkedAt": "2027-01-01T10:10:12.378Z",
+    "http": "200",
+    "error": null,
+    "hash": "8e272216fc87b28e29c2ceb5f5297993bc180e8813b724c9753a0222f124684a",
+    "type": "html",
+    "snapshot_key": "sources/9ad4ac55a218d9196f53abe79e38c31652d4ff6f146f2ad217536abd71e8e2e0/8e272216fc87b28e29c2ceb5f5297993bc180e8813b724c9753a0222f124684a.html"
+  },
+  {
+    "i": 336,
+    "url": "https://www.gesetze-im-internet.de/ao_1977/__146b.html",
+    "checkedAt": "2027-01-01T10:10:12.466Z",
+    "http": "200",
+    "error": null,
+    "hash": "84993d08b0b476100cf392643530d0af490d516a2687af337c0b8a19a15a4294",
+    "type": "html",
+    "snapshot_key": "sources/9f7f6b8f60475eef1d06a0c7f38c9ce0c62fcdace80a21c75de8673eac431fde/84993d08b0b476100cf392643530d0af490d516a2687af337c0b8a19a15a4294.html"
+  },
+  {
+    "i": 337,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__145.html",
+    "checkedAt": "2027-01-01T10:10:12.550Z",
+    "http": "200",
+    "error": null,
+    "hash": "77731eb52424f71b9c5a9a36ea6ff77631696778f88e0acd51597f4e44946c17",
+    "type": "html",
+    "snapshot_key": "sources/3cd3ba2ce510db6b4bb5a2b13e93db9b40c56783889a5fcf596934cc1b68a677/77731eb52424f71b9c5a9a36ea6ff77631696778f88e0acd51597f4e44946c17.html"
+  },
+  {
+    "i": 338,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__141.html",
+    "checkedAt": "2027-01-01T10:10:12.637Z",
+    "http": "200",
+    "error": null,
+    "hash": "30d848c0caa7afd33be7b1d962875436c488dec4b72942936b257825ff707429",
+    "type": "html",
+    "snapshot_key": "sources/38b69cffbdb5b71a6ca70110b6437a75a8cd1fada4b243bc5e4f50b915f7fde9/30d848c0caa7afd33be7b1d962875436c488dec4b72942936b257825ff707429.html"
+  },
+  {
+    "i": 339,
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf",
+    "checkedAt": "2027-01-01T10:16:13.405Z",
+    "http": "200",
+    "error": null,
+    "hash": "15fdc0f00a9f1e9fd91d0accfc9bf068a0373c9a3b103d1241a268a0ae1ec2d5",
+    "type": "pdf",
+    "snapshot_key": "sources/d2b07b506b82860933cc0d87705ba2a868eadd71dcbaed1d3b99c27fa291ca69/15fdc0f00a9f1e9fd91d0accfc9bf068a0373c9a3b103d1241a268a0ae1ec2d5.pdf"
+  },
+  {
+    "i": 340,
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf",
+    "checkedAt": "2027-01-01T10:16:13.552Z",
+    "http": "200",
+    "error": null,
+    "hash": "8379e1f5fc4ddfc539f615c8d080f0e5fede9d857afbae7a8f07f44dfbf6cfe5",
+    "type": "pdf",
+    "snapshot_key": "sources/df1f6c0d5abdef8b734116707bf43f048fb1a556089f7a9eedbcb3c923fe09bb/8379e1f5fc4ddfc539f615c8d080f0e5fede9d857afbae7a8f07f44dfbf6cfe5.pdf"
+  },
+  {
+    "i": 341,
+    "url": "https://dserver.bundestag.de/btp/21/21114.pdf",
+    "checkedAt": "2027-01-01T10:16:13.365Z",
+    "http": "200",
+    "error": null,
+    "hash": "65855646575e985e96b3f015b75f5092be38f736a1a7a3f99a986db8f02aadfa",
+    "type": "pdf",
+    "snapshot_key": "sources/fe020e53e06b5a795b4f3e66f2fe0c265db8cad5f98dde7da00b1eafa2efc2ba/65855646575e985e96b3f015b75f5092be38f736a1a7a3f99a986db8f02aadfa.pdf"
+  },
+  {
+    "i": 342,
+    "url": "https://dserver.bundestag.de/btd/21/096/2109687.pdf",
+    "checkedAt": "2027-01-01T10:16:13.777Z",
+    "http": "200",
+    "error": null,
+    "hash": "ac609d8ff6dda3ad747a2cf9dd9c7159f8bfed9b844d09f23726d543a01f1e69",
+    "type": "pdf",
+    "snapshot_key": "sources/3e8ac032b223ee792d6b80f7ef1de4185693539ba4198cf321f44e50e0bdcec2/ac609d8ff6dda3ad747a2cf9dd9c7159f8bfed9b844d09f23726d543a01f1e69.pdf"
+  },
+  {
+    "i": 343,
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen",
+    "checkedAt": "2027-01-01T10:16:13.904Z",
+    "http": "200",
+    "error": null,
+    "hash": "8c3b4e0b6ead9c0310c14a6b993c92ede7d7c6436d0cc42b52eefd0918fd4683",
+    "type": "html",
+    "snapshot_key": "sources/013090383a90f2f370753259b41aa79b5707d0cdad400afc969cc00e13e8ebbb/8c3b4e0b6ead9c0310c14a6b993c92ede7d7c6436d0cc42b52eefd0918fd4683.html"
+  },
+  {
+    "i": 344,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__142b.html",
+    "checkedAt": "2027-01-01T10:16:13.754Z",
+    "http": "200",
+    "error": null,
+    "hash": "fa876b5e5c299f6a96034b04674c1be0c6807d441d1217dc9720005d90d24f5e",
+    "type": "html",
+    "snapshot_key": "sources/b0cbe0f605b03379928c416db0221f1b50277d15e5cea83fb4d1d6ecb390ace1/fa876b5e5c299f6a96034b04674c1be0c6807d441d1217dc9720005d90d24f5e.html"
+  },
+  {
+    "i": 345,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__142c.html",
+    "checkedAt": "2027-01-01T10:16:13.858Z",
+    "http": "200",
+    "error": null,
+    "hash": "9fa0749a7540e850b631392b9e8e540bc10778766262836a3696ad0919ddc6dc",
+    "type": "html",
+    "snapshot_key": "sources/a0cf8f67bc1de602fcaebeda7a03b1036688c7dcc0b72f866361cff198d0836d/9fa0749a7540e850b631392b9e8e540bc10778766262836a3696ad0919ddc6dc.html"
+  },
+  {
+    "i": 346,
+    "url": "https://www.gesetze-im-internet.de/sgb_5/__123a.html",
+    "checkedAt": "2027-01-01T10:16:14.038Z",
+    "http": "200",
+    "error": null,
+    "hash": "a094a311b329225f19b9ee3bf5718614e0d6d75f27fad4eb86404c47b645494e",
+    "type": "html",
+    "snapshot_key": "sources/8e9cdb0c84f75c8e43960e024edcf9dba215f3e4805649b0a7820a7b7ff9323c/a094a311b329225f19b9ee3bf5718614e0d6d75f27fad4eb86404c47b645494e.html"
+  },
+  {
+    "i": 347,
+    "url": "https://www.gesetze-im-internet.de/sgb_5/__242b.html",
+    "checkedAt": "2027-01-01T10:16:14.038Z",
+    "http": "200",
+    "error": null,
+    "hash": "b4380205a012f720e01867469d23373fd487283d00d0c3b3311781361dc7b0c8",
+    "type": "html",
+    "snapshot_key": "sources/3a87905e428394114d9f49c6d9b3f15e400e3e392273d0a83ba62d2b1eae6d1b/b4380205a012f720e01867469d23373fd487283d00d0c3b3311781361dc7b0c8.html"
+  },
+  {
+    "i": 348,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__55c.html",
+    "checkedAt": "2027-01-01T10:16:14.064Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 349,
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__59b.html",
+    "checkedAt": "2027-01-01T10:16:14.143Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 350,
+    "url": "https://www.gesetze-im-internet.de/pauswg/__6.html",
+    "checkedAt": "2027-01-01T10:16:14.147Z",
+    "http": "200",
+    "error": null,
+    "hash": "4cb7a9639d8038b30e328381f45d36d5feec75f69f307ff3b8cd7d7e02c4a0b5",
+    "type": "html",
+    "snapshot_key": "sources/f61b8f9a2f606691815042cda68dce1d9eb2db246ef442fcad6d07b2c0b39541/4cb7a9639d8038b30e328381f45d36d5feec75f69f307ff3b8cd7d7e02c4a0b5.html"
+  },
+  {
+    "i": 351,
+    "url": "https://www.gesetze-im-internet.de/mindestuntv/__1.html",
+    "checkedAt": "2027-01-01T10:16:14.161Z",
+    "http": "404",
+    "error": "HTTP 404"
+  },
+  {
+    "i": 352,
+    "url": "https://www.gesetze-im-internet.de/estg/__66.html",
+    "checkedAt": "2027-01-01T10:16:14.239Z",
+    "http": "200",
+    "error": null,
+    "hash": "9d80c2433cd380b0ab32a5d0cd98135cf8b6ff5c2a868e3cfd43630549b2bd3f",
+    "type": "html",
+    "snapshot_key": "sources/c0d8f0dd8df1d458a5995584dd342bffa74ea4caa32bee473a7e5804d02a70d1/9d80c2433cd380b0ab32a5d0cd98135cf8b6ff5c2a868e3cfd43630549b2bd3f.html"
+  },
+  {
+    "i": 353,
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-medizinregistergesetz",
+    "checkedAt": "2027-01-01T10:16:58.383Z",
+    "http": "200",
+    "error": null,
+    "hash": "effdbdeccead86c3ac362bb11fd55e9dce601f79bf5a7fdae47687a2cc5cad98",
+    "type": "html",
+    "snapshot_key": "sources/3f33f42261b8f7c8a7b2a5e30827a4787b25bc27aba5695b9ca12c65dfa7a4de/effdbdeccead86c3ac362bb11fd55e9dce601f79bf5a7fdae47687a2cc5cad98.html"
+  },
+  {
+    "i": 354,
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweiter-bericht-finanzkommission-gesundheit",
+    "checkedAt": "2027-01-01T10:16:58.392Z",
+    "http": "200",
+    "error": null,
+    "hash": "272559095f237505041c548ff7f48c3ce6407aa60023f54740d58b8932a42863",
+    "type": "html",
+    "snapshot_key": "sources/a44dd3cfe7b93aa60e6c165d67dbeffdc8bc7df15088611509f9cb832c4bb205/272559095f237505041c548ff7f48c3ce6407aa60023f54740d58b8932a42863.html"
+  },
+  {
+    "i": 355,
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz",
+    "checkedAt": "2027-01-01T10:16:58.395Z",
+    "http": "200",
+    "error": null,
+    "hash": "67f0ee5f4159485747a33ac6a0c9452503a6f4e13dd1db326691626ed66301b6",
+    "type": "html",
+    "snapshot_key": "sources/8492a091e799bc4e91d022ac8986196e6baca71c056646ae63042f03f8962915/67f0ee5f4159485747a33ac6a0c9452503a6f4e13dd1db326691626ed66301b6.html"
+  },
+  {
+    "i": 356,
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_VII/21_Legislaturperiode/2026-12-18-bundesanstalt-post-gesetz/0-Gesetz.html",
+    "checkedAt": "2027-01-01T10:16:58.522Z",
+    "http": "200",
+    "error": null,
+    "hash": "a8c69e77e88d2ecc6372462b62d8da8d412fb001e3e4ca6016b1db5c5b1bdabb",
+    "type": "html",
+    "snapshot_key": "sources/2f5451ce7d1ed087880025fd972566ad6eade8b793caeacd060d99fd8db1adb1/a8c69e77e88d2ecc6372462b62d8da8d412fb001e3e4ca6016b1db5c5b1bdabb.html"
+  },
+  {
+    "i": 357,
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_Z/21_Legislaturperiode/2026-12-17-ITZBundG/0-Gesetz.html",
+    "checkedAt": "2027-01-01T10:16:58.538Z",
+    "http": "200",
+    "error": null,
+    "hash": "ccabed2275574cefcc8582afce19b8f811113253e93f37ce24c8d17b26c9af3c",
+    "type": "html",
+    "snapshot_key": "sources/8a02ab4045b50169af6352b18af648bb1a35219eae27555186bd453aac216f92/ccabed2275574cefcc8582afce19b8f811113253e93f37ce24c8d17b26c9af3c.html"
+  },
+  {
+    "i": 358,
+    "url": "https://www.gesetze-im-internet.de/minuhv/__1.html",
+    "checkedAt": "2027-01-01T10:16:58.483Z",
+    "http": "200",
+    "error": null,
+    "hash": "db313ac97b4b7a52c000035624036158edb22cf10a9186a3bc2fa1761c2124e3",
+    "type": "html",
+    "snapshot_key": "sources/4d8b739913d5b6c1b1ad56caaeeefcf47f6a8a35f46df886d4b6dfc5abf8bf7e/db313ac97b4b7a52c000035624036158edb22cf10a9186a3bc2fa1761c2124e3.html"
+  },
+  {
+    "i": 359,
+    "url": "https://www.gesetze-im-internet.de/milov5/",
+    "checkedAt": "2027-01-01T10:18:06.182Z",
+    "http": "200",
+    "error": null,
+    "hash": "487a4f10020af30daff2512eb589b50086b6faecfb14141933cadcd5cd559895",
+    "type": "html",
+    "snapshot_key": "sources/65ced4f8ee21d554c7e4a6b1ff100a7212490355c65569012d228ccbc618be6e/487a4f10020af30daff2512eb589b50086b6faecfb14141933cadcd5cd559895.html"
+  },
+  {
+    "i": 360,
+    "url": "https://dip.bundestag.de/vorgang/-/324801",
+    "checkedAt": "2027-01-01T10:18:06.202Z",
+    "http": "200",
+    "error": "Script shell, see separate rendered discovery"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800",
+    "renderedAt": "2027-01-01T10:03:40.801Z",
+    "bytes": 940814,
+    "sha256": "ff70b073d8fa6ec9e83fb64697c13a65b5ebd94ecf91e6bd9900ced7546026e9"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html",
+    "renderedAt": "2027-01-01T10:03:42.305Z",
+    "bytes": 167075,
+    "sha256": "8458f6557598561923832804a29452770cc67a15e4b8d30c926ee98ccc7caef0"
+  },
+  {
+    "rendered": true,
+    "url": "https://landesregierung-brandenburg.de/",
+    "renderedAt": "2027-01-01T10:03:42.948Z",
+    "bytes": 117826,
+    "sha256": "cc7836b0db7206b91ffd934bd47ee148ce3eb298552b82cae855b66ff6238a5a"
+  },
+  {
+    "rendered": true,
+    "url": "https://dip.bundestag.de/vorgang/-/324801",
+    "renderedAt": "2027-01-01T10:18:08.074Z",
+    "bytes": 155138,
+    "sha256": "cb8b45780d7c08a7f092130c26230ec2defae6c965d65d2f6007c48e9586d3d2",
+    "checkedAt": "2027-01-01T10:18:08.074Z",
+    "hash": "cb8b45780d7c08a7f092130c26230ec2defae6c965d65d2f6007c48e9586d3d2",
+    "type": "html",
+    "error": null,
+    "snapshot_key": "sources/8ea87670bbbac27e20a44fc4773c5c8356f0f7a8c67b4fc2125fe34fabef9cad/cb8b45780d7c08a7f092130c26230ec2defae6c965d65d2f6007c48e9586d3d2.html"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundestag.de/dokumente/textarchiv",
+    "renderedAt": "2027-01-01T10:03:43.851Z",
+    "bytes": 1058257,
+    "sha256": "22c04f2ae3cd0f47a0fd952c4696f87c0d6da705a079c120c7a02b0f3065a3a7"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen",
+    "renderedAt": "2027-01-01T10:03:40.424Z",
+    "bytes": 877009,
+    "sha256": "bbb08ad7d9c27b0066719a95ec28c85abbe6b07aee9ee9984743393924634340"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesrat.de/DE/plenum/plenum-node.html",
+    "renderedAt": "2027-01-01T10:03:45.038Z",
+    "bytes": 99002,
+    "sha256": "f8eef02e96488a7d925c3f71ea6cd19aca722b3f803a4e53fd3899d2cdd430c9"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen",
+    "renderedAt": "2027-01-01T10:03:41.122Z",
+    "bytes": 476839,
+    "sha256": "b8a098df33f756749ba69da17ab6faf2a024189db841279ebeeaf16ef98a8aba"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+    "renderedAt": "2027-01-01T10:04:20.853Z",
+    "bytes": 2446157,
+    "sha256": "ac3a49cae1f3b39ab57a374ce91d6ccf80f29be3ae3b25cf823a9b8fe66db4c5"
+  },
+  {
+    "rendered": true,
+    "url": "https://verkuendung.hessen.de/",
+    "renderedAt": "2027-01-01T10:03:43.315Z",
+    "bytes": 263137,
+    "sha256": "72816a6f5ab693fa3eb7e66d03fda3e3cc1c4e913e97f14713b83f2cdf9b95b9"
+  },
+  {
+    "rendered": true,
+    "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse",
+    "renderedAt": "2027-01-01T10:04:10.465Z",
+    "bytes": 842032,
+    "sha256": "7699a66ac48b074c57d791a8b7ed301c5e29bf9fe4a9ce8c5e8b532e57420ad2"
+  },
+  {
+    "rendered": true,
+    "url": "https://verkuendungsportal.schleswig-holstein.de/home",
+    "renderedAt": "2027-01-01T10:03:45.266Z",
+    "bytes": 56534,
+    "sha256": "5e280c6e7791a0c866e077c5236f0c9a0fb93e208b21fda9cbc3d0daa56f409d"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/1/2026/370/VO.html",
+    "time": "2027-01-01T10:05:32.426Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/1/2026/370/VO.html"
+    ],
+    "error": "curl: (28) Operation timed out after 35005 milliseconds with 0 bytes received\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/316/VO.html",
+    "time": "2027-01-01T10:05:15.923Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/316/VO.html"
+    ],
+    "error": "curl: (56) Recv failure: Operation timed out\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/315/VO.html",
+    "time": "2027-01-01T10:05:17.503Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/315/VO.html"
+    ],
+    "error": "curl: (35) Recv failure: Operation timed out\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/314/VO.html",
+    "time": "2027-01-01T10:05:32.524Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/314/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35003 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/313/VO.html",
+    "time": "2027-01-01T10:05:32.527Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/313/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/312/VO.html",
+    "time": "2027-01-01T10:05:32.527Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/312/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35005 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/311/VO.html",
+    "time": "2027-01-01T10:05:32.543Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/311/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/310/VO.html",
+    "time": "2027-01-01T10:05:50.945Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/310/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35000 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/309/VO.html",
+    "time": "2027-01-01T10:05:52.531Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/309/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/308/VO.html",
+    "time": "2027-01-01T10:06:07.337Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/308/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/307/VO.html",
+    "time": "2027-01-01T10:06:07.403Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/307/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35005 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/306/VO.html",
+    "time": "2027-01-01T10:06:07.445Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/306/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35003 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/305/VO.html",
+    "time": "2027-01-01T10:06:07.544Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/305/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35003 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/304/VO.html",
+    "time": "2027-01-01T10:06:07.545Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/304/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35004 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/303/VO.html",
+    "time": "2027-01-01T10:06:07.547Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/303/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  },
+  {
+    "retryFollowed": true,
+    "url": "https://www.recht.bund.de/bgbl/2/2026/302/VO.html",
+    "time": "2027-01-01T10:06:07.560Z",
+    "response": [
+      "000",
+      "",
+      "https://www.recht.bund.de/bgbl/2/2026/302/VO.html"
+    ],
+    "error": "curl: (28) Connection timed out after 35006 milliseconds\n"
+  }
+]

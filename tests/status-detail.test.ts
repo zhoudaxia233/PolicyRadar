@@ -64,8 +64,8 @@ test('explicit notes override legacy fallback and enum codes are never shown as 
  assert.equal(renderToStaticMarkup(createElement(PolicyStatusNote,{policy:{...p,status:'adopted'},locale:'zh',messages:catalog,today:'2026-10-04'})), '');
 });
 test('structured application and temporary statuses preserve the same distinctions',()=>{
- for(const status of ['application_announced','temporary'])assert(policySchema.safeParse({...by('de-fuel-relief-2026'),status}).success);
- const p={...by('de-fuel-relief-2026'),status:'adopted',nextKind:'expiry' as const};
+ for(const status of ['application_announced','temporary'])assert(policySchema.safeParse({...rev('de-fuel-relief-2026',4),status}).success);
+ const p={...rev('de-fuel-relief-2026',4),status:'adopted',nextKind:'expiry' as const};
  assert.equal(lifecycle(p,'2026-10-04'),'已生效');
  assert.equal(lifecycle({...p,status:'temporary'},'2026-10-04'),'已生效 · 临时措施');
  assert.equal(lifecycle({...p,status:'application_announced'},'2026-10-04'),'申请安排已公布');

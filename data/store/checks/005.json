@@ -3943,12 +3943,12 @@
   },
   {
     "url": "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
-    "checked_at": "2026-12-11T22:24:24.871Z",
-    "last_success_at": "2026-12-09T20:52:38.851Z",
-    "hash": "fdb929fe89b68d4e299490863f7731ba815a955e736e52b7db2150a146244381",
-    "snapshot_key": "sources/32bc587701a8afd748247b677a694a819a317272555be4ff37738489a3c0e371/fdb929fe89b68d4e299490863f7731ba815a955e736e52b7db2150a146244381.html",
+    "checked_at": "2027-01-01T10:03:15.103Z",
+    "last_success_at": "2027-01-01T10:03:15.103Z",
+    "hash": "9e89d15317ca7638f2d629599edd5be2b834ec052306056882d1b3cd25fe76af",
+    "snapshot_key": "sources/32bc587701a8afd748247b677a694a819a317272555be4ff37738489a3c0e371/9e89d15317ca7638f2d629599edd5be2b834ec052306056882d1b3cd25fe76af.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND land-mv.de"
+    "error": null
   },
   {
     "url": "https://www.recht.bund.de/bgbl/2/2026/283/VO.html",
@@ -5770,11 +5770,11 @@
   },
   {
     "url": "https://www.gesetze-im-internet.de/sgb_2/__20.html",
-    "checked_at": "2026-11-23T21:05:11.601Z",
-    "last_success_at": "2026-11-23T21:05:11.601Z",
-    "hash": "c3937e6806205cadaeed2a2c7f15c2d91bec8ade188190fdf9a715927751c8ee",
-    "snapshot_key": "sources/b3b657d76d72cc6d6caee402de1569bda63ca606d63896d127868410806dd83c/c3937e6806205cadaeed2a2c7f15c2d91bec8ade188190fdf9a715927751c8ee.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:05:21.715Z",
+    "last_success_at": "2027-01-01T10:05:21.715Z",
+    "hash": "4e154b58d12018dd59543b9808408de6ee0af080374a73a30516e6814051de38",
+    "snapshot_key": "sources/b3b657d76d72cc6d6caee402de1569bda63ca606d63896d127868410806dd83c/4e154b58d12018dd59543b9808408de6ee0af080374a73a30516e6814051de38.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -5797,20 +5797,20 @@
   },
   {
     "url": "https://www.gesetze-im-internet.de/bbaug/__201a.html",
-    "checked_at": "2026-11-23T21:10:56.143Z",
-    "last_success_at": "2026-11-23T21:10:56.143Z",
-    "hash": "ececf9a8d20674aa561f2980ff4bdf30fb3567a1e0e45479adbfa3ed58251ee3",
-    "snapshot_key": "sources/c3f1cbd17dd795f9e4b6776f36c1faeaae11257e9c241452d685166d0350627a/ececf9a8d20674aa561f2980ff4bdf30fb3567a1e0e45479adbfa3ed58251ee3.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:09:31.207Z",
+    "last_success_at": "2027-01-01T10:09:31.207Z",
+    "hash": "4a14d7c2329114184993047db3e5cc9797cb222de02cc3f1fd25c7595903c162",
+    "snapshot_key": "sources/c3f1cbd17dd795f9e4b6776f36c1faeaae11257e9c241452d685166d0350627a/4a14d7c2329114184993047db3e5cc9797cb222de02cc3f1fd25c7595903c162.html",
+    "changed": 1,
     "error": null
   },
   {
     "url": "https://www.gesetze-im-internet.de/bbaug/__25.html",
-    "checked_at": "2026-11-23T21:10:56.308Z",
-    "last_success_at": "2026-11-23T21:10:56.308Z",
-    "hash": "0462a41329231c10a7b0c1f1c3a8dd6f25b824e85f706e76a27976e563f52362",
-    "snapshot_key": "sources/e888c17820bf75ce74f5374c13e0427a5388770764dccd08bd0e97c430522c5d/0462a41329231c10a7b0c1f1c3a8dd6f25b824e85f706e76a27976e563f52362.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:09:31.317Z",
+    "last_success_at": "2027-01-01T10:09:31.317Z",
+    "hash": "a8fd5f1fd39625cfaeef383abcd8307a71c0b34000ab9b01a8eb6aab0453daec",
+    "snapshot_key": "sources/e888c17820bf75ce74f5374c13e0427a5388770764dccd08bd0e97c430522c5d/a8fd5f1fd39625cfaeef383abcd8307a71c0b34000ab9b01a8eb6aab0453daec.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -5824,11 +5824,11 @@
   },
   {
     "url": "https://www.gesetze-im-internet.de/bbaug/__176.html",
-    "checked_at": "2026-11-23T21:10:56.576Z",
-    "last_success_at": "2026-11-23T21:10:56.576Z",
-    "hash": "4da61a7d18aba5d69030723cffb5cee071c503a18a1e558529aff8c9b468f710",
-    "snapshot_key": "sources/9b760e3dffe775c80d394d18ae89a01c242ea8075a24d23fe1b703eff88f9189/4da61a7d18aba5d69030723cffb5cee071c503a18a1e558529aff8c9b468f710.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:09:31.430Z",
+    "last_success_at": "2027-01-01T10:09:31.430Z",
+    "hash": "784f11cb7badba011d5f7c5cbf0960dfd1e74dc21cc90c2de6f37fbf95c3ee6b",
+    "snapshot_key": "sources/9b760e3dffe775c80d394d18ae89a01c242ea8075a24d23fe1b703eff88f9189/784f11cb7badba011d5f7c5cbf0960dfd1e74dc21cc90c2de6f37fbf95c3ee6b.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -7669,11 +7669,11 @@
   },
   {
     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
-    "checked_at": "2026-11-30T18:19:31.554Z",
-    "last_success_at": "2026-11-30T18:19:31.554Z",
-    "hash": "11eee790da9977dc7f6512d3f44a564deae7e99aae7ee73c23497593045ea3d5",
-    "snapshot_key": "sources/8623461444598176fa6758035b324f60a169625890e19470f2ac15a6ed2a5ff6/11eee790da9977dc7f6512d3f44a564deae7e99aae7ee73c23497593045ea3d5.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:08:14.541Z",
+    "last_success_at": "2027-01-01T10:08:14.541Z",
+    "hash": "1d6aacd0c77b253ab9c283bcf84a76e54d1ace9e12c1797435a006d5d3785307",
+    "snapshot_key": "sources/8623461444598176fa6758035b324f60a169625890e19470f2ac15a6ed2a5ff6/1d6aacd0c77b253ab9c283bcf84a76e54d1ace9e12c1797435a006d5d3785307.html",
+    "changed": 1,
     "error": null
   },
   {

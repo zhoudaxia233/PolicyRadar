@@ -22,7 +22,10 @@ test('even unchanged policies cannot drop their archived check reference',()=>{
 });
 
 test('structured statuses do not depend on explanatory language',()=>{
- const p={...policy('de-fuel-relief-2026'),status:'adopted',nextKind:'expiry' as const,nextLabel:'Expiry'};
+ // Version 4 still had an upcoming expiry. Version 5 records the confirmed end.
+ const temporary=JSON.parse(active.tables.revisions.find((r:any)=>r.policy_id==='de-fuel-relief-2026'&&r.version===4).data);
+ assert.equal(lifecycle(policy('de-fuel-relief-2026'),'2027-01-01'),'已结束');
+ const p={...temporary,status:'adopted',nextKind:'expiry' as const,nextLabel:'Expiry'};
  assert.equal(lifecycle(p,'2027-01-01'),'已通过 · 期限已到，后续待核实');
  assert.equal(lifecycle(policy('ch-thirteenth-ahv'),'2027-02-01'),'已通过 · 生效日未确认');
  assert.equal(lifecycle(policy('nl-fl-home-battery'),'2027-01-01'),'本轮申请已结束');

@@ -8047,21 +8047,21 @@
   },
   {
     "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/pressemitteilungen.html",
-    "checked_at": "2026-12-11T22:24:24.898Z",
-    "last_success_at": "2026-12-09T20:49:27.283Z",
-    "hash": "935649b1d2e61c8d4bbbc02ed40f3211ce0ed56b83abd95156cf85a370dc4410",
-    "snapshot_key": "sources/9fe089a39ec28857b7f310a09678c612ad9b5e5f605a6e4c8ceb1ffb288996de/935649b1d2e61c8d4bbbc02ed40f3211ce0ed56b83abd95156cf85a370dc4410.html",
+    "checked_at": "2027-01-01T10:03:16.707Z",
+    "last_success_at": "2027-01-01T10:03:16.707Z",
+    "hash": "11795ba3febe7d62b55438e157ae45540a464d22721548d050b5501804785166",
+    "snapshot_key": "sources/9fe089a39ec28857b7f310a09678c612ad9b5e5f605a6e4c8ceb1ffb288996de/11795ba3febe7d62b55438e157ae45540a464d22721548d050b5501804785166.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.bmas.de"
+    "error": null
   },
   {
     "url": "https://www.bundesgesundheitsministerium.de/suche-pressemitteilungen",
-    "checked_at": "2026-12-11T22:24:24.899Z",
+    "checked_at": "2027-01-01T10:03:17.029Z",
     "last_success_at": "2026-12-09T20:49:27.284Z",
     "hash": "f5d5763157edd9c96f3a202b0af4215cd8a8da7a7f0070e3ed976f8a70be1f3e",
     "snapshot_key": "sources/874787f99ff764ffae37bd1ce2b68834eb5e8081d151faf30a782a492957e9a7/f5d5763157edd9c96f3a202b0af4215cd8a8da7a7f0070e3ed976f8a70be1f3e.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.bundesgesundheitsministerium.de"
+    "error": "No results in the rendered search form"
   },
   {
     "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/digitalisierung-der-arbeits-und-sozialverwaltung-roadmap-naechste-schritte.html",
@@ -8074,10 +8074,10 @@
   },
   {
     "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen",
-    "checked_at": "2026-12-09T20:49:40.201Z",
-    "last_success_at": "2026-12-09T20:49:40.201Z",
-    "hash": "70bd43c87af427b7fb278afc1819f3c9aac6a46da1d53be0442251782fdaaa51",
-    "snapshot_key": "sources/013090383a90f2f370753259b41aa79b5707d0cdad400afc969cc00e13e8ebbb/70bd43c87af427b7fb278afc1819f3c9aac6a46da1d53be0442251782fdaaa51.html",
+    "checked_at": "2027-01-01T10:16:13.904Z",
+    "last_success_at": "2027-01-01T10:16:13.904Z",
+    "hash": "8c3b4e0b6ead9c0310c14a6b993c92ede7d7c6436d0cc42b52eefd0918fd4683",
+    "snapshot_key": "sources/013090383a90f2f370753259b41aa79b5707d0cdad400afc969cc00e13e8ebbb/8c3b4e0b6ead9c0310c14a6b993c92ede7d7c6436d0cc42b52eefd0918fd4683.html",
     "changed": 1,
     "error": null
   },
@@ -8110,10 +8110,10 @@
   },
   {
     "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse",
-    "checked_at": "2026-10-09T20:10:47.000Z",
-    "last_success_at": "2026-10-09T20:10:47.000Z",
-    "hash": "2a654e94b94991ecb31752093a78957b665a9b926094b16c0e8f3fddf1ef9fb8",
-    "snapshot_key": "sources/063e8ccd27310f03963738d4e36385c8aa01b8723d891b64a9636c024785974c/2a654e94b94991ecb31752093a78957b665a9b926094b16c0e8f3fddf1ef9fb8.html",
+    "checked_at": "2027-01-01T10:04:08.282Z",
+    "last_success_at": "2027-01-01T10:04:08.282Z",
+    "hash": "a38d7d8dd7733aa78eb678ab962777e7c08cc73a135f1da484119cc573040db0",
+    "snapshot_key": "sources/063e8ccd27310f03963738d4e36385c8aa01b8723d891b64a9636c024785974c/a38d7d8dd7733aa78eb678ab962777e7c08cc73a135f1da484119cc573040db0.html",
     "changed": 1,
     "error": null
   },
@@ -8281,11 +8281,11 @@
   },
   {
     "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-09-30-Reform-Besteuerung-Kryptowerte-PV/0-Gesetz.html",
-    "checked_at": "2026-10-14T14:46:37.295Z",
-    "last_success_at": "2026-10-14T14:46:37.295Z",
-    "hash": "7d48defd0404af3fb9aeef1ac1063f7aaece4c6542454570807e215e25302e21",
-    "snapshot_key": "sources/4ab5f3587eb5b2744d100d96de1594fe645dc3c838e97d147fe6878745f51ffe/7d48defd0404af3fb9aeef1ac1063f7aaece4c6542454570807e215e25302e21.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:04:56.512Z",
+    "last_success_at": "2027-01-01T10:04:56.512Z",
+    "hash": "b2a9c56dc1b2f0bce7180ac27fc4de1b37e03fa715a7292029d1e2d2b8c85ec5",
+    "snapshot_key": "sources/4ab5f3587eb5b2744d100d96de1594fe645dc3c838e97d147fe6878745f51ffe/b2a9c56dc1b2f0bce7180ac27fc4de1b37e03fa715a7292029d1e2d2b8c85ec5.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -8308,21 +8308,21 @@
   },
   {
     "url": "https://www.gesetze-im-internet.de/estg/__23.html",
-    "checked_at": "2026-10-08T17:36:44.479Z",
-    "last_success_at": "2026-10-08T17:36:44.479Z",
-    "hash": "92e2d48bc0ce1d315b1ea7edaf2d88c3f4801a2f85bff9479753f536997c857c",
-    "snapshot_key": "sources/8d1717754b68da943c57c89f4601670d8becff6325aed5e8383223ce587f6c26/92e2d48bc0ce1d315b1ea7edaf2d88c3f4801a2f85bff9479753f536997c857c.html",
-    "changed": 0,
+    "checked_at": "2027-01-01T10:04:08.020Z",
+    "last_success_at": "2027-01-01T10:04:08.020Z",
+    "hash": "93d2dbeb5bdbeae9fa3515778d4fd9c3ec484bf0f629a99b86cb4c7f55e77e2f",
+    "snapshot_key": "sources/8d1717754b68da943c57c89f4601670d8becff6325aed5e8383223ce587f6c26/93d2dbeb5bdbeae9fa3515778d4fd9c3ec484bf0f629a99b86cb4c7f55e77e2f.html",
+    "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bundesfinanzministerium.de/Web/DE/Service/Gesetze_Gesetzesvorhaben/Gesetze_Gesetzgebungsvorhaben.html",
-    "checked_at": "2026-12-11T22:24:24.899Z",
-    "last_success_at": "2026-12-09T20:49:27.284Z",
-    "hash": "125a0c1dafd4fe9a924a1173ac3e656cbc7480ea41894c65c9751cce6bac24ec",
-    "snapshot_key": "sources/b7d13914484f607c0c0c4d895967a86cf26e17d8d572a76c6a5635f256cf81d8/125a0c1dafd4fe9a924a1173ac3e656cbc7480ea41894c65c9751cce6bac24ec.html",
+    "checked_at": "2027-01-01T10:03:16.559Z",
+    "last_success_at": "2027-01-01T10:03:16.559Z",
+    "hash": "a70eac3903511f75b3d61c11e7ba4400d7f676e0fa9703269f97397bd37142fe",
+    "snapshot_key": "sources/b7d13914484f607c0c0c4d895967a86cf26e17d8d572a76c6a5635f256cf81d8/a70eac3903511f75b3d61c11e7ba4400d7f676e0fa9703269f97397bd37142fe.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.bundesfinanzministerium.de"
+    "error": null
   },
   {
     "url": "https://commission.europa.eu/news-and-media_en",

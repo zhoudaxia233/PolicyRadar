@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2027-01-01T10:22:02.762Z",
+  "scope": "DE-BB",
+  "channels": 4,
+  "incompleteChannels": 4,
+  "gaps": [
+    {
+      "sourceUrl": "https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2027",
+      "region": "DE-BB",
+      "title": "勃兰登堡2027年公报时间顺序目录",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257",
+      "region": "DE-BB",
+      "title": "勃兰登堡州议会已通过法律目录",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://landesregierung-brandenburg.de/",
+      "region": "DE-BB",
+      "title": "勃兰登堡州政府新闻公告总入口",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://mil.brandenburg.de/mil/de/",
+      "region": "DE-BB",
+      "title": "勃兰登堡基础设施与规划部公告",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

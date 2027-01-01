@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2027-01-01T10:22:14.576Z",
+  "scope": "DE-TH",
+  "channels": 4,
+  "incompleteChannels": 4,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/",
+      "region": "DE-TH",
+      "title": "图林根州议会：已通过的新法律",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/",
+      "region": "DE-TH",
+      "title": "图林根议会文件、公报及立法程序入口",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.thueringer-landtag.de/plenum/protokolle/",
+      "region": "DE-TH",
+      "title": "图林根州议会全体会议记录及决议检索入口",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://thueringen.de/medienservice/medieninformationen",
+      "region": "DE-TH",
+      "title": "图林根州政府及各部门新闻公告",
+      "windowStart": "2026-12-25",
+      "windowEnd": "2026-12-31",
+      "missingDays": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "latestScan": "blocked"
+    }
+  ]
+}

@@ -82,7 +82,12 @@ test('explained REACH documents are grouped, not disposed, and new explanations 
  for(const id of ['eu-oj-l-202602501','eu-oj-l-202690986','eu-oj-l-202602530'])assert(!disposed.has(id),id);
  const lead=topics.find(t=>t.id==='eu-lead-fishing-hunting-reach-2026')!;
  assert.equal(lead.recordIds.length,3);assert(lead.policyIds.includes('eu-lead-fishing-hunting-reach-2026'));
- const kita=topics.find(t=>t.id==='de-st-kita-sibling-rule-2027')!;assert.equal(kita.recordIds.length,5);
+ const kita=topics.find(t=>t.id==='de-st-kita-sibling-rule-2027')!;assert.deepEqual([...kita.recordIds].sort(),[
+  'st-lt-drs-9-44-kifoeg-sibling-rule-linke','st-lt-drs-9-63-kifoeg-sibling-rule-afd-bsw',
+  'st-lt-drs-9-71-kifoeg-sibling-rule-greens','st-lt-drs-9-91-kita-quality-spd','st-lt-drs-9-62-free-kita-2029-motion',
+  'st-lt-drs-9-155-kifoeg-committee-afd-bsw','st-lt-drs-9-152-kifoeg-linke-reject',
+  'st-lt-drs-9-153-kifoeg-greens-reject','st-lt-drs-9-154-kita-quality-spd-reject','de-270101-270'
+ ].sort());
  const he=topics.find(t=>t.id==='he-rent-protection-2026-plan')!;
  assert(he.recordIds.includes('he-2026-gvbl-78'));assert(!he.recordIds.includes('he-2026-gvbl-79'),'the Vacancy Act stays a separate act');
 });

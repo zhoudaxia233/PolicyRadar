@@ -50,10 +50,10 @@
     {
       "id": "de-care-insurance-reform-pnog",
       "title": [
-        "护理保险融资与待遇：PNOG政府草案和替代方案",
-        "Care-insurance financing and benefits: PNOG government draft and alternatives"
+        "护理保险融资与待遇：PNOG和替代方案",
+        "Care-insurance financing and benefits: PNOG and alternatives"
       ],
-      "basis": "The PNOG cabinet notice and the Bundestag debate address the same concrete reform of social care financing and benefits. Operative sections of 21/2216, 21/5828 and 21/8398 oppose cuts or propose alternative funding and benefits; 21/8398 expressly responds to the government reform. Preserve all distinct instruments, sponsors, dates, existing law and proposed transitions. The debate explanation accounts for all three motions.",
+      "basis": "The PNOG cabinet notice and the Bundestag debate address the same concrete reform of social care financing and benefits. Operative sections of 21/2216, 21/5828 and 21/8398 oppose cuts or propose alternative funding and benefits; 21/8398 expressly responds to the government reform. Preserve all distinct instruments, sponsors, dates, existing law and proposed transitions. The debate explanation accounts for all three motions. The ministry notice and BGBl I 438 give the parliamentary and promulgation steps for PNOG.",
       "explanations": [
         "de-care-insurance-reform-pnog",
         {
@@ -104,6 +104,17 @@
           "region": "DE",
           "officialId": "BR-Drs. 587/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 438",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz",
+          "title": "Bundestag beschließt Pflegeneuordnungsgesetz",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:05:47.913Z"
@@ -114,7 +125,7 @@
         "德国加密资产一年持有期优惠：现行规则与不同改革版本",
         "Germany: current crypto holding-period relief and competing reform proposals"
       ],
-      "basis": "Both drafts expressly change taxation of privately held crypto sale gains regardless of holding period: Green 21/5752 amends section 23 (pages 3–5), while the BMF draft changes section 20 (pages 8, 13, 15). The 8 October Bundestag report explicitly links the debate to the separate BMF draft. This is a shared concrete policy question with competing instruments, not one bill or a shared legal status. CARF information exchange remains separate. The 12 October 2026 Petitions Committee hearing page concerns a petition to keep the section 23 holding period and records the BMF statement that its draft is still in interministerial coordination; the second petition on the same page (animal-testing law) is unrelated and not explained here.",
+      "basis": "Both drafts expressly change taxation of privately held crypto sale gains regardless of holding period: Green 21/5752 amends section 23 (pages 3–5), while the BMF draft changes section 20 (pages 8, 13, 15). The 8 October Bundestag report explicitly links the debate to the separate BMF draft. This is a shared concrete policy question with competing instruments, not one bill or a shared legal status. CARF information exchange remains separate. The 12 October 2026 Petitions Committee hearing page concerns a petition to keep the section 23 holding period and records the BMF statement that its draft is still in interministerial coordination; the second petition on the same page (animal-testing law) is unrelated and not explained here. Reply 21/9451 questions 16–19 and 54–55 address the BMF private crypto draft.",
       "documents": [
         {
           "region": "DE",
@@ -129,6 +140,11 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-petitionen-1221702",
           "title": "Veräußerungsgeschäfte mit Kryptowerten und Stopp des Tierversuchsgesetzes",
           "appliesFromExport": "2026-10-14T14:50:28.632Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/9451",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ]
     },
@@ -2172,10 +2188,10 @@
     {
       "id": "de-eudi-wallet-2026",
       "title": [
-        "德国欧洲数字身份钱包法案",
-        "Germany: European digital identity wallet bill"
+        "德国欧洲数字身份钱包法",
+        "Germany: European digital identity wallet"
       ],
-      "basis": "Both archived Bundestag reports explicitly identify 21/7408 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred.",
+      "basis": "Both archived Bundestag reports explicitly identify 21/7408 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred. The promulgated instrument BGBl. 2026 I Nr. 372 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -2196,6 +2212,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 618/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 372",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-09T16:51:41.086Z",
@@ -2338,10 +2359,10 @@
     {
       "id": "de-starter-pension-2026",
       "title": [
-        "德国儿童起步养老金草案",
+        "德国儿童起步养老金",
         "Germany: child starter-pension proposal"
       ],
-      "basis": "Both archived Bundestag reports explicitly identify 21/7864 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred.",
+      "basis": "Both archived Bundestag reports explicitly identify 21/7864 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred. The promulgated instrument BGBl. 2026 I Nr. 371 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -2368,6 +2389,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 619/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 371",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-09T16:51:41.086Z",
@@ -2673,10 +2699,10 @@
     {
       "id": "de-housing-benefit-cuts-2027",
       "title": [
-        "德国住房补贴（Wohngeld）改革草案",
-        "Germany: housing benefit (Wohngeld) reform bill"
+        "德国住房补贴（Wohngeld）改革",
+        "Germany: housing benefit (Wohngeld) reform"
       ],
-      "basis": "The Bundestag report covers the first reading of government bill 21/8284.",
+      "basis": "The Bundestag report covers the first reading of government bill 21/8284. The 11 December vote concerns 21/8284, promulgated in BGBl I 423.",
       "explanations": [
         "de-housing-benefit-cuts-2027"
       ],
@@ -2691,6 +2717,23 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-pa-wohnen-1224418",
           "title": "Sachverständige üben starke Kritik an Wohngeldkürzung",
           "appliesFromExport": "2026-11-04T21:13:22.816Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 423",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
+          "title": "Bundestag stimmt Neuordnung des Wohngeldes zu",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
+          "title": "Bundestag stimmt über Neuordnung des Wohngeldes ab",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T10:23:41.797Z"
@@ -2701,7 +2744,7 @@
         "德国2027年社保计费收入上限",
         "Germany: 2027 social insurance earnings ceilings"
       ],
-      "basis": "The cabinet notice of 7 October announces the 2027 social insurance calculation values regulation that the existing explanation covers.",
+      "basis": "The cabinet notice of 7 October announces the 2027 social insurance calculation values regulation that the existing explanation covers. The promulgated instrument BGBl. 2026 I Nr. 387 records the final text of this legislative proceeding.",
       "explanations": [
         "de-social-insurance-ceilings-2027"
       ],
@@ -2720,6 +2763,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 576/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 387",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:01:36.539Z"
@@ -2727,10 +2775,10 @@
     {
       "id": "de-emergency-care-reform-2026",
       "title": [
-        "德国急诊改革法案（含医保节支法后续修正）",
-        "Germany: emergency care reform bill (with follow-up changes to the health-insurance savings law)"
+        "德国急诊改革法（含医保节支法后续修正）",
+        "Germany: emergency care reform (with follow-up changes to the health-insurance savings law)"
       ],
-      "basis": "Both Bundestag pages concern bill 21/6808: the vote notice, and the hearing on coalition amendments to be adopted with that bill.",
+      "basis": "Both Bundestag pages concern bill 21/6808: the vote notice, and the hearing on coalition amendments to be adopted with that bill. The promulgated instrument BGBl. 2026 I Nr. 383 records the final text of this legislative proceeding.",
       "explanations": [
         "de-emergency-care-reform-2026"
       ],
@@ -2759,6 +2807,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 620/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 383",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:05:47.913Z"
@@ -2849,10 +2902,10 @@
     {
       "id": "de-eeg-reform-2027",
       "title": [
-        "德国可再生能源法（EEG 2027）改革草案",
-        "Germany: renewable energy law (EEG 2027) reform bill"
+        "德国可再生能源法（EEG 2027）改革",
+        "Germany: renewable energy law (EEG 2027) reform"
       ],
-      "basis": "Hearing report on government bill 21/7867.",
+      "basis": "Hearing report on government bill 21/7867. The promulgated instrument BGBl. 2026 I Nr. 426 records the final text of this legislative proceeding.",
       "explanations": [
         "de-eeg-reform-2027"
       ],
@@ -2861,6 +2914,11 @@
           "region": "DE",
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-wirtschaft-stromsektor-1218072",
           "title": "Experten: Beim Ausbau erneuerbarer Energien nicht nachlassen"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 426",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:05:47.913Z"
@@ -2996,10 +3054,10 @@
     {
       "id": "de-terror-victims-commissioner-2026",
       "title": [
-        "德国联邦恐袭受害者专员法草案",
-        "Germany: federal victims’ commissioner bill"
+        "德国联邦受害者专员立法",
+        "Germany: federal victims’ commissioner"
       ],
-      "basis": "Bundestag notice names bill 21/8413; cabinet item is the reply (BR-Drs. 460/26) on the same bill.",
+      "basis": "Bundestag notice names bill 21/8413; cabinet item is the reply (BR-Drs. 460/26) on the same bill. The final debate identifies 21/8413.",
       "explanations": [
         "de-terror-victims-commissioner-2026"
       ],
@@ -3013,6 +3071,12 @@
           "region": "DE",
           "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2455982#top1-06",
           "title": "Entwurf eines Gesetzes über eine Beauftragte oder einen Beauftragten der Bundesregierung für die Anliegen von Betroffenen von terroristischen Straftaten im Inland (Bundesopferbeauftragtengesetz – BOpfBeG); hier: Entwurf einer Gegenäußerung der Bundesregierung zur Stellungnahme des Bundesrates (BR-Drs. 460/26 – Beschluss)"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-opferbeauftragter-1245332",
+          "title": "Bundestag beschließt das Bundesopferbeauftragtengesetz",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:09:13.764Z"
@@ -3093,10 +3157,10 @@
     {
       "id": "de-agriculture-bureaucracy-2026",
       "title": [
-        "德国农业等领域减少官僚程序草案",
-        "Germany: agriculture bureaucracy reduction bill"
+        "德国农业等领域减少官僚程序",
+        "Germany: agriculture bureaucracy reduction"
       ],
-      "basis": "Bundestag notice names bill 21/8408; cabinet item is the reply (BR-Drs. 437/26) on the same bill.",
+      "basis": "Bundestag notice names bill 21/8408; cabinet item is the reply (BR-Drs. 437/26) on the same bill. The promulgated instrument BGBl. 2026 I Nr. 433 records the final text of this legislative proceeding.",
       "explanations": [
         "de-agriculture-bureaucracy-2026"
       ],
@@ -3116,6 +3180,11 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-buerokratieabbau-agrar-1231526",
           "title": "Abgesetzt: Abstimmung über Bürokratierückbau in der Landwirtschaft",
           "appliesFromExport": "2026-11-12T19:26:11.488Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 433",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:09:13.764Z"
@@ -3238,10 +3307,10 @@
     {
       "id": "de-customs-financial-crime-2026",
       "title": [
-        "德国海关改革和打击金融犯罪草案",
-        "Germany: customs reform and financial-crime bill"
+        "德国海关改革和打击金融犯罪",
+        "Germany: customs reform and financial-crime"
       ],
-      "basis": "Bundestag report on bill 21/8282.",
+      "basis": "Bundestag report on bill 21/8282. The promulgated instrument BGBl. 2026 I Nr. 432 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 5 identifies the referral 692/26 for the enacted measure (GESTA D053).",
       "explanations": [
         "de-customs-financial-crime-2026"
       ],
@@ -3262,6 +3331,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-finanzkriminalitaet-1231490",
           "title": "Bundestag billigt Gesetz zur Stärkung der Zollverwaltung",
           "appliesFromExport": "2026-11-12T19:26:11.488Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 432",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 692/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3307,10 +3386,10 @@
     {
       "id": "de-deforestation-free-products-2026",
       "title": [
-        "德国零毁林产品法草案",
-        "Germany: deforestation-free products bill"
+        "德国零毁林产品法",
+        "Germany: deforestation-free products"
       ],
-      "basis": "Bundestag report on bill 21/8278.",
+      "basis": "Bundestag report on bill 21/8278. The promulgated instrument BGBl. 2026 I Nr. 421 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 3 identifies the referral 690/26 for the enacted measure (GESTA F016).",
       "explanations": [
         "de-deforestation-free-products-2026"
       ],
@@ -3325,6 +3404,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-entwaldungsfreie-produkte-1231524",
           "title": "Bundestag beschließt Gesetz über entwaldungsfreie Produkte",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 421",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 690/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3574,7 +3663,7 @@
         "德国监护法强制医疗规定修订",
         "Germany: coercive treatment under guardianship law"
       ],
-      "basis": "Bundestag report on bill 21/7561.",
+      "basis": "Bundestag report on bill 21/7561. The promulgated instrument BGBl. 2026 I Nr. 410 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 12 identifies the referral 699/26 for the enacted measure (GESTA C078).",
       "explanations": [
         "de-guardianship-coercive-treatment-2026"
       ],
@@ -3589,6 +3678,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-betreuungsrecht-1231518",
           "title": "Bundestag beschließt Neuregelung ärztlicher Zwangsmaßnahmen im Betreuungsrecht",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 410",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 699/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3596,10 +3695,10 @@
     {
       "id": "de-ip-address-retention-2026",
       "title": [
-        "德国IP地址保存法草案",
-        "Germany: IP address retention bill"
+        "德国IP地址留存立法",
+        "Germany: IP address retention"
       ],
-      "basis": "Hearing report on bill 21/6581.",
+      "basis": "Hearing report on bill 21/6581. The final debate identifies 21/6581.",
       "explanations": [
         "de-ip-address-retention-2026"
       ],
@@ -3608,6 +3707,12 @@
           "region": "DE",
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-recht-ip-adressspeicherung-1221516",
           "title": "Sachverständige uneins bei geplanter IP-Adressspeicherung "
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "title": "Einführung einer IP-Adressspeicherung beschlossen",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3615,10 +3720,10 @@
     {
       "id": "de-grid-connection-package-2026",
       "title": [
-        "德国电网接入一揽子草案",
+        "德国电网接入改革",
         "Germany: grid connection package"
       ],
-      "basis": "Hearing report on bill 21/7866.",
+      "basis": "Hearing report on bill 21/7866. The promulgated instrument BGBl. 2026 I Nr. 425 records the final text of this legislative proceeding.",
       "explanations": [
         "de-grid-connection-package-2026"
       ],
@@ -3627,6 +3732,11 @@
           "region": "DE",
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-wirtschaft-energiewirtschaftsrecht-1217934",
           "title": "Experten üben heftige Kritik am Redispatch-Vorbehalt"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 425",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3748,10 +3858,10 @@
     {
       "id": "de-electric-vehicle-privileges-2026",
       "title": [
-        "德国电动车优待法延续草案",
+        "德国电动车优待法延续",
         "Germany: electric vehicle privileges law extension"
       ],
-      "basis": "Cabinet reply on the same government bill (BR-Drs. 466/26).",
+      "basis": "Cabinet reply on the same government bill (BR-Drs. 466/26). The promulgated instrument BGBl. 2026 I Nr. 428 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 15 identifies the referral 702/26 for the enacted measure (GESTA J024).",
       "explanations": [
         "de-electric-vehicle-privileges-2026"
       ],
@@ -3760,6 +3870,16 @@
           "region": "DE",
           "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2455982#top1-24",
           "title": "Entwurf eines Gesetzes zur Änderung der Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge sowie damit zusammenhängender straßenverkehrsrechtlicher Vorschriften; hier: Entwurf einer Gegenäußerung der Bundesregierung zur Stellungnahme des Bundesrates (BR-Drs. 466/26 – Beschluss)"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 428",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 702/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3817,10 +3937,10 @@
     {
       "id": "de-knockout-drops-penalty-2026",
       "title": [
-        "德国“迷药”犯罪加重处罚草案",
+        "德国“迷药”犯罪加重处罚",
         "Germany: tougher penalties for knockout drops"
       ],
-      "basis": "Hearing report on bill 21/7560.",
+      "basis": "Hearing report on bill 21/7560. The promulgated instrument BGBl. 2026 I Nr. 396 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 10 identifies the referral 697/26 for the enacted measure (GESTA C079).",
       "explanations": [
         "de-knockout-drops-penalty-2026"
       ],
@@ -3835,6 +3955,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw45-de-k-o-tropfen-1225110",
           "title": "Bundestag beschließt härtere Strafen beim Einsatz von K.-o.-Tropfen",
           "appliesFromExport": "2026-11-12T19:26:11.488Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 396",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 697/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -3861,10 +3991,10 @@
     {
       "id": "de-energy-efficiency-act-2026",
       "title": [
-        "德国能效法改革草案",
+        "德国能效法改革",
         "Germany: energy efficiency act reform"
       ],
-      "basis": "Bundestag report on bill 21/8027.",
+      "basis": "Bundestag report on bill 21/8027. The promulgated instrument BGBl. 2026 I Nr. 437 records the final text of this legislative proceeding.",
       "explanations": [
         "de-energy-efficiency-act-2026"
       ],
@@ -3879,6 +4009,11 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-energieeffizienzrichtlinie-1211306",
           "title": "Beschleunigte Umsetzung der Energieeffizienz­richtlinie beraten",
           "appliesFromExport": "2026-10-10T16:37:38.169Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 437",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-10T15:18:58.703Z"
@@ -4412,7 +4547,7 @@
         "第十二次反限制竞争法修正案",
         "Twelfth GWB amendment"
       ],
-      "basis": "The article explicitly identifies the twelfth GWB amendment and its 21/8302 Bundesrat response. Its opening link incorrectly targets 21/786; the actual bill is 21/7865. Original bill checked; no identity inferred from that erroneous link.",
+      "basis": "The article explicitly identifies the twelfth GWB amendment and its 21/8302 Bundesrat response. Its opening link incorrectly targets 21/786; the actual bill is 21/7865. Original bill checked; no identity inferred from that erroneous link. The promulgated instrument BGBl. 2026 I Nr. 424 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -4422,6 +4557,11 @@
           "region": "DE",
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-gwb-novelle-1211322",
           "title": "Kartellrechtsverfahren sollen effizienter und digitaler werden"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 424",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-11T00:02:07.042Z"
@@ -5614,10 +5754,10 @@
     {
       "id": "de-annual-tax-act-2026",
       "title": [
-        "德国2026年度税法草案",
-        "Germany: 2026 Annual Tax Act bill"
+        "德国2026年度税法",
+        "Germany: 2026 Annual Tax Act"
       ],
-      "basis": "The 62nd cabinet meeting results (14 October) list two formulation aids for coalition amendments to the draft Annual Tax Act 2026 (Entwurf eines Jahressteuergesetzes 2026), the bill printed as Bundestag document 21/8283. The amendments’ content is not public; they are steps of the same bill, not adopted text.",
+      "basis": "The 62nd cabinet meeting results (14 October) list two formulation aids for coalition amendments to the draft Annual Tax Act 2026 (Entwurf eines Jahressteuergesetzes 2026), the bill printed as Bundestag document 21/8283. The amendments’ content is not public; they are steps of the same bill, not adopted text. The promulgated instrument BGBl. 2026 I Nr. 408 records the final text of this legislative proceeding.",
       "explanations": [
         "de-annual-tax-act-2026"
       ],
@@ -5649,6 +5789,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-jahressteuergesetz-1232588",
           "title": "Bundestag beschließt Jahressteuergesetz 2026",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 408",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 693/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-21T17:58:19.854Z"
@@ -6335,10 +6485,10 @@
     {
       "id": "de-cash-register-digital-receipts-2028",
       "title": [
-        "数字小票和电子收银草案",
-        "Digital receipts and electronic tills bill"
+        "数字小票和电子收银",
+        "Digital receipts and electronic tills"
       ],
-      "basis": "The finance ministry release of 23 September announces the cabinet bill whose first reading is item 28 of the Bundestag agenda for 6 November; the titles match.",
+      "basis": "The finance ministry release of 23 September announces the cabinet bill whose first reading is item 28 of the Bundestag agenda for 6 November; the titles match. The promulgated instrument BGBl. 2026 I Nr. 412 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -6363,6 +6513,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 585/26(B)",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 412",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-10-30T17:11:49.248Z"
@@ -6426,10 +6581,10 @@
     {
       "id": "de-budget-accompanying-act-2027",
       "title": [
-        "德国2027年预算配套法草案",
-        "Germany: 2027 budget accompanying bill"
+        "德国2027年预算配套法",
+        "Germany: 2027 budget accompanying"
       ],
-      "basis": "Cabinet item 1-02 of the 62nd meeting is the government reply to the Bundesrat opinion on this bill (BR-Drs. 442/26), which the explanation covers. The Budget Committee recommendation and report BT-Drs. 21/9241 and the Bundestag article of 23 November on referring the bill back to the committee concern the same bill (21/7860). The Budget Committee recommendation BT-Drs. 21/9408 of 25 November, the Bundestag article on the adoption of 27 November and Bundesrat document 688/26 (the adopted act sent for the second passage) concern the same bill.",
+      "basis": "Cabinet item 1-02 of the 62nd meeting is the government reply to the Bundesrat opinion on this bill (BR-Drs. 442/26), which the explanation covers. The Budget Committee recommendation and report BT-Drs. 21/9241 and the Bundestag article of 23 November on referring the bill back to the committee concern the same bill (21/7860). The Budget Committee recommendation BT-Drs. 21/9408 of 25 November, the Bundestag article on the adoption of 27 November and Bundesrat document 688/26 (the adopted act sent for the second passage) concern the same bill. The promulgated instrument BGBl. 2026 I Nr. 393 records the final text of this legislative proceeding.",
       "explanations": [
         "de-budget-accompanying-act-2027"
       ],
@@ -6464,6 +6619,16 @@
           "region": "DE",
           "officialId": "BR-Drs. 688/26",
           "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 393",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BT-Drs. 21/7860",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-11-02T21:27:52.633Z"
@@ -6832,10 +6997,10 @@
     {
       "id": "de-bt-building-code-upgrade",
       "title": [
-        "建筑法典“升级”：城市规划和空间规划法现代化法案（21/6588）",
-        "Building Code “upgrade”: bill modernising urban and spatial planning law (21/6588)"
+        "德国城市建设和空间规划法改革",
+        "German urban development and spatial planning reform"
       ],
-      "basis": "The agenda preview and the notice that the vote was removed concern the same government bill, BT-Drs. 21/6588.",
+      "basis": "The agenda preview and the notice that the vote was removed concern the same government bill, BT-Drs. 21/6588. The promulgated instrument BGBl. 2026 I Nr. 436 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -6847,6 +7012,11 @@
           "region": "DE",
           "officialId": "BT-Drs. 21/6588",
           "appliesFromExport": "2026-11-12T19:26:11.488Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 436",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-11-12T19:26:11.488Z"
@@ -6946,7 +7116,7 @@
         "德国情报机构法改革",
         "Germany: intelligence services law reform"
       ],
-      "basis": "The Bundestag report of 13 November names the government bill on the reform of intelligence services law (21/7868, 21/8295) that the cabinet adopted on 12 August, the subject of the explanation.",
+      "basis": "The Bundestag report of 13 November names the government bill on the reform of intelligence services law (21/7868, 21/8295) that the cabinet adopted on 12 August, the subject of the explanation. The promulgated instrument BGBl. 2026 I Nr. 429 records the final text of this legislative proceeding. Bundesrat sitting 1071 item 7 identifies the referral 694/26 for the enacted measure (GESTA B057).",
       "explanations": [
         "de-intelligence-reform-august-2026"
       ],
@@ -6956,6 +7126,16 @@
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
           "title": "Bundestag beschließt Reform des Nachrichtendienstrechts",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 429",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 694/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -6966,7 +7146,7 @@
         "德国父母津贴和孕产保护改革",
         "Germany: parental allowance and maternity protection reform"
       ],
-      "basis": "The federal government page of 13 November announces the cabinet decision that the explanation covers. BR 675/26 and BT 21/9748 are the government parental allowance and maternity protection bill. The cover letter in 21/9748 records referral to the Bundesrat.",
+      "basis": "The federal government page of 13 November announces the cabinet decision that the explanation covers. BR 675/26 and BT 21/9748 are the government parental allowance and maternity protection bill. The cover letter in 21/9748 records referral to the Bundesrat. The Bundestag notice names 21/9748 and the Bundesrat opinion identifies 675/26.",
       "explanations": [
         "de-elterngeld-reform-2027"
       ],
@@ -6986,6 +7166,17 @@
           "region": "DE",
           "officialId": "BT-Drs. 21/9748",
           "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 675/26 (Beschluss)",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1244930",
+          "title": "Reform von Elterngeld und Mutterschutz",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -7465,11 +7656,11 @@
     {
       "id": "de-st-kita-sibling-rule-2027",
       "title": [
-        "萨安州多子女托育费减免到期后怎么办：四份草案和一项动议",
-        "Saxony-Anhalt: what happens when the Kita sibling rule expires — four bills and a motion"
+        "萨安州多子女托费减免延期",
+        "Saxony-Anhalt sibling fee relief extension"
       ],
       "appliesFromExport": "2026-11-21T06:08:31.000Z",
-      "basis": "All five Landtag documents expressly address the expiry of the sibling rule in § 13(4) KiFöG LSA on 31 December 2026. They are competing proposals with different end dates, not versions of one bill; each keeps its own sponsor and stage.",
+      "basis": "The five initial Landtag documents expressly address the expiry of the sibling rule in § 13(4) KiFöG LSA on 31 December 2026. They are competing proposals with different end dates, not versions of one bill; each keeps its own sponsor and stage. The Landtag identifies the AfD/BSW extension under item 3. Committee reports 9/152–155 identify 9/44, 9/71, 9/91 and 9/63 respectively for joint debate.",
       "documents": [
         {
           "region": "DE-ST",
@@ -7495,6 +7686,32 @@
           "region": "DE-ST",
           "officialId": "Landtag LSA Drs. 9/62",
           "appliesFromExport": "2026-11-21T06:08:31.000Z"
+        },
+        {
+          "region": "DE-ST",
+          "url": "https://www.landtag.sachsen-anhalt.de/artikel/geschwisterbonus-bis-2028-verlaengert",
+          "title": "Geschwisterbonus bis Ende 2028 verlängert",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE-ST",
+          "officialId": "Landtag LSA Drs. 9/152",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE-ST",
+          "officialId": "Landtag LSA Drs. 9/153",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE-ST",
+          "officialId": "Landtag LSA Drs. 9/154",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE-ST",
+          "officialId": "Landtag LSA Drs. 9/155",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "explanations": [
@@ -7793,7 +8010,7 @@
         "Germany: Federal Budget Act 2027"
       ],
       "appliesFromExport": "2026-11-30T19:51:11.000Z",
-      "basis": "The Bundestag articles on the second reading (24–27 November) and the final vote of 27 November and Bundesrat document 687/26 all concern the Budget Act 2027 (BT-Drs. 21/7300).",
+      "basis": "The Bundestag articles on the second reading (24–27 November) and the final vote of 27 November and Bundesrat document 687/26 all concern the Budget Act 2027 (BT-Drs. 21/7300). The promulgated instrument BGBl. 2026 I Nr. 394 records the final text of this legislative proceeding.",
       "documents": [
         {
           "region": "DE",
@@ -7809,6 +8026,11 @@
           "region": "DE",
           "officialId": "BR-Drs. 687/26",
           "appliesFromExport": "2026-11-30T19:51:11.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 394",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ]
     },
@@ -8030,13 +8252,24 @@
         "Germany: fuel price cap"
       ],
       "appliesFromExport": "2026-12-09T21:38:05.000Z",
-      "basis": "The cabinet report of 2 December is the source of the explanation.",
+      "basis": "The cabinet report of 2 December is the source of the explanation. The cabinet and BGBl I 431 identify the KHPV implementing the fuel cap. The omnibus act remains with the cash register legislation.",
       "documents": [
         {
           "region": "DE",
           "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/spritpreisdeckel-beschlossen-2463468",
           "title": "Kabinett beschließt Kraftstoffhöchstpreisgesetz und Höchstpreisverordnung (Spritpreisdeckel ab Januar 2027)",
           "appliesFromExport": "2026-12-09T21:38:05.000Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 431",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2466770",
+          "title": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen (Kraftstoffhöchstpreisverordnung - KHPV)",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
         }
       ],
       "explanations": [
@@ -8188,6 +8421,242 @@
         }
       ],
       "appliesFromExport": "2026-12-11T22:30:34.747Z"
+    },
+    {
+      "id": "de-wage-january-2027",
+      "title": [
+        "德国法定最低工资",
+        "German statutory minimum wage"
+      ],
+      "basis": "BMAS confirms the second rate in section 1 of MiLoV5.",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/mindestlohn-steigt-zum-ersten-januar-2027.html",
+          "title": "Mindestlohn steigt zum 1. Januar 2027",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ],
+      "explanations": [
+        "de-minimum-wage-2026"
+      ]
+    },
+    {
+      "id": "de-medreg-2026",
+      "title": [
+        "德国医疗登记系统立法",
+        "German medical registers legislation"
+      ],
+      "basis": "The BMG and Bundestag announcements both describe the medical register vote on 18 December.",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-medizinregistergesetz",
+          "title": "Bundestag beschließt Medizinregistergesetz",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640",
+          "title": "Bundestag beschließt Stärkung von Medizinregistern",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-post-2026",
+      "title": [
+        "联邦邮政机构法修订",
+        "Federal Post Agency Act amendment"
+      ],
+      "basis": "The finance ministry identifies the cabinet bill amending the Bundesanstalt-Post-Gesetz.",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_VII/21_Legislaturperiode/2026-12-18-bundesanstalt-post-gesetz/0-Gesetz.html",
+          "title": "Entwurf eines Gesetzes zur Änderung des Bundesanstalt-Post-Gesetzes",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2466770",
+          "title": "Entwurf eines Gesetzes zur Änderung des Bundesanstalt-Post-Gesetzes",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-itz-2026",
+      "title": [
+        "联邦信息技术职责调整",
+        "Reorganisation of federal IT responsibilities"
+      ],
+      "basis": "The finance ministry identifies the cabinet bill on federal and tax administration IT jurisdiction.",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_Z/21_Legislaturperiode/2026-12-17-ITZBundG/0-Gesetz.html",
+          "title": "Entwurf eines Gesetzes zur Neuregelung der Zuständigkeiten für die Informationstechnik des Bundes sowie der Bundesfinanzverwaltung",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinettssitzungen/bundeskabinett-ergebnisse-2466770",
+          "title": "Entwurf eines Gesetzes zur Neuregelung der Zuständigkeiten für die Informationstechnik des Bundes sowie der Bundesfinanzverwaltung",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-animal-protection-2026",
+      "title": [
+        "动物保护与饲养标识修法",
+        "Animal protection and husbandry labelling"
+      ],
+      "basis": "Bundesrat sitting 1071 item 2 identifies 689/26 as the parliamentary step for BGBl. 2026 I Nr. 422 (F013).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 689/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 422",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-mother-child-2026",
+      "title": [
+        "母亲与儿童基金会设立法第五次修订",
+        "Fifth Mother and Child Foundation Act amendment"
+      ],
+      "basis": "Bundesrat sitting 1071 item 4 identifies 691/26 as the parliamentary step for BGBl. 2026 I Nr. 397 (I011).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 691/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 397",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-auditors-2026",
+      "title": [
+        "审计师执业法现代化",
+        "Modernisation of auditors’ professional rules"
+      ],
+      "basis": "Bundesrat sitting 1071 item 16 identifies 703/26 as the parliamentary step for BGBl. 2026 I Nr. 398 (E001).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 703/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 398",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-erp-2026",
+      "title": [
+        "2027年ERP专项基金财务计划",
+        "2027 ERP special fund financial plan"
+      ],
+      "basis": "Bundesrat sitting 1071 item 17 identifies 704/26 as the parliamentary step for BGBl. 2026 I Nr. 395 (E047).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 704/26",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 395",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-air-navigation-office-2026",
+      "title": [
+        "联邦空中交通管制监管局改革",
+        "Federal air navigation supervisory office reform"
+      ],
+      "basis": "Bundesrat sitting 1070 item 11 identifies 625/26 as the parliamentary step for BGBl. 2026 I Nr. 373 (J025).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 625/26(B)",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 373",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-compensation-68-2026",
+      "title": [
+        "联邦赔偿法第172条第68号实施条例",
+        "68th implementation ordinance under section 172 of the Federal Compensation Act"
+      ],
+      "basis": "Bundesrat sitting 1070 item 49 identifies 569/26 as the parliamentary step for BGBl. 2026 I Nr. 413 (section 172, ordinance 68).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 569/26(B)",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 413",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "de-aviation-security-2026",
+      "title": [
+        "国家航空安保计划条例",
+        "National aviation security programme ordinance"
+      ],
+      "basis": "Bundesrat sitting 1070 item 50 identifies 432/26 as the parliamentary step for BGBl. 2026 I Nr. 430 (NLspV).",
+      "appliesFromExport": "2027-01-01T10:21:54.575Z",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BR-Drs. 432/26(B)",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 430",
+          "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
     }
   ]
 }

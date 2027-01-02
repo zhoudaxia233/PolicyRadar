@@ -566,21 +566,21 @@ export default function Home() {
             <ThemeIcon size={17} />
           </button>
         </div>
+        <div className="impact-controls">
+          <p className="mobile-updated">
+            <span>{cname}</span>
+            {updatedStamp('')}
+          </p>
+          {view !== 'sources' && <button type="button" className="impact-switch" role="switch"
+            aria-checked={personal} onClick={() => setPersonal(value => !value)}>
+            {tr("直接影响个人")}
+            <span aria-hidden="true" />
+          </button>}
+        </div>
       </header>
       <main id="main">
-        <p className="mobile-updated">
-          <span>{cname}</span>
-          {updatedStamp('')}
-        </p>
         <div className="page-heading">
-          <div className="heading-controls">
-            <h1>{title}</h1>
-            {view !== 'sources' && <button type="button" className="impact-switch" role="switch"
-              aria-checked={personal} onClick={() => setPersonal(value => !value)}>
-              <span aria-hidden="true" />
-              {tr("直接影响个人")}
-            </button>}
-          </div>
+          <h1>{title}</h1>
           {upcoming[0] && <button className="next-chip" onClick={() => open(upcoming[0])}>
             <span className="next-date">
               <small>

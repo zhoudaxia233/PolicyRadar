@@ -137,6 +137,7 @@ export const messages = {
   "地区": "Region",
   "· 全部": " · All",
   "领域": "Area",
+  "直接影响个人": "Direct impact on individuals",
   "全部领域": "All areas",
   "移除标签：{0}": "Remove tag: {0}",
   "{0} 条官方进展记录（同一政策可有多条）": "{0} official records (a policy may have several)",

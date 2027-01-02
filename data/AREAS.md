@@ -70,3 +70,14 @@ After every intake update that adds or changes explanations:
 A matter explained in several regions (for example two states running the same
 pilot) counts once in the country's bars and once in each of those regions'
 heatmap rows, matching the sidebar's region counts.
+
+## Direct impact on individuals
+
+For each new or revised explanation, review the affected people and the actual
+change. Set its ID in `personal-impact.json` to true for a concrete change in
+personal rights, obligations, pay, bills, benefits, privacy or access to services.
+Include proposals and closed versions according to what they would change.
+Use false for institutional or business measures with only indirect effects,
+such as possible cost pass-through. Keep all versions of a matter consistent.
+Like areas, this filter includes linked official records and omits unclassified
+matters. It does not determine eligibility for a particular reader.

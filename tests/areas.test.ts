@@ -113,3 +113,31 @@ test('areas are 领域 / Area and tags 标签 / Tag in both languages, never top
   if(zh.includes('领域'))assert.match(en,/\barea/i,zh);
  }
 });
+
+test('personal impact is reviewed per explanation and consistent within each matter',()=>{
+ const impact=read('data/personal-impact.json');
+ assert.deepEqual(Object.keys(impact).sort(),data.policies.map(p=>p.id).sort());
+ for(const value of Object.values(impact))assert.equal(typeof value,'boolean');
+ for(const t of topics)assert(new Set(t.policyIds.map(id=>impact[id])).size<=1,t.id);
+});
+
+test('direct impact follows grouped records, filters and shared links',()=>{
+ const url='?view=all&personal=1';
+ const result=list(url);
+ const ids=result.cards.map(c=>c.policy.id);
+ assert(ids.includes('de-rent-cap-2029'));
+ assert(ids.includes('de-minimum-wage-2026'));
+ assert(result.cards.some(c=>c.members?.some(p=>p.id==='de-crypto-holding-proposal')));
+ assert(!ids.includes('de-belgium-police-treaty-2026'));
+ assert(list('?view=all').cards.some(c=>c.policy.id==='de-belgium-police-treaty-2026'));
+ assert.equal(result.raw.length,0);
+ assert.equal(result.count,result.cards.length);
+ const housing=list(url+'&area=housing&tag=租房');
+ assert(housing.count>0);
+ assert(housing.cards.every(c=>areaOf[c.policy.id]==='housing'));
+ const progress=list('?view=intake&personal=1');
+ assert.equal(progress.count,progress.progressGroups.length);
+ assert(progress.progressGroups.some(g=>g.policyIds.includes('de-crypto-holding-proposal')&&g.records.length>1));
+ assert.equal(filterSearch(url,{...readFilters(url),personal:false}),'?view=all');
+ assert.deepEqual(readFilters(filterSearch('',readFilters(url))),readFilters(url));
+});

@@ -81,6 +81,13 @@ h1,h2,h3,h4,p{margin:0}
 main{padding:20px 28px 16px;max-width:1500px;margin:auto}
 
 .page-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:14px}
+.heading-controls{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.impact-switch{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0;color:var(--text-2);font-size:14px;font-weight:600}
+.impact-switch span{display:flex;align-items:center;width:34px;height:20px;padding:3px;border-radius:20px;background:var(--muted)}
+.impact-switch span::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--surface)}
+.impact-switch[aria-checked=true]{color:var(--accent)}
+.impact-switch[aria-checked=true] span{justify-content:flex-end;background:var(--accent)}
+.impact-switch[aria-checked=true] span::before{background:var(--accent-ink)}
 h1{font-size:22px;letter-spacing:-.02em;font-weight:720;line-height:1.35;text-wrap:balance}
 .next-chip{display:flex;gap:10px;align-items:center;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 12px 6px 6px;max-width:380px;font-size:13px;font-weight:600;line-height:1.5}
 .next-chip:hover{border-color:var(--accent)}
@@ -448,7 +455,7 @@ dialog.drawer::backdrop{background:var(--backdrop)}
  .topbar .breadcrumb{display:none}
  :root:not([lang="zh-CN"]) .nav-short{font-size:10px;line-height:1.2}
 }
-@media(max-width:380px){.mobile-brand{font-size:13px}.topbar{padding:0 10px}.top-actions{gap:4px}}
+@media(max-width:380px){.mobile-brand{font-size:13px}.topbar{padding:0 8px;gap:4px}.top-actions{gap:4px}}
 .breadcrumb{overflow:visible;overflow-wrap:normal}
 .crumb-view{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .crumb-country{flex-shrink:0}
@@ -482,3 +489,9 @@ dialog.drawer::backdrop{background:var(--backdrop)}
 .matter-explanations button:hover,.matter-explanations button.current{border-color:var(--accent)}
 .matter-explanations button>span:nth-child(2){flex:1;min-width:0}
 .matter-explanations .badge{flex:none}
+@media(max-width:600px){
+ .matter-explanations{grid-template-columns:minmax(0,1fr)}
+ .matter-explanations button{flex-wrap:wrap;overflow-wrap:anywhere}
+ .matter-explanations button>span:nth-child(2){flex-basis:70%}
+ .matter-explanations .badge{max-width:100%}
+}

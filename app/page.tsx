@@ -13,7 +13,7 @@ import { LanguageSwitch } from './language-switch';
 import { CompactSelect } from './compact-select';
 import { archiveUrl } from '../lib/archive-url';
 import { readNavigation, navigationSearch } from '../lib/domain/navigation';
-import { selectListing, countrySourceUrls, timelineEvents } from '../lib/domain/listing';
+import { affectsIndividuals, selectListing, countrySourceUrls, timelineEvents } from '../lib/domain/listing';
 import { translator, readLocale, localeSearch, languageTags, formatDate, formatTimestamp, originalRegionName, regionName, countryName as localizedCountryName, type Locale } from '../lib/i18n/index';
 import { contentText, localizePolicy, localizeIntake, searchText, emptyLocalization, keyDateLabel, type ContentCatalog } from '../lib/i18n/content';
 import { mergeSiteData, type SiteShell, type CountryBundle } from '../lib/site-data';
@@ -86,6 +86,7 @@ export default function Home() {
   const [view, setView] = useState('adopted'), [region, setRegion] = useState('all'), [query, setQuery] = useState(''), [selectedId, setSelectedId] = useState<string | null>(null), [busy, setBusy] = useState(false), [rawOpen, setRawOpen] = useState(false), [reviewedOpen, setReviewedOpen] = useState(false);
   const canonicalIntake: IntakeData = site?.intake ?? noIntake;
   const [tags, setTags] = useState<string[]>([]), [filtersReady, setFiltersReady] = useState(false);
+  const [personal, setPersonal] = useState(false);
   const [area, setArea] = useState('all'), areaOf = site?.areas ?? noAreas;
   const [country, setCountry] = useState<string>(countries[0].id), [theme, setTheme] = useState<Theme>('system');
   const loading = !site || !bundles[country] || (locale === 'en' && !catalogs[country]);
@@ -139,6 +140,7 @@ export default function Home() {
     setQuery(f.query);
     setTags(f.tags);
     setArea(f.area);
+    setPersonal(!!f.personal);
     setFiltersReady(true);
   }
   const [today, setToday] = useState(berlinToday);
@@ -196,10 +198,10 @@ export default function Home() {
   }, []);
   useEffect(() => {
     if (!filtersReady || loading) return;
-    const search = navigationSearch(location.search, { view, country, region, query, tags, area, selectedId });
+    const search = navigationSearch(location.search, { view, country, region, query, tags, area, personal, selectedId });
     if (search !== location.search) history[navigationMode.current === 'replace' ? 'replaceState' : 'pushState'](null, '', location.pathname + search + location.hash);
     navigationMode.current = 'push';
-  }, [view, country, region, query, tags, area, selectedId, filtersReady, loading]);
+  }, [view, country, region, query, tags, area, personal, selectedId, filtersReady, loading]);
   useEffect(() => {
     const r = document.documentElement;
     if (theme === 'system') delete r.dataset.theme; else r.dataset.theme = theme;
@@ -232,6 +234,7 @@ export default function Home() {
     setTags([]);
     setRegion('all');
     setArea('all');
+    setPersonal(false);
   };
   const scoped = useMemo(() => items.filter(p => countryOf(p.region) === country), [items, country]);
   const countryInfo = countries.find(c => c.id === country) ?? countries[0];
@@ -255,7 +258,7 @@ export default function Home() {
   }, [country]);
   // Typing stays responsive: results and counts follow the query once React has time to recompute them.
   const listedQuery = useDeferredValue(query);
-  const filters = useMemo(() => ({ view, country, region, query: listedQuery, tags, area }), [view, country, region, listedQuery, tags, area]);
+  const filters = useMemo(() => ({ view, country, region, query: listedQuery, tags, area, personal }), [view, country, region, listedQuery, tags, area, personal]);
   const listing = useMemo(() => selectListing(items, intake.records, filters, matchText, today, topics, dispositions, areaOf), [items, intake.records, filters, matchText, today, topics, dispositions, areaOf]);
   const reviewedGroups = useMemo(() => groupRecords(listing.reviewed, []), [listing.reviewed]);
   // The chart counts every list filter except the area itself; its region rows also ignore the region filter.
@@ -273,7 +276,7 @@ export default function Home() {
   // Each count is computed once per filter change; the sidebar and region menu share the same result.
   const viewCounts = useMemo(() => new Map(['intake', 'adopted', 'pending', 'all'].map(target => [target, selectListing(items, intake.records, { ...filters, view: target }, matchText, today, topics, dispositions, areaOf).count])), [items, intake.records, filters, matchText, today, topics, dispositions, areaOf]);
   const viewCount = (target: string) => viewCounts.get(target);
-  const upcoming = scoped.filter(p => p.nextDate && p.nextDate >= today).sort((a, b) => a.nextDate!.localeCompare(b.nextDate!));
+  const upcoming = scoped.filter(p => (!personal || affectsIndividuals(p)) && p.nextDate && p.nextDate >= today).sort((a, b) => a.nextDate!.localeCompare(b.nextDate!));
   const regionCounts = useMemo(() => new Map(['all', ...regions.filter(r => countryOf(r.id) === filters.country).map(r => r.id)].map(id => [id, selectListing(items, intake.records, { ...filters, region: id, view: filters.view === 'sources' ? 'all' : filters.view }, matchText, today, topics, dispositions, areaOf).count])), [items, intake.records, filters, matchText, today, topics, dispositions, areaOf]);
   const regionCount = (id: string) => regionCounts.get(id) ?? 0;
   // Like the region menu, each area option shows the list count that choosing it produces.
@@ -300,7 +303,7 @@ export default function Home() {
   </button>;
   const activeSourceUrls = countrySourceUrls(country, items, intake.records, status.discovery ?? []);
   const activeChecks = status.checks.filter(c => activeSourceUrls.has(c.url));
-  const filtering = !!(query || tags.length || region !== 'all' || area !== 'all');
+  const filtering = !!(personal || query || tags.length || region !== 'all' || area !== 'all');
   const { scheduled, happened } = timelineEvents(visible, today);
   async function refresh() {
     setBusy(true);
@@ -570,10 +573,13 @@ export default function Home() {
           {updatedStamp('')}
         </p>
         <div className="page-heading">
-          <div>
-            <h1>
-              {title}
-            </h1>
+          <div className="heading-controls">
+            <h1>{title}</h1>
+            {view !== 'sources' && <button type="button" className="impact-switch" role="switch"
+              aria-checked={personal} onClick={() => setPersonal(value => !value)}>
+              <span aria-hidden="true" />
+              {tr("直接影响个人")}
+            </button>}
           </div>
           {upcoming[0] && <button className="next-chip" onClick={() => open(upcoming[0])}>
             <span className="next-date">

@@ -37,7 +37,13 @@ test('elapsed dates are cleared or advanced without rewriting history',()=>{
  // nl-tax-plan-2027 is checked at its 28 October version (v2); the House vote of 12 November later set a new next step.
  for(const id of ['fr-property-tax-deadlines-2026','fr-payroll-tax-october-deadline-2026','nl-tax-plan-2027']){const p=id==='nl-tax-plan-2027'?revisionAt(id,2):latest(id);assert.equal(p.nextDate,null,id);
   for(const e of (id==='nl-tax-plan-2027'?revisionAt(id,1):previous(id)).events)assert.deepEqual(p.events.find(x=>x.id===e.id),e,id);}
- assert.equal(latest('it-work-entry-applications-2027').nextDate,'2026-12-07');
+ const workEntry='it-work-entry-applications-2027';
+ assert.equal(revisionAt(workEntry,2).nextDate,'2026-12-07');
+ const filing=revisionAt(workEntry,4);
+ assert.equal(filing.nextDate,'2027-01-12');
+ assert.equal(filing.nextKind,'scheduled');
+ assert.match(filing.nextLabel,/农业/);
+ for(const e of revisionAt(workEntry,3).events)assert.deepEqual(filing.events.find(x=>x.id===e.id),e);
  assert.equal(latest('ch-efta-malaysia-referendum-2026').nextDate,'2027-02-28');
  assert.equal(latest('fr-finance-bill-2027').phase,'pending');
 });

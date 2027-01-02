@@ -2062,57 +2062,57 @@
   },
   {
     "url": "https://www.whitehouse.gov/presidential-actions/",
-    "checked_at": "2026-12-11T22:24:24.900Z",
-    "last_success_at": "2026-11-04T20:52:30.257Z",
-    "hash": "03fad26fe6a6d13d89f3e039b5a5ff28acc13c53a7dcb98e4aec7da64f3e1c7e",
-    "snapshot_key": "sources/b38aed7750e779a712fab1dd0e26ef0443ab246453a324c19099ddc1e63792d0/03fad26fe6a6d13d89f3e039b5a5ff28acc13c53a7dcb98e4aec7da64f3e1c7e.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.whitehouse.gov"
+    "checked_at": "2027-01-02T18:33:11.168Z",
+    "last_success_at": "2027-01-02T18:33:11.168Z",
+    "hash": "14cd63256a88a13f49d951ef1a13437f7e959d632ffb9af41e9d2ab5194c8fb5",
+    "snapshot_key": "sources/b38aed7750e779a712fab1dd0e26ef0443ab246453a324c19099ddc1e63792d0/14cd63256a88a13f49d951ef1a13437f7e959d632ffb9af41e9d2ab5194c8fb5.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.congress.gov/",
-    "checked_at": "2026-12-11T22:24:24.900Z",
+    "checked_at": "2027-01-02T18:33:11.165Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.congress.gov"
+    "error": "HTTP 403"
   },
   {
     "url": "https://www.govinfo.gov/app/collection/PLAW/",
-    "checked_at": "2026-12-11T22:24:24.900Z",
+    "checked_at": "2027-01-02T18:33:11.439Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.govinfo.gov"
+    "error": "Script shell, see separate render"
   },
   {
     "url": "https://www.govinfo.gov/app/collection/FR",
-    "checked_at": "2026-12-11T22:24:24.901Z",
+    "checked_at": "2027-01-02T18:33:11.458Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.govinfo.gov"
+    "error": "Script shell, see separate render"
   },
   {
     "url": "https://uscode.house.gov/",
-    "checked_at": "2026-12-11T22:24:24.901Z",
+    "checked_at": "2027-01-02T18:33:11.430Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND uscode.house.gov"
+    "error": "Navigation redirect, followed to browse.html"
   },
   {
     "url": "https://www.ecfr.gov/",
-    "checked_at": "2026-12-11T22:24:24.902Z",
+    "checked_at": "2027-01-02T18:33:12.127Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.ecfr.gov"
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.alabama.gov/",
@@ -2827,12 +2827,12 @@
   },
   {
     "url": "https://www.irs.gov/newsroom",
-    "checked_at": "2026-12-11T22:24:24.902Z",
-    "last_success_at": "2026-10-08T20:49:10.836Z",
-    "hash": "2a16707640f58ce22278f233d8bbad68f7a8e0b5784d58ca2c9ab7942081ab0e",
-    "snapshot_key": "sources/7e0e25b06cbcd28ce7ee72d42e9918e9657c96834779a02e3a87fa3547cc71d8/2a16707640f58ce22278f233d8bbad68f7a8e0b5784d58ca2c9ab7942081ab0e.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.irs.gov"
+    "checked_at": "2027-01-02T18:33:12.107Z",
+    "last_success_at": "2027-01-02T18:33:12.107Z",
+    "hash": "e50fb5919fd7cc9fbc8dd14acb65f6b5bfebdcf186409162d0daa5d521e8efe2",
+    "snapshot_key": "sources/7e0e25b06cbcd28ce7ee72d42e9918e9657c96834779a02e3a87fa3547cc71d8/e50fb5919fd7cc9fbc8dd14acb65f6b5bfebdcf186409162d0daa5d521e8efe2.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.ssa.gov/news/en/press/releases/",
@@ -2854,8 +2854,8 @@
   },
   {
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20264.htm",
-    "checked_at": "2026-10-08T20:49:11.015Z",
-    "last_success_at": "2026-10-08T20:49:11.015Z",
+    "checked_at": "2027-01-02T18:33:27.387Z",
+    "last_success_at": "2027-01-02T18:33:27.387Z",
     "hash": "bbc62b15c83fadd7f0904bd28e326b75e77d055faa7846920ae3686b97dd240e",
     "snapshot_key": "sources/a5c7ca8af997b078f4942c2ff9013c11b24425a7ea4c00ad61b091e43cdc4eed/bbc62b15c83fadd7f0904bd28e326b75e77d055faa7846920ae3686b97dd240e.html",
     "changed": 0,
@@ -2863,20 +2863,20 @@
   },
   {
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20277.htm",
-    "checked_at": "2026-10-08T20:49:11.030Z",
-    "last_success_at": "2026-10-08T20:49:11.030Z",
-    "hash": "56f2128fd132b134acd1a14f6aa725cf2b8b2eeea0cf37fb2e91d043b97a1456",
-    "snapshot_key": "sources/1a4ef49f9aaaf7d74563b3b58fc2703f40ba69362aa5410d8fb9547d0a4cc599/56f2128fd132b134acd1a14f6aa725cf2b8b2eeea0cf37fb2e91d043b97a1456.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:27.650Z",
+    "last_success_at": "2027-01-02T18:33:27.650Z",
+    "hash": "318560599d5ba9d3cdbc74ad1e4326984217ab28a03aa915b863eef15dda0bd1",
+    "snapshot_key": "sources/1a4ef49f9aaaf7d74563b3b58fc2703f40ba69362aa5410d8fb9547d0a4cc599/318560599d5ba9d3cdbc74ad1e4326984217ab28a03aa915b863eef15dda0bd1.html",
+    "changed": 1,
     "error": null
   },
   {
     "url": "https://www.whitehouse.gov/presidential-actions/2026/10/emergency-tax-relief-on-diesel-fuel/",
-    "checked_at": "2026-10-23T21:08:50.000Z",
-    "last_success_at": "2026-10-23T21:08:50.000Z",
-    "hash": "d4256ae32f59005689539a735bcd6d6edb4ff5b7497328965c0464a38dd92f51",
-    "snapshot_key": "sources/2ce97b87f7862ab0468b56c470005949443712c772cbdd4247a0056acb4a0711/d4256ae32f59005689539a735bcd6d6edb4ff5b7497328965c0464a38dd92f51.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:27.716Z",
+    "last_success_at": "2027-01-02T18:33:27.716Z",
+    "hash": "e411320c002a4446c355ad78351311a6e4b7bd5f632783893cfd05b7ea7339bf",
+    "snapshot_key": "sources/2ce97b87f7862ab0468b56c470005949443712c772cbdd4247a0056acb4a0711/e411320c002a4446c355ad78351311a6e4b7bd5f632783893cfd05b7ea7339bf.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -3889,11 +3889,11 @@
   },
   {
     "url": "https://www.irs.gov/newsroom/the-trump-administration-advances-the-establishment-of-americas-first-nationwide-school-choice-program",
-    "checked_at": "2026-10-08T20:50:22.167Z",
-    "last_success_at": "2026-10-08T20:50:22.167Z",
-    "hash": "a6ec85db859dec511d8be2c92ad137e430a8f5e178630226354b7b13f9eb0af1",
-    "snapshot_key": "sources/ca85cd0f536d283130280df59f3bab6f76eda74ec4ae3111af167877c74d8189/a6ec85db859dec511d8be2c92ad137e430a8f5e178630226354b7b13f9eb0af1.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:28.037Z",
+    "last_success_at": "2027-01-02T18:33:28.037Z",
+    "hash": "64918b31a76c5992789f1a2cec1a8ee2bcfbb0ea06ec935cd065511c38488f5b",
+    "snapshot_key": "sources/ca85cd0f536d283130280df59f3bab6f76eda74ec4ae3111af167877c74d8189/64918b31a76c5992789f1a2cec1a8ee2bcfbb0ea06ec935cd065511c38488f5b.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -3961,8 +3961,8 @@
   },
   {
     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
-    "checked_at": "2026-10-08T20:51:07.775Z",
-    "last_success_at": "2026-10-08T20:51:07.775Z",
+    "checked_at": "2027-01-02T18:33:27.890Z",
+    "last_success_at": "2027-01-02T18:33:27.890Z",
     "hash": "84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d",
     "snapshot_key": "sources/3c9f3d9416dac4cb19c77b71b6b1940fd53e4df87e7367c82ee781a9a67b7bbe/84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d.html",
     "changed": 0,
@@ -4222,10 +4222,10 @@
   },
   {
     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-digitale-identitaeten-gesetz-1223586",
-    "checked_at": "2026-10-18T14:28:12.282051Z",
-    "last_success_at": "2026-10-18T14:28:12.282051Z",
-    "hash": "3289d83c5909fa7a21118f082a01a3e7b689dca5012b28a483eef73f4b86834b",
-    "snapshot_key": "sources/c6d5722039f66fd0733c3b64dd35cd4c022d4e4e647dd0728401a061283acd8b/3289d83c5909fa7a21118f082a01a3e7b689dca5012b28a483eef73f4b86834b.html",
+    "checked_at": "2027-01-02T18:33:29.441Z",
+    "last_success_at": "2027-01-02T18:33:29.441Z",
+    "hash": "17bafe32f0f855836de136433e1ea63a58034dd09234d52236d6d2533afd1f53",
+    "snapshot_key": "sources/c6d5722039f66fd0733c3b64dd35cd4c022d4e4e647dd0728401a061283acd8b/17bafe32f0f855836de136433e1ea63a58034dd09234d52236d6d2533afd1f53.html",
     "changed": 1,
     "error": null
   },
@@ -4987,10 +4987,10 @@
   },
   {
     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-digitales-1218122",
-    "checked_at": "2026-10-13T09:28:13.203011Z",
-    "last_success_at": "2026-10-13T09:28:13.203011Z",
-    "hash": "717bc77751f28d3f6b5a6bc5399b0ece632ff55e32556d4e782783bad6e53129",
-    "snapshot_key": "sources/7a8cb73858b5411a9fdf2474ba957144c376e92f04c87b2de7799d6952506e68/717bc77751f28d3f6b5a6bc5399b0ece632ff55e32556d4e782783bad6e53129.html",
+    "checked_at": "2027-01-02T18:33:29.450Z",
+    "last_success_at": "2027-01-02T18:33:29.450Z",
+    "hash": "9370c5f947bca1fda88c359ce37633fcbed2fdf75b4f83c94fb30aef6364f008",
+    "snapshot_key": "sources/7a8cb73858b5411a9fdf2474ba957144c376e92f04c87b2de7799d6952506e68/9370c5f947bca1fda88c359ce37633fcbed2fdf75b4f83c94fb30aef6364f008.html",
     "changed": 1,
     "error": null
   },
@@ -5032,10 +5032,10 @@
   },
   {
     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-pa-finanzen-tabaksteuer-1218102",
-    "checked_at": "2026-10-15T08:30:51.995015Z",
-    "last_success_at": "2026-10-15T08:30:51.995015Z",
-    "hash": "8952ecdb8d15ab111bdda61c1af769a26f33e725350e54db2faa3a99aa221250",
-    "snapshot_key": "sources/093e90c0272e48ab4485b9d5da5bb5a91cc2a11531e282f053be54f5b4790d25/8952ecdb8d15ab111bdda61c1af769a26f33e725350e54db2faa3a99aa221250.html",
+    "checked_at": "2027-01-02T18:33:28.532Z",
+    "last_success_at": "2027-01-02T18:33:28.532Z",
+    "hash": "dfb3f12748bc12911ff7f25257b547636dda651c3364bc6e4c9cdbe45b966705",
+    "snapshot_key": "sources/093e90c0272e48ab4485b9d5da5bb5a91cc2a11531e282f053be54f5b4790d25/dfb3f12748bc12911ff7f25257b547636dda651c3364bc6e4c9cdbe45b966705.html",
     "changed": 1,
     "error": null
   },
@@ -5959,11 +5959,11 @@
   },
   {
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17956",
-    "checked_at": "2026-11-10T19:50:50.073Z",
-    "last_success_at": "2026-11-10T19:50:50.073Z",
-    "hash": "7fa9f880b6e06392bb078dfe3ac10e22cca53124575b33cddec51ec4e9c4952b",
-    "snapshot_key": "sources/adb117b5b89d3c0db0bef7d379edec39fe2184b41e4de58249b6499f83cc9b5c/7fa9f880b6e06392bb078dfe3ac10e22cca53124575b33cddec51ec4e9c4952b.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:30.579Z",
+    "last_success_at": "2027-01-02T18:33:30.579Z",
+    "hash": "9a80b0431bdd350d1a3a8e9ffab70bf4b23dff4b303c6a703273aeb5cbaa1157",
+    "snapshot_key": "sources/adb117b5b89d3c0db0bef7d379edec39fe2184b41e4de58249b6499f83cc9b5c/9a80b0431bdd350d1a3a8e9ffab70bf4b23dff4b303c6a703273aeb5cbaa1157.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -5986,10 +5986,10 @@
   },
   {
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19074",
-    "checked_at": "2026-10-13T11:30:43.078749Z",
-    "last_success_at": "2026-10-13T11:30:43.078749Z",
-    "hash": "e07275f0d6b705d3a5593db6a08c87b7aef3fb84efd7d17a59cffa9f781343b6",
-    "snapshot_key": "sources/edbac6c5b31c53237707ef05f98c6db157340a59911510841c961cc0cea550bd/e07275f0d6b705d3a5593db6a08c87b7aef3fb84efd7d17a59cffa9f781343b6.html",
+    "checked_at": "2027-01-02T18:33:30.891Z",
+    "last_success_at": "2027-01-02T18:33:30.891Z",
+    "hash": "b717b5ab11d0c371d2f9c5222a981e2dacb6f501ca90c9a71daf4378ef6ad535",
+    "snapshot_key": "sources/edbac6c5b31c53237707ef05f98c6db157340a59911510841c961cc0cea550bd/b717b5ab11d0c371d2f9c5222a981e2dacb6f501ca90c9a71daf4378ef6ad535.html",
     "changed": 1,
     "error": null
   },
@@ -6049,10 +6049,10 @@
   },
   {
     "url": "https://entreprendre.service-public.gouv.fr/actualites/A18980",
-    "checked_at": "2026-10-13T11:30:43.919269Z",
-    "last_success_at": "2026-10-13T11:30:43.919269Z",
-    "hash": "beedc91563e5e4a62b083cfa9c394b397ba3293c318af2bd78656863a888c2b1",
-    "snapshot_key": "sources/1b70b01ae31d4a675e84fc2fe5871494137c2722af82dacdc03fd5b724e1ddd6/beedc91563e5e4a62b083cfa9c394b397ba3293c318af2bd78656863a888c2b1.html",
+    "checked_at": "2027-01-02T18:34:07.519Z",
+    "last_success_at": "2027-01-02T18:34:07.519Z",
+    "hash": "7a072f935d18c885ee8aa6690fef1bf4b08b8b7574f34a40dfd749df1ba221b5",
+    "snapshot_key": "sources/1b70b01ae31d4a675e84fc2fe5871494137c2722af82dacdc03fd5b724e1ddd6/7a072f935d18c885ee8aa6690fef1bf4b08b8b7574f34a40dfd749df1ba221b5.html",
     "changed": 1,
     "error": null
   },
@@ -6085,39 +6085,39 @@
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
-    "checked_at": "2026-11-16T21:34:44.902Z",
+    "checked_at": "2027-01-02T18:36:31.592Z",
     "last_success_at": "2026-11-16T21:34:44.902Z",
     "hash": "792162bb90f020f7de445748be00ccf7df68e85e4db1cf9b05e1128bda0f15fb",
     "snapshot_key": "sources/7365369a690818ad6e942a408c0bc00656bda6914538c01e4eeb8845c595fe25/792162bb90f020f7de445748be00ccf7df68e85e4db1cf9b05e1128bda0f15fb.html",
     "changed": 0,
-    "error": null
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027",
-    "checked_at": "2026-11-16T21:34:45.875Z",
+    "checked_at": "2027-01-02T18:36:31.731Z",
     "last_success_at": "2026-11-16T21:34:45.875Z",
     "hash": "fd9aff38364aa4f408a5ca10321cf79e99e08b3f6fc595feb33b626827632d73",
     "snapshot_key": "sources/ee2047dc91fa12185c8c046ce43e70d70786faf04ef593ddb4403878d6bbf318/fd9aff38364aa4f408a5ca10321cf79e99e08b3f6fc595feb33b626827632d73.html",
     "changed": 1,
-    "error": null
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf",
-    "checked_at": "2026-10-14T14:10:37.141Z",
+    "checked_at": "2027-01-02T18:36:31.583Z",
     "last_success_at": "2026-10-14T14:10:37.141Z",
     "hash": "132274b83bed4861a9e1a147d0d16abda2d729cdad2373ef804e26747c43d881",
     "snapshot_key": "sources/84205f3d15d4fca6e8f7b884edc2bac6d383b0fabb85158ec88dd283c61308af/132274b83bed4861a9e1a147d0d16abda2d729cdad2373ef804e26747c43d881.pdf",
     "changed": 0,
-    "error": null
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3211_projet-loi.pdf",
-    "checked_at": "2026-10-11T01:08:40.790821Z",
+    "checked_at": "2027-01-02T18:36:31.668Z",
     "last_success_at": "2026-10-11T01:08:40.790821Z",
     "hash": "47f5fc0d1581c90634449516281070495b92cfe062c20c2a366919622906eab6",
     "snapshot_key": "sources/e2dfd9797d22d06f148fe360a0577ace36aa276dadeb75e6646b42b4c4e5515a/47f5fc0d1581c90634449516281070495b92cfe062c20c2a366919622906eab6.pdf",
     "changed": 0,
-    "error": null
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.gesetze-im-internet.de/baf_g/__13.html",
@@ -6229,17 +6229,17 @@
   },
   {
     "url": "https://www.gesetze-im-internet.de/tabstg_2009/__2.html",
-    "checked_at": "2026-10-10T15:02:05.133Z",
-    "last_success_at": "2026-10-10T15:02:05.133Z",
-    "hash": "e47935d70b11e6c2b3f23dfa9d20702966b4477c0cd5ab08bec1f851cd4f55f6",
-    "snapshot_key": "sources/a3018e0b3540038b55382733ffd3de7a048775d5e33f7bd8e6967845a7f7f9bf/e47935d70b11e6c2b3f23dfa9d20702966b4477c0cd5ab08bec1f851cd4f55f6.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:27.815Z",
+    "last_success_at": "2027-01-02T18:33:27.815Z",
+    "hash": "098ede155fd1a0d4d8c1d7ea404ce408a863fa0617a519fd29640103fe1afd8d",
+    "snapshot_key": "sources/a3018e0b3540038b55382733ffd3de7a048775d5e33f7bd8e6967845a7f7f9bf/098ede155fd1a0d4d8c1d7ea404ce408a863fa0617a519fd29640103fe1afd8d.html",
+    "changed": 1,
     "error": null
   },
   {
     "url": "https://dserver.bundestag.de/btd/21/078/2107859.pdf",
-    "checked_at": "2026-10-10T15:01:55.756Z",
-    "last_success_at": "2026-10-10T15:01:55.756Z",
+    "checked_at": "2027-01-02T18:33:27.892Z",
+    "last_success_at": "2027-01-02T18:33:27.892Z",
     "hash": "1c48a41e7772b40048267c5bef63697422e1fc0183d7e81075208cf6ff0599ba",
     "snapshot_key": "sources/ee4f93df79a38d54a9424e339d9cc3773821e53adfc800c733784b228d8b89b5/1c48a41e7772b40048267c5bef63697422e1fc0183d7e81075208cf6ff0599ba.pdf",
     "changed": 0,
@@ -7129,11 +7129,11 @@
   },
   {
     "url": "https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A37022",
-    "checked_at": "2026-10-28T21:12:00.537Z",
-    "last_success_at": "2026-10-28T21:12:00.537Z",
-    "hash": "40ad0f7157fe815cc084c287c820b5c90d3ff34f2a043c912930a784f723cc92",
-    "snapshot_key": "sources/a9c1e84e83d6875678b2c481b76cba3c99e01badda4d32d366882ad9ae41f52b/40ad0f7157fe815cc084c287c820b5c90d3ff34f2a043c912930a784f723cc92.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:36.966Z",
+    "last_success_at": "2027-01-02T18:33:36.966Z",
+    "hash": "926b474deea3f70403c63d298aa8457ac7bba6b74aec7f17fdaf7a0c37b0ba57",
+    "snapshot_key": "sources/a9c1e84e83d6875678b2c481b76cba3c99e01badda4d32d366882ad9ae41f52b/926b474deea3f70403c63d298aa8457ac7bba6b74aec7f17fdaf7a0c37b0ba57.html",
+    "changed": 1,
     "error": null
   },
   {

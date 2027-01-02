@@ -2123,7 +2123,7 @@
         "美国教育捐款税收抵免：临时规章与拟议细则",
         "US scholarship donation tax credit: temporary and proposed rules"
       ],
-      "basis": "IRS release IR-2026-117 explicitly links the temporary and proposed rules implementing IRC section 25F. Federal Register documents 2026-20264 (TD 10057) and 2026-20277 (REG-117199-25) cross-reference the companion rules. The adopted temporary instrument and pending proposal retain separate stages; Public Law 119-21 as a whole is not grouped into this narrow matter. IR-2026-147 announces the organisation portal for the same federal scholarship credit.",
+      "basis": "IRS release IR-2026-117 explicitly links the temporary and proposed rules implementing IRC section 25F. Federal Register documents 2026-20264 (TD 10057) and 2026-20277 (REG-117199-25) cross-reference the companion rules. The adopted temporary instrument and pending proposal retain separate stages; Public Law 119-21 as a whole is not grouped into this narrow matter. IR-2026-147 announces the organisation portal for the same federal scholarship credit. IR-2026-154 addresses eligible education expenses under the same credit.",
       "documents": [
         {
           "region": "US",
@@ -2142,6 +2142,11 @@
           "region": "US",
           "officialId": "IR-2026-147",
           "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "US",
+          "officialId": "IR-2026-154",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ]
     },
@@ -2191,7 +2196,7 @@
         "德国欧洲数字身份钱包法",
         "Germany: European digital identity wallet"
       ],
-      "basis": "Both archived Bundestag reports explicitly identify 21/7408 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred. The promulgated instrument BGBl. 2026 I Nr. 372 records the final text of this legislative proceeding.",
+      "basis": "Both archived Bundestag reports explicitly identify 21/7408 as the concrete bill or motion under scrutiny. These are reports on the same procedure; historical sections, scheduled votes and other referenced motions retain their own stages. No aggregate legal effect is inferred. The promulgated instrument BGBl. 2026 I Nr. 372 records the final text of this legislative proceeding. BMDS 01/2027 announces the launch under the digital identity framework.",
       "documents": [
         {
           "region": "DE",
@@ -2217,6 +2222,11 @@
           "region": "DE",
           "officialId": "BGBl. 2026 I Nr. 372",
           "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        },
+        {
+          "region": "DE",
+          "officialId": "BMDS Pressemitteilung 01/2027",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ],
       "appliesFromExport": "2026-10-09T16:51:41.086Z",
@@ -5128,10 +5138,10 @@
     {
       "id": "fr-social-security-2027-legislative-progress",
       "title": [
-        "法国2027年社保融资案：草案与委员会意见",
-        "France’s 2027 social-security financing: bill and committee opinion"
+        "法国2027年社保融资法",
+        "French social security financing for 2027"
       ],
-      "basis": "The official opinion metadata and plenary text explicitly identify the same numbered bill. This groups legislative documents only, without implying final adoption. Crypto-specific amendments remain a separate narrower matter.",
+      "basis": "The official opinion metadata and plenary text explicitly identify the same numbered bill. This groups legislative documents only, without implying final adoption. Crypto-specific amendments remain a separate narrower matter. The Senate dossier links text 33 and Law 2026-1331 to bill 3211.",
       "appliesFromExport": "2026-10-15T09:01:59.265Z",
       "documents": [
         {
@@ -5141,6 +5151,16 @@
         {
           "region": "FR",
           "officialId": "Assemblée nationale, 17e législature, avis n° 3339"
+        },
+        {
+          "region": "FR",
+          "officialId": "Loi n° 2026-1331",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "FR",
+          "officialId": "Sénat, texte n° 33 (2026-2027); scrutin n° 118",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ]
     },
@@ -5656,7 +5676,7 @@
         "美国柴油税收紧急救济",
         "US diesel emergency tax relief"
       ],
-      "basis": "IRS news release IR-2026-122 states that it responds to the President’s 5 October 2026 executive order \"Emergency Tax Relief on Diesel Fuel\", which the existing explanation is keyed to. IR-2026-125 grants reporting and record-keeping relief for section 4041(a) liability from taxable uses of dyed diesel between 1 October 2026 and 1 January 2027, the same period and fuel as the IR-2026-122 penalty relief.",
+      "basis": "IRS news release IR-2026-122 states that it responds to the President’s 5 October 2026 executive order \"Emergency Tax Relief on Diesel Fuel\", which the existing explanation is keyed to. IR-2026-125 grants reporting and record-keeping relief for section 4041(a) liability from taxable uses of dyed diesel between 1 October 2026 and 1 January 2027, the same period and fuel as the IR-2026-122 penalty relief. IR-2026-152 expressly extends IR-2026-122 and IR-2026-125.",
       "documents": [
         {
           "region": "US",
@@ -5671,6 +5691,11 @@
           "region": "US",
           "officialId": "IR-2026-125",
           "appliesFromExport": "2026-10-23T21:16:38.594Z"
+        },
+        {
+          "region": "US",
+          "officialId": "IR-2026-152",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ],
       "appliesFromExport": "2026-10-20T21:02:08.810Z"
@@ -5709,7 +5734,7 @@
         "荷兰2027年税收方案",
         "Dutch Tax Plan 2027"
       ],
-      "basis": "The government’s Tax Plan 2027 announcement lists the reduction of the transfer tax rate for non-owner-occupiers from 8% to 7% as part of the Tax Plan 2027 package (bill 37022). The transfer-tax explanation keeps its own identity. The 8 December package debate lists 37022 explicitly. Letter C addresses the consequences of rejection of this bill.",
+      "basis": "The government’s Tax Plan 2027 announcement lists the reduction of the transfer tax rate for non-owner-occupiers from 8% to 7% as part of the Tax Plan 2027 package (bill 37022). The transfer-tax explanation keeps its own identity. The 8 December package debate lists 37022 explicitly. Letter C addresses the consequences of rejection of this bill. Stb. 484 publishes 37.022 including Article XXI on residential transfers.",
       "documents": [
         {
           "region": "NL",
@@ -5728,6 +5753,11 @@
           "region": "NL",
           "officialId": "Verslag EK 2026/2027, nr. 14, item 13",
           "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "NL",
+          "officialId": "Stb. 2026, 484",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ],
       "appliesFromExport": "2026-10-20T21:02:08.810Z"
@@ -6704,7 +6734,7 @@
         "荷兰box 3实际收益法及其修订法案",
         "Dutch box 3 actual-return act and its amending bill"
       ],
-      "basis": "The amending bill 37053 states in Article I that it amends the Wet werkelijk rendement box 3 bill (Kamerstukken 36748) if enacted; the 30 September letter EK 37.020 / 36.748 B announced this amending bill. Senate letter H concerns the budget estimates for 37.053, and the November correspondence addresses consideration of 37.053 and 36.748.",
+      "basis": "The amending bill 37053 states in Article I that it amends the Wet werkelijk rendement box 3 bill (Kamerstukken 36748) if enacted; the 30 September letter EK 37.020 / 36.748 B announced this amending bill. Senate letter H concerns the budget estimates for 37.053, and the November correspondence addresses consideration of 37.053 and 36.748. Stb. 488 and 489 publish 36.748 and its amendment 37.053.",
       "documents": [
         {
           "region": "NL",
@@ -6723,6 +6753,16 @@
           "region": "NL",
           "officialId": "EK 37.053 / 37.022, H",
           "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "NL",
+          "officialId": "Stb. 2026, 488",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "NL",
+          "officialId": "Stb. 2026, 489",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ],
       "explanations": [
@@ -7225,7 +7265,7 @@
         "法国2027年财政法案",
         "France: 2027 finance bill"
       ],
-      "basis": "Adopted text No. 362 records the National Assembly’s first-reading rejection of finance bill No. 3210, the bill both explanations cover; the crypto amendments were committee amendments to that bill. Senate bill 155 and Senate text 40 are successive first-reading records of the 2027 finance bill.",
+      "basis": "Adopted text No. 362 records the National Assembly’s first-reading rejection of finance bill No. 3210, the bill both explanations cover; the crypto amendments were committee amendments to that bill. Senate bill 155 and Senate text 40 are successive first-reading records of the 2027 finance bill. The Senate dossier identifies Law 2026-1330 as the promulgated finance bill.",
       "explanations": [
         "fr-finance-bill-2027",
         "fr-plf2027-crypto-tax-amendments"
@@ -7245,6 +7285,11 @@
           "region": "FR",
           "officialId": "Sénat, texte n° 40 (2026-2027)",
           "appliesFromExport": "2026-12-11T22:30:34.747Z"
+        },
+        {
+          "region": "FR",
+          "officialId": "Loi n° 2026-1330",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -8655,6 +8700,101 @@
           "region": "DE",
           "officialId": "BGBl. 2026 I Nr. 430",
           "appliesFromExport": "2027-01-01T10:21:54.575Z"
+        }
+      ]
+    },
+    {
+      "id": "fr-winter-sales-2027",
+      "title": [
+        "法国2027年冬季打折季",
+        "French winter sales in 2027"
+      ],
+      "basis": "The consumer and business notices describe the same winter sales calendar.",
+      "appliesFromExport": "2027-01-02T18:41:55.674Z",
+      "documents": [
+        {
+          "region": "FR",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952",
+          "title": "Quelles sont les dates des soldes d'hiver 2027 ?",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "FR",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17952",
+          "title": "Quelles sont les dates des soldes d'hiver 2027 ?",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        }
+      ]
+    },
+    {
+      "id": "us-december-auto-imports-2026",
+      "title": [
+        "美国12月31日汽车进口关税调整",
+        "US automobile tariff changes on 31 December"
+      ],
+      "basis": "Both proclamations adjust the section 232 automobile regime under Proclamation 10908, with distinct Canada and manufacturing provisions.",
+      "appliesFromExport": "2027-01-02T18:41:55.674Z",
+      "documents": [
+        {
+          "region": "US",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+          "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "US",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+          "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        }
+      ]
+    },
+    {
+      "id": "gb-tobacco-sales-2009",
+      "title": [
+        "英国烟草销售出生日期限制",
+        "UK birth date restriction on tobacco sales"
+      ],
+      "basis": "The Act, England sale notices regulations and commencement release cover the age-of-sale restriction.",
+      "appliesFromExport": "2027-01-02T18:41:55.674Z",
+      "documents": [
+        {
+          "region": "GB",
+          "officialId": "DHSC tobacco age of sale 2027",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "GB",
+          "officialId": "UKPGA 2026/18",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "GB",
+          "officialId": "S.I. 2026/996",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        }
+      ]
+    },
+    {
+      "id": "fr-october-trader-support-2026",
+      "title": [
+        "法国10月17至18日受损商户援助",
+        "French aid to traders affected on 17–18 October"
+      ],
+      "basis": "The extension explicitly names the same October damage and the original support for traders.",
+      "appliesFromExport": "2027-01-02T18:41:55.674Z",
+      "documents": [
+        {
+          "region": "FR",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A19185",
+          "title": "Extension de l'aide aux entreprises sinistrées suite aux violences urbaines",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        },
+        {
+          "region": "FR",
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A19106",
+          "title": "Dégradations des 17 et 18 octobre : voici les aides mises en place pour les commerçants",
+          "appliesFromExport": "2027-01-02T18:41:55.674Z"
         }
       ]
     }

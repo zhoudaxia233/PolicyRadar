@@ -455,6 +455,11 @@ export default function Home() {
     }
     return out;
   };
+  const impactSwitch = view !== 'sources' && <button type="button" className="impact-switch" role="switch"
+    aria-checked={personal} onClick={() => setPersonal(value => !value)}>
+    <span>{tr("只看直接影响个人的政策")}</span>
+    <span className="impact-track" aria-hidden="true" />
+  </button>;
   return <div className="app-shell">
     <aside className="sidebar">
       <a
@@ -487,6 +492,7 @@ export default function Home() {
         </button>)}
       </nav>
       <div className="country-switch">
+        {impactSwitch}
         <CompactSelect
           value={country}
           label={tr("国家／地区")}
@@ -571,11 +577,7 @@ export default function Home() {
             <span>{cname}</span>
             {updatedStamp('')}
           </p>
-          {view !== 'sources' && <button type="button" className="impact-switch" role="switch"
-            aria-checked={personal} onClick={() => setPersonal(value => !value)}>
-            {tr("直接影响个人")}
-            <span aria-hidden="true" />
-          </button>}
+          {impactSwitch}
         </div>
       </header>
       <main id="main">

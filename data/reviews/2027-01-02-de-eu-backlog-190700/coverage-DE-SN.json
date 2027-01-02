@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2027-01-02T19:07:20.480Z",
+  "scope": "DE-SN",
+  "channels": 4,
+  "incompleteChannels": 4,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.medienservice.sachsen.de/",
+      "region": "DE-SN",
+      "title": "萨克森州政府官方新闻与条例发布",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.revosax.sachsen.de/",
+      "region": "DE-SN",
+      "title": "REVOSax：萨克森现行法规检索",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml",
+      "region": "DE-SN",
+      "title": "萨克森州议会全体会议及决议",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.medienservice.sachsen.de/medien/",
+      "region": "DE-SN",
+      "title": "萨克森州政府及各部门新闻公告",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2027-01-02T19:07:11.929Z",
+  "scope": "DE-BE",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2027/",
+      "region": "DE-BE",
+      "title": "柏林法律与条例公报：2027年各期",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://pardok.parlament-berlin.de/portala/start.tt.html",
+      "region": "DE-BE",
+      "title": "柏林议会文献库：法律与议会决议",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/",
+      "region": "DE-BE",
+      "title": "柏林州政府与市长办公厅新闻公告",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

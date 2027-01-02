@@ -7321,7 +7321,7 @@
         "欧盟碳边境调节机制：承认第三国已付碳价",
         "EU CBAM: recognition of carbon prices paid in third countries"
       ],
-      "basis": "The DG TAXUD news of 16 November announces Implementing Regulation (EU) 2026/2498 on converting carbon prices paid in a third country into a reduction of CBAM certificates.",
+      "basis": "The DG TAXUD news of 16 November announces Implementing Regulation (EU) 2026/2498 on converting carbon prices paid in a third country into a reduction of CBAM certificates. TAXUD on 18 December explicitly cites Implementing Regulation 2026/2498.",
       "documents": [
         {
           "region": "EU",
@@ -7333,6 +7333,12 @@
           "url": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en",
           "title": "CBAM: Commission adopts rules on the recognition of carbon prices paid in non-EU countries",
           "appliesFromExport": "2026-11-16T21:46:20.507Z"
+        },
+        {
+          "region": "EU",
+          "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en",
+          "title": "CBAM: A conversation on the carbon price deduction",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
         }
       ],
       "appliesFromExport": "2026-11-16T21:46:20.507Z"
@@ -7956,13 +7962,23 @@
         "EU–Indonesia trade and investment agreements"
       ],
       "appliesFromExport": "2026-11-24T09:57:53.000Z",
-      "basis": "The Commission page reports the signature of 21 November of the two agreements explained in eu-indonesia-cepa-ipa-signed-2026 (IP/26/2532).",
+      "basis": "The Commission page reports the signature of 21 November of the two agreements explained in eu-indonesia-cepa-ipa-signed-2026 (IP/26/2532). Notices 2868 and 2869 refer to the two agreements signed on 21 November in Brussels.",
       "documents": [
         {
           "region": "EU",
           "url": "https://commission.europa.eu/topics/trade/eu-indonesia-trade-agreement_en",
           "title": "EU and Indonesia sign trade and investment agreements",
           "appliesFromExport": "2026-11-24T09:57:53.000Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602868",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602869",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
         }
       ],
       "explanations": [
@@ -8795,6 +8811,128 @@
           "url": "https://entreprendre.service-public.gouv.fr/actualites/A19106",
           "title": "Dégradations des 17 et 18 octobre : voici les aides mises en place pour les commerçants",
           "appliesFromExport": "2027-01-02T18:41:55.674Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-mauritius-fisheries-2026",
+      "title": [
+        "欧盟与毛里求斯渔业伙伴关系",
+        "EU–Mauritius fisheries partnership"
+      ],
+      "basis": "Decision 2798 addresses the same agreement and protocol. Regulation 2799 expressly allocates the opportunities under that protocol.",
+      "appliesFromExport": "2027-01-02T19:07:00.515Z",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602831",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602832",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602799",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602798",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-id-battery-tca-2026",
+      "title": [
+        "欧英电池原产地过渡安排",
+        "EU–UK battery origin transition"
+      ],
+      "basis": "Council Decision 2871 sets the EU position on the two temporary arrangements reported by TAXUD under Partnership Council Decision 2/2026.",
+      "appliesFromExport": "2027-01-02T19:07:00.515Z",
+      "documents": [
+        {
+          "region": "EU",
+          "url": "https://taxation-customs.ec.europa.eu/news/eu-uk-trade-and-cooperation-agreement-tca-2026-12-22_en",
+          "title": "EU-UK Trade and Cooperation Agreement (TCA)",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602871",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-solidarity-pool-2027",
+      "title": [
+        "2027年移民团结池",
+        "2027 migration solidarity pool"
+      ],
+      "basis": "The annual cycle proposal names the 2027 pool. Decision 2834 expressly replaces six national entries in Decision 2833.",
+      "appliesFromExport": "2027-01-02T19:07:00.515Z",
+      "documents": [
+        {
+          "region": "EU",
+          "url": "https://home-affairs.ec.europa.eu/news/commission-launches-second-annual-migration-management-cycle-2026-11-05_en",
+          "title": "Commission launches second Annual Migration Management Cycle",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602833",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202602834",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-ru-paper-480258",
+      "title": [
+        "对俄制裁纸张克重德文勘误",
+        "German paper weight corrections under Russia sanctions"
+      ],
+      "basis": "Both amend the German description of CN 4802 58 in Annex XXIII of the same Russia sanctions regime, correcting the same inverted threshold.",
+      "appliesFromExport": "2027-01-02T19:07:00.515Z",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202691081",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:L_202691082",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-interpol-signature-2026",
+      "title": [
+        "欧盟与国际刑警组织合作协定签署授权",
+        "EU–Interpol cooperation agreement signature"
+      ],
+      "basis": "The two signature decisions refer to complementary border and criminal cooperation parts of the same EU–INTERPOL Cooperation Agreement.",
+      "appliesFromExport": "2027-01-02T19:07:00.515Z",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "(EU) 2026/2673",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
+        },
+        {
+          "region": "EU",
+          "officialId": "(EU) 2026/2674",
+          "appliesFromExport": "2027-01-02T19:07:00.515Z"
         }
       ]
     }

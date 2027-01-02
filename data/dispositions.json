@@ -15007,6 +15007,188 @@
           "officialId": "BGBl. 2026 II Nr. 279"
         }
       ]
+    },
+    {
+      "id": "de-collector-issues-dec26",
+      "reason": [
+        "仅公告特定收藏币的铸造与设计，未调整通用支付规则。",
+        "Individual collector coin issues and designs with no general payment rule change."
+      ],
+      "basis": "Individual minting notices for Friedländer, Gestaltung, Wisent, Judenbuche, Stresemann and Briand, Wuppertal and Bayreuth. Checked the issue descriptions and denominations.",
+      "documents": [
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 406"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 405"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 404"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 379"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 378"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 377"
+        },
+        {
+          "region": "DE",
+          "officialId": "BGBl. 2026 I Nr. 367"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-officeholders-dec26",
+      "reason": [
+        "具体人事任命或任职建议，未改变机构权限或公众义务。",
+        "Individual appointments or nominations with no change to institutional powers or public duties."
+      ],
+      "basis": "Article 1 of the two Committee of the Regions decisions, ATALANTA command and EUAM RCA leadership decisions and the three ECB recommendation clauses concern named individuals. IRINI mandate extension is separate.",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "(EU) 2026/2679"
+        },
+        {
+          "region": "EU",
+          "officialId": "(EU) 2026/2681"
+        },
+        {
+          "region": "EU",
+          "officialId": "(CFSP) 2026/2689"
+        },
+        {
+          "region": "EU",
+          "officialId": "(CFSP) 2026/2678"
+        },
+        {
+          "region": "EU",
+          "officialId": "C/2026/6308"
+        },
+        {
+          "region": "EU",
+          "officialId": "C/2026/6309"
+        },
+        {
+          "region": "EU",
+          "officialId": "C/2026/6310"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-customs-teaching-dec26",
+      "reason": [
+        "海关教学会议回顾，未规定新的培训或通关条件。",
+        "Customs education conference report with no new training or clearance conditions."
+      ],
+      "basis": "DG TAXUD reports discussions and demonstrations at the third online education conference.",
+      "documents": [
+        {
+          "region": "EU",
+          "url": "https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en",
+          "title": "Sharing knowledge and innovation: the European Commission conference explores AI in customs education"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-audit-publications-nov26",
+      "reason": [
+        "审计院报告发布索引，公告本身未修改规则。",
+        "Audit publication notices with no change to rules."
+      ],
+      "basis": "C/2026/6063 and C/2026/6015 only announce reports and direct readers to their publications.",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606063"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606015"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-dec26-reference-rates",
+      "reason": [
+        "欧元日参考汇率表，未改变汇率制度。",
+        "Daily euro reference tables with no change in exchange rate policy."
+      ],
+      "basis": "Each notice publishes ECB reference rates for the stated day only.",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606436"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606435"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606434"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606432"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606433"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-dec26-directories",
+      "reason": [
+        "机构名录，未改变资格条件或法定义务。",
+        "Institutional directories changing no eligibility rules or duties."
+      ],
+      "basis": "The dealer network list and police information contact list identify organisations under existing arrangements.",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606689"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606695"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
+    },
+    {
+      "id": "eu-dec26-merger-notices",
+      "reason": [
+        "具体并购案的不反对公告，未修改一般并购审查规则。",
+        "Individual merger clearances without changes to general review rules."
+      ],
+      "basis": "M.12478 and M.12682 only report individual non-opposition decisions under Article 6(1)(b).",
+      "documents": [
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606301"
+        },
+        {
+          "region": "EU",
+          "officialId": "OJ:C_202606303"
+        }
+      ],
+      "appliesFromExport": "2027-01-02T19:07:00.515Z"
     }
   ]
 }

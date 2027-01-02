@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2027-01-02T19:07:13.359Z",
+  "scope": "DE-HB",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.gesetzblatt.bremen.de/",
+      "region": "DE-HB",
+      "title": "不来梅法律公报",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.bremische-buergerschaft.de/index.php?id=480",
+      "region": "DE-HB",
+      "title": "不来梅州议会决议记录",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.senatspressestelle.bremen.de/pressemitteilungen-1464",
+      "region": "DE-HB",
+      "title": "不来梅州政府各部门新闻与决定",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

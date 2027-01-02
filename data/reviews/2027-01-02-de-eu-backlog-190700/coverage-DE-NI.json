@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2027-01-02T19:07:15.236Z",
+  "scope": "DE-NI",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html",
+      "region": "DE-NI",
+      "title": "下萨克森官方公报入口",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.landtag-niedersachsen.de/dokumentensuche/",
+      "region": "DE-NI",
+      "title": "下萨克森州议会文书与表决简报",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.niedersachsen.de/startseite/service/presse/presseinformationen/",
+      "region": "DE-NI",
+      "title": "下萨克森州政府及公共机构公告",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

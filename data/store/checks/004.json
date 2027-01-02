@@ -4150,10 +4150,10 @@
   },
   {
     "url": "https://taxation-customs.ec.europa.eu/news_en",
-    "checked_at": "2027-01-02T18:33:10.867Z",
-    "last_success_at": "2027-01-02T18:33:10.867Z",
-    "hash": "39ec9745b6a1b3ab3464b8763ff659d084b5fbaafb8bb19e7149bb31857bc842",
-    "snapshot_key": "sources/b085ff1513ef8a30bc8972d50f784b23efd62b6649adfb53d8edb9ca9fcaa332/39ec9745b6a1b3ab3464b8763ff659d084b5fbaafb8bb19e7149bb31857bc842.html",
+    "checked_at": "2027-01-02T18:53:49.658Z",
+    "last_success_at": "2027-01-02T18:53:49.658Z",
+    "hash": "4e4bedc93a14e6d9cbcece0dd154575dec1c13d38c158c48ee7591ee9367c135",
+    "snapshot_key": "sources/b085ff1513ef8a30bc8972d50f784b23efd62b6649adfb53d8edb9ca9fcaa332/4e4bedc93a14e6d9cbcece0dd154575dec1c13d38c158c48ee7591ee9367c135.html",
     "changed": 1,
     "error": null
   },
@@ -5032,8 +5032,8 @@
   },
   {
     "url": "https://www.esma.europa.eu/press-news/esma-news",
-    "checked_at": "2027-01-02T18:33:10.802Z",
-    "last_success_at": "2027-01-02T18:33:10.802Z",
+    "checked_at": "2027-01-02T18:53:49.476Z",
+    "last_success_at": "2027-01-02T18:53:49.476Z",
     "hash": "4af833dd22e53a7ef6377531afa16bb76977c99faa033013ae725c8bff248a30",
     "snapshot_key": "sources/ff7660a8a4b39083fed37c291e0e609dc2e4805f560b3acc761b1a2b876b0726/4af833dd22e53a7ef6377531afa16bb76977c99faa033013ae725c8bff248a30.html",
     "changed": 1,
@@ -8830,12 +8830,12 @@
   },
   {
     "url": "https://www.recht.bund.de/bgbl/2/2026/280/VO.html",
-    "checked_at": "2026-11-23T20:48:11.042Z",
-    "last_success_at": null,
-    "hash": null,
-    "snapshot_key": null,
+    "checked_at": "2027-01-02T18:54:14.484Z",
+    "last_success_at": "2027-01-02T18:54:14.484Z",
+    "hash": "fd7eb986a8f1a01be95e7b032b8738840b6e0ed781574c29234475df372aa444",
+    "snapshot_key": "sources/7e175af476f67bb551de46220052bb409c91b5fb410827fdb1af615242f2eb96/fd7eb986a8f1a01be95e7b032b8738840b6e0ed781574c29234475df372aa444.html",
     "changed": 0,
-    "error": "fetch failed"
+    "error": null
   },
   {
     "url": "https://www.recht.bund.de/bgbl/1/2026/337/regelungstext.pdf?__blob=publicationFile&v=1",
@@ -8956,7 +8956,7 @@
   },
   {
     "url": "https://www.consilium.europa.eu/en/documents-publications/public-register/",
-    "checked_at": "2027-01-02T18:33:10.898Z",
+    "checked_at": "2027-01-02T18:53:49.561Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,

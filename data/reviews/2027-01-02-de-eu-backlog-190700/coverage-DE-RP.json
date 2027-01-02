@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2027-01-02T19:07:16.183Z",
+  "scope": "DE-RP",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://verkuendung.rlp.de/de/",
+      "region": "DE-RP",
+      "title": "莱法州官方公布平台",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://opal.rlp.de/portal/dokumente.tt.html",
+      "region": "DE-RP",
+      "title": "莱法州议会最新文件与决定记录",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "blocked"
+    },
+    {
+      "sourceUrl": "https://www.rlp.de/service/pressemitteilungen",
+      "region": "DE-RP",
+      "title": "莱法州政府新闻公告",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    }
+  ]
+}

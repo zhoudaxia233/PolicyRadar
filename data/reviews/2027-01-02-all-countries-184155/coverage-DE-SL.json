@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2027-01-02T18:42:25.814Z",
+  "scope": "DE-SL",
+  "channels": 3,
+  "incompleteChannels": 3,
+  "gaps": [
+    {
+      "sourceUrl": "https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml",
+      "region": "DE-SL",
+      "title": "萨尔州官方公报与最新期号",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.landtag-saar.de/aktuelles/",
+      "region": "DE-SL",
+      "title": "萨尔州议会动态与表决结果",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "partial"
+    },
+    {
+      "sourceUrl": "https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos",
+      "region": "DE-SL",
+      "title": "萨尔州政府各部门新闻公告",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-01",
+      "missingDays": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "latestScan": "blocked"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L9RR8NC2MN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-L9RR8NC2MN');
+    </script>
+    <title>Search & Browse - US Code</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="header">
+        <a href="browse.html"><img src="images/u4.png" alt="OLRC home" style="height: 100px; vertical-align: middle;"></a>
+        <div class="menu_header">
+            <a href="browse.html" class="home_button">Home</a>
+        </div>
+    </div>
+
+    <div id="notice-banner">
+        Notice: The uscode.house.gov website is currently operating in a temporary format. While the United States Code remains available from its authoritative source, some website features and functionality are temporarily unavailable.
+        <br>The United States Code Online is current through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.
+    </div>
+
+    <div id="container">
+        <div id="sidenav">
+            <a href="browse.html" class="menu_item_selected">
+                <span>Search &amp; Browse</span>
+            </a>
+            <a href="currency.html" class="menu_item">
+                <span>Currency and Updating</span>
+            </a>
+            <a href="classification/tables.html" class="menu_item">
+                <span>Classification Tables</span>
+            </a>
+            <a href="popularnames/popularnames.html" class="menu_item">
+                <span>Popular Name Tool</span>
+            </a>
+            <a class="menu_item expandable">
+                <span>Other OLRC Tables and Tools</span>
+            </a>
+            <div class="submenu" style="display: none;">
+                <a href="cite.html" class="submenu_item">
+                    <span>Cite Checker</span>
+                </a>
+                <a href="table3/table3years.html" class="submenu_item">
+                    <span>Table III - Statutes at Large</span>
+                </a>
+                <a href="tables/usctable1.html" class="submenu_item">
+                    <span>Other Tables</span>
+                </a>
+            </div>
+            <a class="menu_item expandable">
+                <span>Understanding the Code</span>
+            </a>
+            <div class="submenu" style="display: none;">
+                <a href="about_code.html" class="submenu_item">
+                    <span>About the Code and Website</span>
+                </a>
+                <a href="about_classification.html" class="submenu_item">
+                    <span>About Classification</span>
+                </a>
+                <a href="detailed_guide.html" class="submenu_item">
+                    <span>Detailed Guide to the Code</span>
+                </a>
+                <a href="faq.html" class="submenu_item">
+                    <span>FAQ and Glossary</span>
+                </a>
+            </div>
+            <a href="codification/legislation.html" class="menu_item">
+                <span>Positive Law Codification</span>
+            </a>
+            <a href="editorialreclassification/reclassification.html" class="menu_item">
+                <span>Editorial Reclassification</span>
+            </a>
+            <a href="download.html" class="menu_item">
+                <span>Downloads</span>
+            </a>
+            <a class="menu_item expandable">
+                <span>Other Legislative Resources</span>
+            </a>
+            <div class="submenu" style="display: none;">
+                <a href="https://congress.gov/" class="submenu_item" target="_blank">
+                    <span>CONGRESS.GOV</span>
+                </a>
+                <a href="https://www.govinfo.gov/" class="submenu_item" target="_blank">
+                    <span>govinfo</span>
+                </a>
+                <a href="https://www.govinfo.gov/app/collection/comps/" class="submenu_item" target="_blank">
+                    <span>HOLC Statutory Compilations</span>
+                </a>
+            </div>
+        </div>
+        <div id="content" class="page_content_internal browse-page">
+            <div id="content-width" data-pagefind-body><p class="usc-notice">The United States Code is a consolidation and codification by subject matter of the general and permanent laws of the United States. It is prepared by the Office of the Law Revision Counsel of the United States House of Representatives. For currency information, click <a href="currency.html">here</a>.</p>
+<div class="site-search">
+  <div class="search-row">
+    <div class="jump-to-label"><b>Search:</b></div>
+    <input type="text" id="search-query" placeholder="Search the Code (e.g., '5 usc 103' or 'bankruptcy fraud title:18')..." />
+    <button id="search-btn">Search</button>
+  </div>
+</div>
+<div class="search-jump-divider"></div>
+<div class="jump-to">
+  <div class="jump-to-label"><b>Jump To:</b></div>
+  <div class="jump-to-fields">
+    <div class="jump-to-field">
+      <label for="jump-title" class="jump-to-caption">Title</label>
+      <div><input type="text" name="jump-title" id="jump-title" inputmode="numeric" pattern="[0-9]*" maxlength="4" /></div>
+    </div>
+    <div class="jump-to-field">
+      <label for="jump-section" class="jump-to-caption">Section</label>
+      <div><input type="text" name="jump-section" id="jump-section" pattern="[0-9A-Za-z\(\)–\-]*" maxlength="24" /></div>
+    </div>
+  </div>
+  <button id="jump-btn">Go</button>
+  <span id="jump-error"></span>
+</div>
+<script>
+let searchIndex = [];
+let currentVersion = '119-162not155';
+let dataLoaded = false;
+function init() {
+  attachEventListeners();
+  attachLazyTreeListener();
+  loadData();
+}
+init();
+function attachEventListeners() {
+  const searchInput = document.getElementById('search-query');
+  const searchBtn = document.getElementById('search-btn');
+  const goToSearchPage = () => {
+    const query = searchInput.value.trim();
+    if (!query) return;
+    window.location.href = `search.html?q=${encodeURIComponent(query)}`;
+  };
+  if (searchInput) {
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') goToSearchPage();
+    });
+  }
+  if (searchBtn) {
+    searchBtn.addEventListener('click', goToSearchPage);
+  }
+  document.getElementById('jump-title').addEventListener('input', (e) => {
+    e.target.value = e.target.value.replace(/[^0-9]/g, '');
+  });
+  document.getElementById('jump-section').addEventListener('input', (e) => {
+    e.target.value = e.target.value.replace(/[^0-9A-Za-z()–-]/g, '');
+  });
+  const submitOnEnter = (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('jump-btn').click();
+    }
+  };
+  document.getElementById('jump-title').addEventListener('keydown', submitOnEnter);
+  document.getElementById('jump-section').addEventListener('keydown', submitOnEnter);
+  document.getElementById('jump-btn').addEventListener('click', () => {
+    const errorEl = document.getElementById('jump-error');
+    if (!dataLoaded) {
+      errorEl.textContent = 'Still loading the US Code index, please try again in a moment.';
+      return;
+    }
+    const titleVal = document.getElementById('jump-title').value.trim();
+    const sectionVal = document.getElementById('jump-section').value.trim();
+    if (!titleVal) {
+      errorEl.textContent = 'A title number is required.';
+      return;
+    }
+    const titleNum = parseInt(titleVal, 10);
+    if (!sectionVal) {
+      const titleExists = searchIndex.some(s => s.title === titleNum);
+      if (!titleExists) {
+        errorEl.textContent = `Title ${titleVal} not found.`;
+        return;
+      }
+      errorEl.textContent = '';
+      window.location.href = `us/usc/t${titleNum}/frontmatter/`;
+      return;
+    }
+    const citationMatch = sectionVal.match(/^([0-9A-Za-z–-]+)((?:\([0-9A-Za-z]+\))*)$/);
+    const baseSection = citationMatch ? citationMatch[1] : sectionVal;
+    const chain = citationMatch
+      ? Array.from(citationMatch[2].matchAll(/\(([0-9A-Za-z]+)\)/g)).map(m => m[1])
+      : [];
+    const sectionLookup = baseSection.replace(/-/g, '–');
+    const match = searchIndex.find(s => s.title === titleNum && s.section === sectionLookup)
+      || searchIndex.find(s => s.title === titleNum && s.aliases.includes(sectionLookup));
+    if (!match) {
+      errorEl.textContent = `Title ${titleVal}, § ${sectionVal} not found.`;
+      return;
+    }
+    errorEl.textContent = '';
+    const anchor = chain.length ? `#${chain.join('-')}` : '';
+    window.location.href = `us/usc/t${match.title}/s${match.section.replace(/–/g, '-')}/${anchor}`;
+  });
+}
+function attachLazyTreeListener() {
+  document.addEventListener('toggle', (e) => {
+    const details = e.target;
+    if (!(details instanceof HTMLDetailsElement)) return;
+    const titleNum = details.dataset.lazyTitle;
+    if (!details.open || !titleNum) return;
+    const placeholder = details.querySelector('.tree-lazy');
+    if (!placeholder) return;
+    fetch(`browse-tree/t${titleNum}.html`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`Failed to load title ${titleNum}: ${res.status}`);
+        return res.text();
+      })
+      .then((html) => {
+        placeholder.innerHTML = html;
+        delete details.dataset.lazyTitle;
+      })
+      .catch((error) => {
+        placeholder.textContent = `Error loading this title's contents: ${error.message}`;
+      });
+  }, true);
+}
+async function loadData() {
+  try {
+    const res = await fetch('./jump-to.json.gz');
+    if (!res.ok) throw new Error(`Failed to load jump-to index: ${res.status}`);
+    const ds = new DecompressionStream('gzip');
+    const stream = res.body.pipeThrough(ds);
+    const versionedIndex = await new Response(stream).json();
+    searchIndex = versionedIndex[currentVersion] || [];
+    dataLoaded = true;
+  } catch (error) {
+    console.error('Initialization error:', error);
+    const errorEl = document.getElementById('jump-error');
+    if (errorEl) {
+      errorEl.textContent = `Error loading data: ${error.message}`;
+    }
+  }
+}
+</script>
+<div style="padding-top: 15px;"><img src="images/u204.png" alt="" style="width: 100%; height: 5px;" /></div>
+<div class="browse-titles">
+  <h1 class="index-heading">Browse the United States Code</h1>
+  <details class="tree-title">
+    <summary>Front Matter</summary>
+    <details class="tree-chapter">
+      <summary>Organic Laws</summary>
+      <ul class="tree-sections">
+        <li><a href="static/independence.html">The Declaration of Independence &ndash; 1776</a></li>
+        <li><a href="static/confederation.html">Articles of Confederation &ndash; 1777</a></li>
+        <li><a href="static/1787ordinance.html">Ordinance of 1787: The Northwest Territorial Government</a></li>
+        <li><a href="static/constitution.html">Constitution of the United States</a></li>
+        <li><a href="static/indexconstitution.html">Analytical Index to the Constitution of the United States</a></li>
+      </ul>
+    </details>
+  </details>
+  <div id="titles-list"><details class="tree-title" data-lazy-title="1"><summary>* Title 1 — GENERAL PROVISIONS</summary><ul class="tree-sections"><li><a href="us/usc/t1/frontmatter/">TITLE 1⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="2"><summary>Title 2 — THE CONGRESS</summary><ul class="tree-sections"><li><a href="us/usc/t2/frontmatter/">TITLE 2⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="3"><summary>* Title 3 — THE PRESIDENT</summary><ul class="tree-sections"><li><a href="us/usc/t3/frontmatter/">TITLE 3⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="4"><summary>* Title 4 — FLAG AND SEAL, SEAT OF GOVERNMENT, AND THE STATES</summary><ul class="tree-sections"><li><a href="us/usc/t4/frontmatter/">TITLE 4⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="5"><summary>* Title 5 — GOVERNMENT ORGANIZATION AND EMPLOYEES</summary><ul class="tree-sections"><li><a href="us/usc/t5/frontmatter/">TITLE 5⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div><details class="tree-node" data-lazy-title="5a"><summary>Appendix</summary><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></details><details class="tree-title" data-lazy-title="6"><summary>Title 6 — DOMESTIC SECURITY</summary><ul class="tree-sections"><li><a href="us/usc/t6/frontmatter/">TITLE 6⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="7"><summary>Title 7 — AGRICULTURE</summary><ul class="tree-sections"><li><a href="us/usc/t7/frontmatter/">TITLE 7⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="8"><summary>Title 8 — ALIENS AND NATIONALITY</summary><ul class="tree-sections"><li><a href="us/usc/t8/frontmatter/">TITLE 8⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="9"><summary>* Title 9 — ARBITRATION</summary><ul class="tree-sections"><li><a href="us/usc/t9/frontmatter/">TITLE 9⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="10"><summary>* Title 10 — ARMED FORCES</summary><ul class="tree-sections"><li><a href="us/usc/t10/frontmatter/">TITLE 10⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="11"><summary>* Title 11 — BANKRUPTCY</summary><ul class="tree-sections"><li><a href="us/usc/t11/frontmatter/">TITLE 11⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div><details class="tree-node" data-lazy-title="11a"><summary>Appendix</summary><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></details><details class="tree-title" data-lazy-title="12"><summary>Title 12 — BANKS AND BANKING</summary><ul class="tree-sections"><li><a href="us/usc/t12/frontmatter/">TITLE 12⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="13"><summary>* Title 13 — CENSUS</summary><ul class="tree-sections"><li><a href="us/usc/t13/frontmatter/">TITLE 13⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="14"><summary>* Title 14 — COAST GUARD</summary><ul class="tree-sections"><li><a href="us/usc/t14/frontmatter/">TITLE 14⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="15"><summary>Title 15 — COMMERCE AND TRADE</summary><ul class="tree-sections"><li><a href="us/usc/t15/frontmatter/">TITLE 15⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="16"><summary>Title 16 — CONSERVATION</summary><ul class="tree-sections"><li><a href="us/usc/t16/frontmatter/">TITLE 16⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="17"><summary>* Title 17 — COPYRIGHTS</summary><ul class="tree-sections"><li><a href="us/usc/t17/frontmatter/">TITLE 17⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="18"><summary>* Title 18 — CRIMES AND CRIMINAL PROCEDURE</summary><ul class="tree-sections"><li><a href="us/usc/t18/frontmatter/">TITLE 18⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div><details class="tree-node" data-lazy-title="18a"><summary>Appendix</summary><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></details><details class="tree-title" data-lazy-title="19"><summary>Title 19 — CUSTOMS DUTIES</summary><ul class="tree-sections"><li><a href="us/usc/t19/frontmatter/">TITLE 19⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="20"><summary>Title 20 — EDUCATION</summary><ul class="tree-sections"><li><a href="us/usc/t20/frontmatter/">TITLE 20⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="21"><summary>Title 21 — FOOD AND DRUGS</summary><ul class="tree-sections"><li><a href="us/usc/t21/frontmatter/">TITLE 21⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="22"><summary>Title 22 — FOREIGN RELATIONS AND INTERCOURSE</summary><ul class="tree-sections"><li><a href="us/usc/t22/frontmatter/">TITLE 22⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="23"><summary>* Title 23 — HIGHWAYS</summary><ul class="tree-sections"><li><a href="us/usc/t23/frontmatter/">TITLE 23⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="24"><summary>Title 24 — HOSPITALS AND ASYLUMS</summary><ul class="tree-sections"><li><a href="us/usc/t24/frontmatter/">TITLE 24⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="25"><summary>Title 25 — INDIANS</summary><ul class="tree-sections"><li><a href="us/usc/t25/frontmatter/">TITLE 25⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="26"><summary>Title 26 — INTERNAL REVENUE CODE</summary><ul class="tree-sections"><li><a href="us/usc/t26/frontmatter/">TITLE 26⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="27"><summary>Title 27 — INTOXICATING LIQUORS</summary><ul class="tree-sections"><li><a href="us/usc/t27/frontmatter/">TITLE 27⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="28"><summary>* Title 28 — JUDICIARY AND JUDICIAL PROCEDURE</summary><ul class="tree-sections"><li><a href="us/usc/t28/frontmatter/">TITLE 28⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div><details class="tree-node" data-lazy-title="28a"><summary>Appendix</summary><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></details><details class="tree-title" data-lazy-title="29"><summary>Title 29 — LABOR</summary><ul class="tree-sections"><li><a href="us/usc/t29/frontmatter/">TITLE 29⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="30"><summary>Title 30 — MINERAL LANDS AND MINING</summary><ul class="tree-sections"><li><a href="us/usc/t30/frontmatter/">TITLE 30⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="31"><summary>* Title 31 — MONEY AND FINANCE</summary><ul class="tree-sections"><li><a href="us/usc/t31/frontmatter/">TITLE 31⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="32"><summary>* Title 32 — NATIONAL GUARD</summary><ul class="tree-sections"><li><a href="us/usc/t32/frontmatter/">TITLE 32⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="33"><summary>Title 33 — NAVIGATION AND NAVIGABLE WATERS</summary><ul class="tree-sections"><li><a href="us/usc/t33/frontmatter/">TITLE 33⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="34"><summary>Title 34 — CRIME CONTROL AND LAW ENFORCEMENT</summary><ul class="tree-sections"><li><a href="us/usc/t34/frontmatter/">TITLE 34⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="35"><summary>* Title 35 — PATENTS</summary><ul class="tree-sections"><li><a href="us/usc/t35/frontmatter/">TITLE 35⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="36"><summary>* Title 36 — PATRIOTIC AND NATIONAL OBSERVANCES, CEREMONIES, AND ORGANIZATIONS</summary><ul class="tree-sections"><li><a href="us/usc/t36/frontmatter/">TITLE 36⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="37"><summary>* Title 37 — PAY AND ALLOWANCES OF THE UNIFORMED SERVICES</summary><ul class="tree-sections"><li><a href="us/usc/t37/frontmatter/">TITLE 37⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="38"><summary>* Title 38 — VETERANS’ BENEFITS</summary><ul class="tree-sections"><li><a href="us/usc/t38/frontmatter/">TITLE 38⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="39"><summary>* Title 39 — POSTAL SERVICE</summary><ul class="tree-sections"><li><a href="us/usc/t39/frontmatter/">TITLE 39⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="40"><summary>* Title 40 — PUBLIC BUILDINGS, PROPERTY, AND WORKS</summary><ul class="tree-sections"><li><a href="us/usc/t40/frontmatter/">TITLE 40⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="41"><summary>* Title 41 — PUBLIC CONTRACTS</summary><ul class="tree-sections"><li><a href="us/usc/t41/frontmatter/">TITLE 41⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="42"><summary>Title 42 — THE PUBLIC HEALTH AND WELFARE</summary><ul class="tree-sections"><li><a href="us/usc/t42/frontmatter/">TITLE 42⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="43"><summary>Title 43 — PUBLIC LANDS</summary><ul class="tree-sections"><li><a href="us/usc/t43/frontmatter/">TITLE 43⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="44"><summary>* Title 44 — PUBLIC PRINTING AND DOCUMENTS</summary><ul class="tree-sections"><li><a href="us/usc/t44/frontmatter/">TITLE 44⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="45"><summary>Title 45 — RAILROADS</summary><ul class="tree-sections"><li><a href="us/usc/t45/frontmatter/">TITLE 45⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="46"><summary>* Title 46 — SHIPPING</summary><ul class="tree-sections"><li><a href="us/usc/t46/frontmatter/">TITLE 46⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="47"><summary>Title 47 — TELECOMMUNICATIONS</summary><ul class="tree-sections"><li><a href="us/usc/t47/frontmatter/">TITLE 47⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="48"><summary>Title 48 — TERRITORIES AND INSULAR POSSESSIONS</summary><ul class="tree-sections"><li><a href="us/usc/t48/frontmatter/">TITLE 48⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="49"><summary>* Title 49 — TRANSPORTATION</summary><ul class="tree-sections"><li><a href="us/usc/t49/frontmatter/">TITLE 49⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="50"><summary>Title 50 — WAR AND NATIONAL DEFENSE</summary><ul class="tree-sections"><li><a href="us/usc/t50/frontmatter/">TITLE 50⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div><details class="tree-node" data-lazy-title="50a"><summary>Appendix</summary><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></details><details class="tree-title" data-lazy-title="51"><summary>* Title 51 — NATIONAL AND COMMERCIAL SPACE PROGRAMS</summary><ul class="tree-sections"><li><a href="us/usc/t51/frontmatter/">TITLE 51⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="52"><summary>Title 52 — VOTING AND ELECTIONS</summary><ul class="tree-sections"><li><a href="us/usc/t52/frontmatter/">TITLE 52⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details><details class="tree-title" data-lazy-title="54"><summary>* Title 54 — NATIONAL PARK SERVICE AND RELATED PROGRAMS</summary><ul class="tree-sections"><li><a href="us/usc/t54/frontmatter/">TITLE 54⁠—Front Matter</a></li></ul><div class="tree-lazy"><p class="tree-loading">Loading…</p></div></details></div>
+  <p id="positive-law-note" style="font-family: Arial; font-size: 12px; color: #555; margin-top: 8px">* This title has been enacted as positive law. However, any Appendix to this title has not been enacted as part of the title.</p>
+</div>
+</div>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div id="twitter">
+            <form target="_blank" action="https://twitter.com/uscode">
+                <input type="image" src="images/u35.png" id="twitter-logo"/>
+            </form>
+        </div>
+        <div id="footer-right">
+            <div style="text-align: right;">
+                <span class="footer">
+                    <a href="about-office.html">About the Office</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.expandable').forEach(function(item) {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const submenu = this.nextElementSibling;
+                if (submenu && submenu.classList.contains('submenu')) {
+                    submenu.style.display = submenu.style.display === 'none' ? 'block' : 'none';
+                }
+            });
+        });
+    </script>
+    <script src="search/search-highlight.js"></script>
+</body>
+</html>

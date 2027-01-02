@@ -100,19 +100,19 @@
   },
   {
     "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-442800",
-    "checked_at": "2027-01-01T10:03:15.211Z",
-    "last_success_at": "2027-01-01T10:03:15.211Z",
-    "hash": "d443adda9127c3be466048ef1bfcde370a825ccf2b793dc4f5e69904d621ed73",
-    "snapshot_key": "sources/7250a9b325e70086e49364f7b9664766e5012ee433b582f834675f8263d88ff4/d443adda9127c3be466048ef1bfcde370a825ccf2b793dc4f5e69904d621ed73.html",
+    "checked_at": "2027-01-02T18:33:07.579Z",
+    "last_success_at": "2027-01-02T18:33:07.579Z",
+    "hash": "88a41cd04ead7f2c3377f54f1e6ee4ebfb112134514425a7dffe1e45a28bf543",
+    "snapshot_key": "sources/7250a9b325e70086e49364f7b9664766e5012ee433b582f834675f8263d88ff4/88a41cd04ead7f2c3377f54f1e6ee4ebfb112134514425a7dffe1e45a28bf543.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.recht.bund.de/de/home/home_node.html",
-    "checked_at": "2027-01-01T10:03:14.350Z",
-    "last_success_at": "2027-01-01T10:03:14.350Z",
-    "hash": "3e32a3ceb3156fcdf77a447c1c76e20949e0b491dbd21dcf242cbf22898f7e81",
-    "snapshot_key": "sources/142036c4a9e765a783ab90bc915656996fb1b5e5e0e61e15490aee5b701709a9/3e32a3ceb3156fcdf77a447c1c76e20949e0b491dbd21dcf242cbf22898f7e81.html",
+    "checked_at": "2027-01-02T18:33:07.587Z",
+    "last_success_at": "2027-01-02T18:33:07.587Z",
+    "hash": "f52d0f66682a8b5847e88f48ec1c51322c5c8f1ff1d5f173215ef8ae3513ab7f",
+    "snapshot_key": "sources/142036c4a9e765a783ab90bc915656996fb1b5e5e0e61e15490aee5b701709a9/f52d0f66682a8b5847e88f48ec1c51322c5c8f1ff1d5f173215ef8ae3513ab7f.html",
     "changed": 1,
     "error": null
   },
@@ -226,20 +226,20 @@
   },
   {
     "url": "https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt/detail/2025-144",
-    "checked_at": "2026-11-12T19:09:12.107Z",
-    "last_success_at": "2026-11-12T19:09:12.107Z",
-    "hash": "ce39a07eb7b70bb3fd587294c38b7140e97f7db8572d0de288a0fcfca54b384f",
-    "snapshot_key": "sources/de64348826e11431d9ffdb19d5008507300a4002859b4f36b20561ca9f46beff/ce39a07eb7b70bb3fd587294c38b7140e97f7db8572d0de288a0fcfca54b384f.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:26.138Z",
+    "last_success_at": "2027-01-02T18:33:26.138Z",
+    "hash": "5afdf47602fb88ce876fc6cb5a90970fded3f975167ef7165f6fb2dad6150077",
+    "snapshot_key": "sources/de64348826e11431d9ffdb19d5008507300a4002859b4f36b20561ca9f46beff/5afdf47602fb88ce876fc6cb5a90970fded3f975167ef7165f6fb2dad6150077.html",
+    "changed": 1,
     "error": null
   },
   {
     "url": "https://mlw.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/mietpreisbremse-wird-um-ein-jahr-verlaengert",
-    "checked_at": "2026-10-04T06:33:49.415Z",
-    "last_success_at": "2026-10-04T06:33:49.415Z",
-    "hash": "001e9690b98984caf975c301a8cc39b2928b1d05e8d2e01d9728a56953bf9603",
-    "snapshot_key": "sources/5f8d2330c90c3255ed77685664bbd499a82cca9b7a7b6b7cb98b1aa7ae0ae30e/747bef17d9daaa1a4de7c972d5e05ea577da4be55591c3956acd0bd7cfdf67e4.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:26.300Z",
+    "last_success_at": "2027-01-02T18:33:26.300Z",
+    "hash": "36479263ae23fc7d8253dce63e5f6ae2f6906969b649e7a770e9113e84f30b29",
+    "snapshot_key": "sources/5f8d2330c90c3255ed77685664bbd499a82cca9b7a7b6b7cb98b1aa7ae0ae30e/36479263ae23fc7d8253dce63e5f6ae2f6906969b649e7a770e9113e84f30b29.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -253,11 +253,11 @@
   },
   {
     "url": "https://mlw.baden-wuerttemberg.de/de/bauen-wohnen/wohnungsbau/mietpreisbremse/",
-    "checked_at": "2026-11-12T19:09:39.541Z",
-    "last_success_at": "2026-11-12T19:09:39.541Z",
-    "hash": "660df54ece4210f6ddee43ef2677e085db5ce29274c52abcb1b1b12d3b6b1f7f",
-    "snapshot_key": "sources/a54929aab51b68c611a0d7476716b36df69dd3a0264d180434f05e623dc12edd/660df54ece4210f6ddee43ef2677e085db5ce29274c52abcb1b1b12d3b6b1f7f.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:26.150Z",
+    "last_success_at": "2027-01-02T18:33:26.150Z",
+    "hash": "27b60edfb0050373555ccbcac060618296dfd87b006ff239ea95a6c9641c5644",
+    "snapshot_key": "sources/a54929aab51b68c611a0d7476716b36df69dd3a0264d180434f05e623dc12edd/27b60edfb0050373555ccbcac060618296dfd87b006ff239ea95a6c9641c5644.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -442,10 +442,10 @@
   },
   {
     "url": "https://www.thueringer-landtag.de/plenum/neue-gesetze-im-landtag/",
-    "checked_at": "2027-01-01T10:03:15.076Z",
-    "last_success_at": "2027-01-01T10:03:15.076Z",
-    "hash": "c436074121527c88b35c03fabe4c45a28a9dcf96076613190a6da6cbfb876179",
-    "snapshot_key": "sources/0765a2e935cb3baabca59694dd9500bb00922b49e164ba729b9f54e6bb817347/c436074121527c88b35c03fabe4c45a28a9dcf96076613190a6da6cbfb876179.html",
+    "checked_at": "2027-01-02T18:33:08.440Z",
+    "last_success_at": "2027-01-02T18:33:08.440Z",
+    "hash": "c75334c1d7d7bb16743c8a74cd2567d197fc7afb95a251592011d50ca098798c",
+    "snapshot_key": "sources/0765a2e935cb3baabca59694dd9500bb00922b49e164ba729b9f54e6bb817347/c75334c1d7d7bb16743c8a74cd2567d197fc7afb95a251592011d50ca098798c.html",
     "changed": 1,
     "error": null
   },
@@ -460,10 +460,10 @@
   },
   {
     "url": "https://recht.nrw.de/",
-    "checked_at": "2027-01-01T10:03:14.686Z",
-    "last_success_at": "2027-01-01T10:03:14.686Z",
-    "hash": "bd68c119374e30f7c9afdeb6f199f94276e012c76530660551b8511b490e42f1",
-    "snapshot_key": "sources/04e7677e6bfcdc612c940460156b3ad8b0a417ba1d5b1f5b0114de5c53f8a832/bd68c119374e30f7c9afdeb6f199f94276e012c76530660551b8511b490e42f1.html",
+    "checked_at": "2027-01-02T18:33:07.668Z",
+    "last_success_at": "2027-01-02T18:33:07.668Z",
+    "hash": "23c551b2a4896d3e84f32bdb7cc6fe5622d473c34fbc3df118d37bde900e3333",
+    "snapshot_key": "sources/04e7677e6bfcdc612c940460156b3ad8b0a417ba1d5b1f5b0114de5c53f8a832/23c551b2a4896d3e84f32bdb7cc6fe5622d473c34fbc3df118d37bde900e3333.html",
     "changed": 1,
     "error": null
   },
@@ -478,26 +478,26 @@
   },
   {
     "url": "https://verkuendung.rlp.de/de/",
-    "checked_at": "2027-01-01T10:03:14.377Z",
-    "last_success_at": "2027-01-01T10:03:14.377Z",
-    "hash": "2dd4e6ff29538f65beffa0b76857993f414ff8d8c4965928340dc9b6adc34e57",
-    "snapshot_key": "sources/4f90056c234f18e09d5c102f1c43afbbd398c5df0a10eccf34f5d719c7e81583/2dd4e6ff29538f65beffa0b76857993f414ff8d8c4965928340dc9b6adc34e57.html",
+    "checked_at": "2027-01-02T18:33:08.109Z",
+    "last_success_at": "2027-01-02T18:33:08.109Z",
+    "hash": "916096c97be4674bc3f8f56d1db41b95b28e26a82cf22eeeeadf690fb67034c8",
+    "snapshot_key": "sources/4f90056c234f18e09d5c102f1c43afbbd398c5df0a10eccf34f5d719c7e81583/916096c97be4674bc3f8f56d1db41b95b28e26a82cf22eeeeadf690fb67034c8.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.amtsblatt.saarland.de/jportal/portal/page/fpverksl.psml",
-    "checked_at": "2027-01-01T10:03:14.884Z",
-    "last_success_at": "2027-01-01T10:03:14.884Z",
-    "hash": "c93e015973b7db5066a868bc5a7a6e59ed4009b2898f6ab58092bbbdf87d5fd3",
-    "snapshot_key": "sources/e2ff6058b6fd8ea405d40678307f10bf607ec91c51a97fb84262b1fe2d2c68bc/c93e015973b7db5066a868bc5a7a6e59ed4009b2898f6ab58092bbbdf87d5fd3.html",
+    "checked_at": "2027-01-02T18:33:07.940Z",
+    "last_success_at": "2027-01-02T18:33:07.940Z",
+    "hash": "aa5f3cdb8e87a6db789dd1372e584028ca1db820392d9212307b8048b27a5b34",
+    "snapshot_key": "sources/e2ff6058b6fd8ea405d40678307f10bf607ec91c51a97fb84262b1fe2d2c68bc/aa5f3cdb8e87a6db789dd1372e584028ca1db820392d9212307b8048b27a5b34.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://verkuendung.hessen.de/",
-    "checked_at": "2027-01-01T10:03:14.414Z",
-    "last_success_at": "2027-01-01T10:03:14.414Z",
+    "checked_at": "2027-01-02T18:33:07.707Z",
+    "last_success_at": "2027-01-02T18:33:07.707Z",
     "hash": "001327eefb32dd9b89518c6124bfb93e9023a000ce1431a578a17ae7e301e7db",
     "snapshot_key": "sources/a49a735776e2bc36e8c30cf06c582951be36e84cdaea986f53cc898d06743c1a/001327eefb32dd9b89518c6124bfb93e9023a000ce1431a578a17ae7e301e7db.html",
     "changed": 1,
@@ -505,8 +505,8 @@
   },
   {
     "url": "https://www.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen/gesetzblatt",
-    "checked_at": "2027-01-01T10:03:14.863Z",
-    "last_success_at": "2027-01-01T10:03:14.863Z",
+    "checked_at": "2027-01-02T18:33:08.270Z",
+    "last_success_at": "2027-01-02T18:33:08.270Z",
     "hash": "19aa47a024fb03ac9bdd1d839c1e130005b1aa25752ec2d733dfd80d36749261",
     "snapshot_key": "sources/05b98c891f94b65daae45b36d2740baa58777399050b78ce74554bdb99126f53/19aa47a024fb03ac9bdd1d839c1e130005b1aa25752ec2d733dfd80d36749261.html",
     "changed": 1,
@@ -514,8 +514,8 @@
   },
   {
     "url": "https://www.verkuendung-bayern.de/",
-    "checked_at": "2027-01-01T10:03:14.576Z",
-    "last_success_at": "2027-01-01T10:03:14.576Z",
+    "checked_at": "2027-01-02T18:33:07.918Z",
+    "last_success_at": "2027-01-02T18:33:07.918Z",
     "hash": "ddc5cce0d5633d490bee377c522dfb50afc4023f61d77ba33865cbf0cba83f5e",
     "snapshot_key": "sources/49e6f43a71d5387c09b1c8f3753a9735ab99f0f2f313398fa848bc46722ce855/ddc5cce0d5633d490bee377c522dfb50afc4023f61d77ba33865cbf0cba83f5e.html",
     "changed": 1,
@@ -523,26 +523,26 @@
   },
   {
     "url": "https://verkuendungsportal.schleswig-holstein.de/home",
-    "checked_at": "2027-01-01T10:03:14.445Z",
-    "last_success_at": "2027-01-01T10:03:14.445Z",
-    "hash": "918f53a7e4b30deb7b52e0d197bc4a502502b6f3961d8b4295e7a1cd6d16f542",
-    "snapshot_key": "sources/894dc7838bf410442adf2b0b4de71473b8e9ad98c8ecf7d0e141fb9976d9fcc0/918f53a7e4b30deb7b52e0d197bc4a502502b6f3961d8b4295e7a1cd6d16f542.html",
+    "checked_at": "2027-01-02T18:33:07.848Z",
+    "last_success_at": "2027-01-02T18:33:07.848Z",
+    "hash": "8ab46373e4340e4d3b181a22d5686b7030d299844aa16a19ce20d75ede32d13d",
+    "snapshot_key": "sources/894dc7838bf410442adf2b0b4de71473b8e9ad98c8ecf7d0e141fb9976d9fcc0/8ab46373e4340e4d3b181a22d5686b7030d299844aa16a19ce20d75ede32d13d.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/veroeffentlichungen",
-    "checked_at": "2027-01-01T10:03:14.800Z",
-    "last_success_at": "2027-01-01T10:03:14.800Z",
-    "hash": "59e3937d9871a091896f6fbd4b33082ce6f06b258ea674543cd01a2da942d390",
-    "snapshot_key": "sources/7d960f09f528fc852beae9dd67974fa6333659b3faf8d4b778d56589d319e230/59e3937d9871a091896f6fbd4b33082ce6f06b258ea674543cd01a2da942d390.html",
+    "checked_at": "2027-01-02T18:33:08.127Z",
+    "last_success_at": "2027-01-02T18:33:08.127Z",
+    "hash": "6784dfad1b8c4d058ffa8573d46342b2ec1c833c6f7bfff99e245ef6a8af2840",
+    "snapshot_key": "sources/7d960f09f528fc852beae9dd67974fa6333659b3faf8d4b778d56589d319e230/6784dfad1b8c4d058ffa8573d46342b2ec1c833c6f7bfff99e245ef6a8af2840.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.gesetzblatt.bremen.de/",
-    "checked_at": "2027-01-01T10:03:14.757Z",
-    "last_success_at": "2027-01-01T10:03:14.757Z",
+    "checked_at": "2027-01-02T18:33:08.230Z",
+    "last_success_at": "2027-01-02T18:33:08.230Z",
     "hash": "5829f939ca34528fc71d883654f2d86f09f3c7cd51a7dcbf9a0f82e03d4d32bd",
     "snapshot_key": "sources/8fde9f1f0bf99d4984ef960530473fcc2ea3f7de804b80137b15946e5662ad95/5829f939ca34528fc71d883654f2d86f09f3c7cd51a7dcbf9a0f82e03d4d32bd.html",
     "changed": 1,
@@ -550,12 +550,12 @@
   },
   {
     "url": "https://www.niedersachsen.de/politik_staat/gesetze_verordnungen_und_sonstige_vorschriften/aktuelle_verkundungsblatter/download-verkuendungsblaetter-108794.html",
-    "checked_at": "2027-01-01T10:03:14.930Z",
+    "checked_at": "2027-01-02T18:33:08.157Z",
     "last_success_at": "2026-12-09T20:52:38.859Z",
     "hash": "ff7c88fd24bfbdf4747cbb973e6b148a4b43d81378e723aa9ca296db9d667cb3",
     "snapshot_key": "sources/e10413c1df5c72027d12c20893e10fa4189d14dabd3b48cdfa772fd01f2dcc51/ff7c88fd24bfbdf4747cbb973e6b148a4b43d81378e723aa9ca296db9d667cb3.html",
     "changed": 0,
-    "error": "Client-rendered shell"
+    "error": "Script shell, see separate render"
   },
   {
     "url": "https://www.regierung-mv.de/Landesregierung/jm/service_justizministerium/verkuendungsblaetter/gesetz-verordnungsblaetter",
@@ -586,26 +586,26 @@
   },
   {
     "url": "https://www.revosax.sachsen.de/",
-    "checked_at": "2027-01-01T10:03:14.936Z",
-    "last_success_at": "2027-01-01T10:03:14.936Z",
-    "hash": "c9465b8bd52e7d30fed349e86a73f5865528562cc4e1a2e697909b81bdcca823",
-    "snapshot_key": "sources/d68b21f558cac1a808aaddc2cffe5c6673cbf8fac90aa14fc00bdb0ae1c32680/c9465b8bd52e7d30fed349e86a73f5865528562cc4e1a2e697909b81bdcca823.html",
+    "checked_at": "2027-01-02T18:33:08.280Z",
+    "last_success_at": "2027-01-02T18:33:08.280Z",
+    "hash": "6eb8af53feb9fdd9f313cce370a265acbc5ec528129dd0d2196207c9deb0cf9a",
+    "snapshot_key": "sources/d68b21f558cac1a808aaddc2cffe5c6673cbf8fac90aa14fc00bdb0ae1c32680/6eb8af53feb9fdd9f313cce370a265acbc5ec528129dd0d2196207c9deb0cf9a.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.medienservice.sachsen.de/",
-    "checked_at": "2027-01-01T10:03:15.410Z",
-    "last_success_at": "2027-01-01T10:03:15.410Z",
-    "hash": "d7a4d9ba5e605049910976708d038e7dfd28a4b20e044611b0b6faa5d826ad82",
-    "snapshot_key": "sources/3d61e6a4098c14180d5bb1670c5a279f186b4f16cd2de4af1b45b4e380b262ce/d7a4d9ba5e605049910976708d038e7dfd28a4b20e044611b0b6faa5d826ad82.html",
+    "checked_at": "2027-01-02T18:33:08.771Z",
+    "last_success_at": "2027-01-02T18:33:08.771Z",
+    "hash": "23210b539c23c14572bb08163c13139608a39b60841cf61060be997499bd543a",
+    "snapshot_key": "sources/3d61e6a4098c14180d5bb1670c5a279f186b4f16cd2de4af1b45b4e380b262ce/23210b539c23c14572bb08163c13139608a39b60841cf61060be997499bd543a.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag.sachsen-anhalt.de/",
-    "checked_at": "2027-01-01T10:03:14.963Z",
-    "last_success_at": "2027-01-01T10:03:14.963Z",
+    "checked_at": "2027-01-02T18:33:08.306Z",
+    "last_success_at": "2027-01-02T18:33:08.306Z",
     "hash": "d9dcfb09fbd844dd747b160eeb6df057e78eebe94442df9cbfe9190dd0e465e4",
     "snapshot_key": "sources/09e377bc5958ea0da09cc56937a6e8082cf93a986ece35d76797ba6b1ebc5c91/d9dcfb09fbd844dd747b160eeb6df057e78eebe94442df9cbfe9190dd0e465e4.html",
     "changed": 1,
@@ -613,7 +613,7 @@
   },
   {
     "url": "https://www.landtag.sachsen-anhalt.de/dokumente/aktuelle-dokumente",
-    "checked_at": "2027-01-01T10:03:15.196Z",
+    "checked_at": "2027-01-02T18:33:08.434Z",
     "last_success_at": "2026-10-10T23:50:20.538680Z",
     "hash": "57f386216b5cbffac5f271789ab86d25976bb575e716fd16a0404a76c381cfbf",
     "snapshot_key": "sources/a829fd74afdc079e466515e03e10b86d2b7c3fd4e100e503e70f25536a0f9b0e/57f386216b5cbffac5f271789ab86d25976bb575e716fd16a0404a76c381cfbf.html",
@@ -622,7 +622,7 @@
   },
   {
     "url": "https://www.thueringer-landtag.de/dokumente/parlamentsdokumentation/",
-    "checked_at": "2027-01-01T10:03:15.074Z",
+    "checked_at": "2027-01-02T18:33:08.428Z",
     "last_success_at": "2026-12-09T20:52:38.861Z",
     "hash": "1162589af062fdb6d9f604ca7d6b7d2d8aa0f471918a72b11f27a5b28d7349d9",
     "snapshot_key": "sources/250db9aac605b492083fcba026b85c8e1a686705cffcb2b1b8697216a1d5a007/1162589af062fdb6d9f604ca7d6b7d2d8aa0f471918a72b11f27a5b28d7349d9.html",
@@ -631,19 +631,19 @@
   },
   {
     "url": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2026/",
-    "checked_at": "2027-01-01T10:03:15.088Z",
-    "last_success_at": "2027-01-01T10:03:15.088Z",
-    "hash": "1872b01e1832e4843a915088cde57238928598d62d72a02dd8286bf7256c26de",
-    "snapshot_key": "sources/8e3ed629721df84d0743790790f97ac391e882afa3a862893a5a1d301e69bc2f/1872b01e1832e4843a915088cde57238928598d62d72a02dd8286bf7256c26de.html",
+    "checked_at": "2027-01-02T18:33:08.451Z",
+    "last_success_at": "2027-01-02T18:33:08.451Z",
+    "hash": "859ab46ae3b1ec9d3bdcf2a4c48367103240d70ce717e13bc1c58159330f66ad",
+    "snapshot_key": "sources/8e3ed629721df84d0743790790f97ac391e882afa3a862893a5a1d301e69bc2f/859ab46ae3b1ec9d3bdcf2a4c48367103240d70ce717e13bc1c58159330f66ad.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://bravors.brandenburg.de/de/veroeffentlichungsblaetter_chronologisch/2026",
-    "checked_at": "2027-01-01T10:03:14.934Z",
-    "last_success_at": "2027-01-01T10:03:14.934Z",
-    "hash": "8f6b7886397fc3ec7a8549c3e21fa1c1c615a254f01df5591cca117d2cd8e55d",
-    "snapshot_key": "sources/54fd95facaa2abf85831ff66be14f2d09a3cb6d5e22350c465aeab5b197b7c8d/8f6b7886397fc3ec7a8549c3e21fa1c1c615a254f01df5591cca117d2cd8e55d.html",
+    "checked_at": "2027-01-02T18:33:08.257Z",
+    "last_success_at": "2027-01-02T18:33:08.257Z",
+    "hash": "228fcb1a89b4a4497d6e41deeebcb74a91740998cdcc4c0a0e6e18869cc5d3de",
+    "snapshot_key": "sources/54fd95facaa2abf85831ff66be14f2d09a3cb6d5e22350c465aeab5b197b7c8d/228fcb1a89b4a4497d6e41deeebcb74a91740998cdcc4c0a0e6e18869cc5d3de.html",
     "changed": 1,
     "error": null
   },
@@ -676,7 +676,7 @@
   },
   {
     "url": "https://www.landtag.ltsh.de/infothek/wahl20/plenum/beschlusspro_seite/",
-    "checked_at": "2027-01-01T10:03:15.105Z",
+    "checked_at": "2027-01-02T18:33:08.516Z",
     "last_success_at": "2026-11-30T19:43:49.183Z",
     "hash": "e9c70b66b363bac4fbec27bd8b2f3b0da4806c496c1ee625d4725f86cb6db201",
     "snapshot_key": "sources/43190db45296b136cdac93bab9b8a5a93f8e0f4b7cd0fdf85012519e7127927e/e9c70b66b363bac4fbec27bd8b2f3b0da4806c496c1ee625d4725f86cb6db201.html",
@@ -685,34 +685,34 @@
   },
   {
     "url": "https://www.hamburgische-buergerschaft.de/recherche-info/protokolle",
-    "checked_at": "2027-01-01T10:03:15.343Z",
-    "last_success_at": "2027-01-01T10:03:15.343Z",
-    "hash": "35235e1e72a7f0f42af42854d4155c300ee681a6a6f6b53b03aec0fa36233b32",
-    "snapshot_key": "sources/ce1dccd70a6606a59cb83a19d365d2df6089388cb693d7421ba8769b8109cf1b/35235e1e72a7f0f42af42854d4155c300ee681a6a6f6b53b03aec0fa36233b32.html",
+    "checked_at": "2027-01-02T18:33:08.675Z",
+    "last_success_at": "2027-01-02T18:33:08.675Z",
+    "hash": "a3be998e9ae48b067f9564e0760fae3c33b2d664801a8480b5333497452f225e",
+    "snapshot_key": "sources/ce1dccd70a6606a59cb83a19d365d2df6089388cb693d7421ba8769b8109cf1b/a3be998e9ae48b067f9564e0760fae3c33b2d664801a8480b5333497452f225e.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.schleswig-holstein.de/DE/landesportal/presse/pressemitteilungen",
-    "checked_at": "2027-01-01T10:03:15.428Z",
-    "last_success_at": "2027-01-01T10:03:15.428Z",
-    "hash": "425392908f1968d30d82eccc3a8f63b48259f56741c7a46686ca199367faf1d8",
-    "snapshot_key": "sources/100abfbb9efd959abdb6a0cbf0bbbe484d5dec71f018e8f75ae77da67e2007c6/425392908f1968d30d82eccc3a8f63b48259f56741c7a46686ca199367faf1d8.html",
+    "checked_at": "2027-01-02T18:33:08.761Z",
+    "last_success_at": "2027-01-02T18:33:08.761Z",
+    "hash": "9c74761ace3dfd0fb084728f73e244577996c6864c40b310d6d40542329dbc06",
+    "snapshot_key": "sources/100abfbb9efd959abdb6a0cbf0bbbe484d5dec71f018e8f75ae77da67e2007c6/9c74761ace3dfd0fb084728f73e244577996c6864c40b310d6d40542329dbc06.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.hamburg.de/politik-und-verwaltung/senat/presseservice-des-senats/pressemeldungen-des-senats",
-    "checked_at": "2027-01-01T10:03:15.349Z",
-    "last_success_at": "2027-01-01T10:03:15.349Z",
-    "hash": "4b3e1c5a53ac86d302f4a5b096b1ebba098c90c9092a9454958289e266ec70d1",
-    "snapshot_key": "sources/d328044fe5a9eab829d7743b249a7b0cc3cfd1b02cc3b8e694b0cb2b57f71f80/4b3e1c5a53ac86d302f4a5b096b1ebba098c90c9092a9454958289e266ec70d1.html",
+    "checked_at": "2027-01-02T18:33:08.719Z",
+    "last_success_at": "2027-01-02T18:33:08.719Z",
+    "hash": "5e4a8f7f032d4cd65e9aaeb66da2f42db38e5394f564dbb8e86e6ad637caa961",
+    "snapshot_key": "sources/d328044fe5a9eab829d7743b249a7b0cc3cfd1b02cc3b8e694b0cb2b57f71f80/5e4a8f7f032d4cd65e9aaeb66da2f42db38e5394f564dbb8e86e6ad637caa961.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bremische-buergerschaft.de/index.php?id=480",
-    "checked_at": "2027-01-01T10:03:15.217Z",
+    "checked_at": "2027-01-02T18:33:08.575Z",
     "last_success_at": "2026-10-15T08:30:13.966Z",
     "hash": "9adc9581eb031fdca88bd1efb511bf68ec342c2ced3ff49440fd6310c58cd70e",
     "snapshot_key": "sources/72f26b29d10c261e770c670935e13f2411c492963fd67c06f6f961f3decc8c7b/9adc9581eb031fdca88bd1efb511bf68ec342c2ced3ff49440fd6310c58cd70e.html",
@@ -721,71 +721,71 @@
   },
   {
     "url": "https://www.senatspressestelle.bremen.de/pressemitteilungen-1464",
-    "checked_at": "2027-01-01T10:03:15.577Z",
-    "last_success_at": "2027-01-01T10:03:15.577Z",
-    "hash": "9f6fc5ce00a631ede75160d1ea43dd244168bb521f286c36669a5c9657c09645",
-    "snapshot_key": "sources/418f578cbb9db66046120969317d759631dee79df64a09a6b684f541096ddd83/9f6fc5ce00a631ede75160d1ea43dd244168bb521f286c36669a5c9657c09645.html",
+    "checked_at": "2027-01-02T18:33:08.819Z",
+    "last_success_at": "2027-01-02T18:33:08.819Z",
+    "hash": "c52eaeffb5f627b961949ef0e402632462f632fc643609e31232372f354a92a2",
+    "snapshot_key": "sources/418f578cbb9db66046120969317d759631dee79df64a09a6b684f541096ddd83/c52eaeffb5f627b961949ef0e402632462f632fc643609e31232372f354a92a2.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag-niedersachsen.de/dokumentensuche/",
-    "checked_at": "2027-01-01T10:03:15.273Z",
-    "last_success_at": "2027-01-01T10:03:15.273Z",
-    "hash": "acbe6b7924e674f875bc94927c092106b4ba72809d16b8be40c7c87e37f54af0",
-    "snapshot_key": "sources/3f29daf67476e1214da0468c66aa03dc0bff3a7857e8e5810d2d0be59ba2591a/acbe6b7924e674f875bc94927c092106b4ba72809d16b8be40c7c87e37f54af0.html",
+    "checked_at": "2027-01-02T18:33:08.696Z",
+    "last_success_at": "2027-01-02T18:33:08.696Z",
+    "hash": "7da704f324861ceafd0c117f4bcd2ecc7b3319ebb0edcf346a952110738a07fd",
+    "snapshot_key": "sources/3f29daf67476e1214da0468c66aa03dc0bff3a7857e8e5810d2d0be59ba2591a/7da704f324861ceafd0c117f4bcd2ecc7b3319ebb0edcf346a952110738a07fd.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.niedersachsen.de/startseite/service/presse/presseinformationen/",
-    "checked_at": "2027-01-01T10:03:15.706Z",
-    "last_success_at": "2027-01-01T10:03:15.706Z",
-    "hash": "8ee8dae07a934fd2c5139417348bb02ea8d1af47f7cfd2b5ede06e76a1f63da9",
-    "snapshot_key": "sources/66e6755d4604401a31b4a94af713a9eeb359af17e50387f0c1f4bc0888dbf94a/8ee8dae07a934fd2c5139417348bb02ea8d1af47f7cfd2b5ede06e76a1f63da9.html",
+    "checked_at": "2027-01-02T18:33:09.031Z",
+    "last_success_at": "2027-01-02T18:33:09.031Z",
+    "hash": "a79512162f208307b8d0e372f1156236a502f91a4c1110c98988df28377c35cb",
+    "snapshot_key": "sources/66e6755d4604401a31b4a94af713a9eeb359af17e50387f0c1f4bc0888dbf94a/a79512162f208307b8d0e372f1156236a502f91a4c1110c98988df28377c35cb.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag-mv.de/plenum-und-ausschuesse/plenum/vergangene-plenarsitzungen",
-    "checked_at": "2027-01-01T10:03:15.542Z",
-    "last_success_at": "2027-01-01T10:03:15.542Z",
-    "hash": "cd7db3b6dc8b7866bb9879d3401f5933e8b3ca1994afe0dfb579c0e448974af0",
-    "snapshot_key": "sources/c8fb5fc8c89843934edcb32776083300c68cd39f8f1a73870db8d2f0db3c4778/cd7db3b6dc8b7866bb9879d3401f5933e8b3ca1994afe0dfb579c0e448974af0.html",
+    "checked_at": "2027-01-02T18:33:09.044Z",
+    "last_success_at": "2027-01-02T18:33:09.044Z",
+    "hash": "94d5d1bd5a9ebc61d4030f383906993b1ad49410a7df07a659f6506038e132c1",
+    "snapshot_key": "sources/c8fb5fc8c89843934edcb32776083300c68cd39f8f1a73870db8d2f0db3c4778/94d5d1bd5a9ebc61d4030f383906993b1ad49410a7df07a659f6506038e132c1.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://pardok.parlament-berlin.de/portala/start.tt.html",
-    "checked_at": "2027-01-01T10:03:15.388Z",
+    "checked_at": "2027-01-02T18:33:08.829Z",
     "last_success_at": "2026-12-09T20:52:38.860Z",
     "hash": "9676c82d9678a8424ede8d165deaeadfd734f41c9876bbc5078b276b19af08bd",
     "snapshot_key": "sources/ad12be3d7462c3b312c162e2ed50366de5dea01335feb15f00c8734873ae7ccb/9676c82d9678a8424ede8d165deaeadfd734f41c9876bbc5078b276b19af08bd.html",
     "changed": 0,
-    "error": "Maintenance page"
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.regierung-mv.de/Aktuell/",
-    "checked_at": "2027-01-01T10:03:16.606Z",
-    "last_success_at": "2027-01-01T10:03:16.606Z",
-    "hash": "c84c3d187f8a69b56d8abad858991f902d38fb5b92fb1300eac0f157c3bcf18b",
-    "snapshot_key": "sources/6e980ccadd265cae117614d4d746a0e4eb138d9d4e46be82e3dbc8c043b2d8f7/c84c3d187f8a69b56d8abad858991f902d38fb5b92fb1300eac0f157c3bcf18b.html",
+    "checked_at": "2027-01-02T18:33:09.954Z",
+    "last_success_at": "2027-01-02T18:33:09.954Z",
+    "hash": "61d919bbbacb1ef9ddc35b3c19d5646a9040797067341ec0a00a17617d7ff2aa",
+    "snapshot_key": "sources/6e980ccadd265cae117614d4d746a0e4eb138d9d4e46be82e3dbc8c043b2d8f7/61d919bbbacb1ef9ddc35b3c19d5646a9040797067341ec0a00a17617d7ff2aa.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/",
-    "checked_at": "2027-01-01T10:03:15.410Z",
-    "last_success_at": "2027-01-01T10:03:15.410Z",
-    "hash": "b5a0e6884d396e40f9ad8471cb3b9a06c06a39c6305cf1c779b07e9dabf8368d",
-    "snapshot_key": "sources/6b459f6f73194c9b7463818266fec5d1a398ee9a9e2d23934c493a7380031041/b5a0e6884d396e40f9ad8471cb3b9a06c06a39c6305cf1c779b07e9dabf8368d.html",
+    "checked_at": "2027-01-02T18:33:08.922Z",
+    "last_success_at": "2027-01-02T18:33:08.922Z",
+    "hash": "c1c6aa32f394817df2e802c1f19f67d45281f1381a882c7a134eb9a99595e830",
+    "snapshot_key": "sources/6b459f6f73194c9b7463818266fec5d1a398ee9a9e2d23934c493a7380031041/c1c6aa32f394817df2e802c1f19f67d45281f1381a882c7a134eb9a99595e830.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag.brandenburg.de/de/parlament/plenum_und_gesetze/beschlossene_gesetze/beschlossene_gesetze_der_8._wahlperiode/39257",
-    "checked_at": "2027-01-01T10:03:15.741Z",
-    "last_success_at": "2027-01-01T10:03:15.741Z",
+    "checked_at": "2027-01-02T18:33:09.177Z",
+    "last_success_at": "2027-01-02T18:33:09.177Z",
     "hash": "c7512c0685efd748f7b58a21fa48fe120439c24c62c5552625d8eb26bdf50bf6",
     "snapshot_key": "sources/ed907b96b1e1c2857f9f566aa32de8641dede289b75f888ebd3282b8ac073177/c7512c0685efd748f7b58a21fa48fe120439c24c62c5552625d8eb26bdf50bf6.html",
     "changed": 1,
@@ -793,26 +793,26 @@
   },
   {
     "url": "https://landesregierung-brandenburg.de/",
-    "checked_at": "2027-01-01T10:03:15.759Z",
-    "last_success_at": "2026-12-09T20:52:38.860Z",
-    "hash": "2f0538bff559e9fae3fd627ae3acd0a23e180a3575fdfc238b10d7a57bc36f1b",
-    "snapshot_key": "sources/c13f2d7ea685594cb9d0f2f6abdc38686001df14ec69e145a79dcc32607275eb/2f0538bff559e9fae3fd627ae3acd0a23e180a3575fdfc238b10d7a57bc36f1b.html",
+    "checked_at": "2027-01-02T18:33:09.180Z",
+    "last_success_at": "2027-01-02T18:33:09.180Z",
+    "hash": "df60772f6cb31b9bb109e19631567e198a3e39f4da2a51570c6b80940d2808b5",
+    "snapshot_key": "sources/c13f2d7ea685594cb9d0f2f6abdc38686001df14ec69e145a79dcc32607275eb/df60772f6cb31b9bb109e19631567e198a3e39f4da2a51570c6b80940d2808b5.html",
     "changed": 1,
-    "error": "Client-rendered shell"
+    "error": null
   },
   {
     "url": "https://www.landtag.sachsen.de/de/aktuelles/plenarsitzungen/index.cshtml",
-    "checked_at": "2027-01-01T10:03:15.700Z",
-    "last_success_at": "2027-01-01T10:03:15.700Z",
-    "hash": "87aba6be81a98bf9c0f86f3df2d3ab21c4f0e31f7be90bbfb6424cf967a63029",
-    "snapshot_key": "sources/0b60400dee996bf4428a319456ee426c7d4fc4e96b156ec6c6a789842cc23de6/87aba6be81a98bf9c0f86f3df2d3ab21c4f0e31f7be90bbfb6424cf967a63029.html",
+    "checked_at": "2027-01-02T18:33:09.109Z",
+    "last_success_at": "2027-01-02T18:33:09.109Z",
+    "hash": "a2f5d892395567d01efbc5c2fd9071af676a310cf4081f99d5882e3657eed9b8",
+    "snapshot_key": "sources/0b60400dee996bf4428a319456ee426c7d4fc4e96b156ec6c6a789842cc23de6/a2f5d892395567d01efbc5c2fd9071af676a310cf4081f99d5882e3657eed9b8.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag.sachsen-anhalt.de/archiv",
-    "checked_at": "2027-01-01T10:03:15.496Z",
-    "last_success_at": "2027-01-01T10:03:15.496Z",
+    "checked_at": "2027-01-02T18:33:09.296Z",
+    "last_success_at": "2027-01-02T18:33:09.296Z",
     "hash": "70f7338346613e71e6ad4c87f1d89d44e607fc51688660bc03a71d1aaa364eaf",
     "snapshot_key": "sources/4bad5cb8327088774e4d70987a1212973f9d4daab92e946749a797db3b177870/70f7338346613e71e6ad4c87f1d89d44e607fc51688660bc03a71d1aaa364eaf.html",
     "changed": 1,
@@ -820,25 +820,25 @@
   },
   {
     "url": "https://www.medienservice.sachsen.de/medien/",
-    "checked_at": "2027-01-01T10:03:16.046Z",
-    "last_success_at": "2027-01-01T10:03:16.046Z",
-    "hash": "47d0cd7c95362473fd93aabefd98786518292a1610cb0020b02c7c2a9d9caaf0",
-    "snapshot_key": "sources/daf1f194601f939c5c5281cdeacf1e340e5b80a08a0c1b9dc20546e7388bff57/47d0cd7c95362473fd93aabefd98786518292a1610cb0020b02c7c2a9d9caaf0.html",
+    "checked_at": "2027-01-02T18:33:09.588Z",
+    "last_success_at": "2027-01-02T18:33:09.588Z",
+    "hash": "31323c2e9406c9b64e2c62a1a72422010074d3850b30a62115252c009bc3c7a3",
+    "snapshot_key": "sources/daf1f194601f939c5c5281cdeacf1e340e5b80a08a0c1b9dc20546e7388bff57/31323c2e9406c9b64e2c62a1a72422010074d3850b30a62115252c009bc3c7a3.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.thueringer-landtag.de/plenum/protokolle/",
-    "checked_at": "2027-01-01T10:03:15.676Z",
-    "last_success_at": "2027-01-01T10:03:15.676Z",
-    "hash": "4a42e1506e40e79014dbb93fac6b3d69cb19c1af9565222650fd10a92e0b0135",
-    "snapshot_key": "sources/780bc4c00e046c3bade3ceaca9aeab1a7ca44e008cc8a16f00fded8656c17f33/4a42e1506e40e79014dbb93fac6b3d69cb19c1af9565222650fd10a92e0b0135.html",
+    "checked_at": "2027-01-02T18:33:09.194Z",
+    "last_success_at": "2027-01-02T18:33:09.194Z",
+    "hash": "b0974553bde9b064ddde2acd2fa6398562a2354e0ccab2ba892b9be4745423e9",
+    "snapshot_key": "sources/780bc4c00e046c3bade3ceaca9aeab1a7ca44e008cc8a16f00fded8656c17f33/b0974553bde9b064ddde2acd2fa6398562a2354e0ccab2ba892b9be4745423e9.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.sachsen-anhalt.de/lj/politik-und-verwaltung/service/politik-aktuell/pressemitteilungen",
-    "checked_at": "2027-01-01T10:03:15.707Z",
+    "checked_at": "2027-01-02T18:33:09.244Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
@@ -847,17 +847,17 @@
   },
   {
     "url": "https://thueringen.de/medienservice/medieninformationen",
-    "checked_at": "2027-01-01T10:03:15.672Z",
+    "checked_at": "2027-01-02T18:33:09.222Z",
     "last_success_at": "2026-12-09T20:52:38.854Z",
     "hash": "d7bce588350427ac9953dd5319966ca2c574a73989c97a40eb4149dbffb9106f",
     "snapshot_key": "sources/7ad2be0a5e43f27b2ea1835e3f80e25fc6ef382894e006c5b730b1b608e3b116/d7bce588350427ac9953dd5319966ca2c574a73989c97a40eb4149dbffb9106f.html",
     "changed": 1,
-    "error": "CAPTCHA"
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.landtag.nrw.de/cms/render/live/de/sites/landtag-r20/home/dokumente/dokumentensuche/ubersichtsseite-reden--protoko-1/protokolle-18-wahlperiode-2022-2.html?ausschuss=Plenum",
-    "checked_at": "2027-01-01T10:03:16.004Z",
-    "last_success_at": "2027-01-01T10:03:16.004Z",
+    "checked_at": "2027-01-02T18:33:09.677Z",
+    "last_success_at": "2027-01-02T18:33:09.677Z",
     "hash": "009015f5c9dfd36a1f86c1a1f29482a88bc09675dfec13d077cc9a3fe25e2599",
     "snapshot_key": "sources/9fe5612612bd7f66a5e3a1d94d85b4b27959b9b0670c2d2bb3f4db41c91f7392/009015f5c9dfd36a1f86c1a1f29482a88bc09675dfec13d077cc9a3fe25e2599.html",
     "changed": 1,
@@ -865,35 +865,35 @@
   },
   {
     "url": "https://www.land.nrw/pressemitteilungen",
-    "checked_at": "2027-01-01T10:03:15.761Z",
+    "checked_at": "2027-01-02T18:33:44.196Z",
     "last_success_at": "2026-11-02T21:14:01.039Z",
     "hash": "067e26ba1471410a41265787a06d022ab3048826989b0c0e5a36262fb5a59e68",
     "snapshot_key": "sources/c65d8cbcd87c97e19a2e5a9c89f220927973e1a91f0b2e2bdb1204c0f12e48a1/067e26ba1471410a41265787a06d022ab3048826989b0c0e5a36262fb5a59e68.html",
     "changed": 0,
-    "error": "HTTP 403"
+    "error": "curl: (28) Connection timed out after 35003 milliseconds"
   },
   {
     "url": "https://opal.rlp.de/portal/dokumente.tt.html",
-    "checked_at": "2027-01-01T10:03:21.742Z",
+    "checked_at": "2027-01-02T18:33:27.356Z",
     "last_success_at": "2026-12-09T20:52:38.865Z",
     "hash": "158d0bd799753b34a0540c7bf09dd04d87f12bbe8449beef9197a6fd1917a324",
     "snapshot_key": "sources/b663edf2e338dddd9cd28963e3f669f0b4c7a8f3b2bb4a346aa2f2ddfcdfdf96/158d0bd799753b34a0540c7bf09dd04d87f12bbe8449beef9197a6fd1917a324.html",
     "changed": 1,
-    "error": "curl: (7) Failed to connect to opal.rlp.de port 443 after 6033 ms: Couldn't connect to server\n"
+    "error": "curl: (35) Recv failure: Operation timed out"
   },
   {
     "url": "https://www.rlp.de/service/pressemitteilungen",
-    "checked_at": "2027-01-01T10:03:15.815Z",
-    "last_success_at": "2027-01-01T10:03:15.815Z",
-    "hash": "6fed381271164fde6603d366dbcc1d4f9b594c9c6f4bf608271bc25d0333f473",
-    "snapshot_key": "sources/0748355ee924692201d8b3fbff2c6b985bef4b447ba74c7828824bbe2e395fc7/6fed381271164fde6603d366dbcc1d4f9b594c9c6f4bf608271bc25d0333f473.html",
+    "checked_at": "2027-01-02T18:33:09.566Z",
+    "last_success_at": "2027-01-02T18:33:09.566Z",
+    "hash": "8b5bdc780b0c219741fae8f77e52103c7cc910acf2e7b4d23a083821568a5715",
+    "snapshot_key": "sources/0748355ee924692201d8b3fbff2c6b985bef4b447ba74c7828824bbe2e395fc7/8b5bdc780b0c219741fae8f77e52103c7cc910acf2e7b4d23a083821568a5715.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.landtag-saar.de/aktuelles/",
-    "checked_at": "2027-01-01T10:03:16.013Z",
-    "last_success_at": "2027-01-01T10:03:16.013Z",
+    "checked_at": "2027-01-02T18:33:09.556Z",
+    "last_success_at": "2027-01-02T18:33:09.556Z",
     "hash": "9075580f511e9fa8201b47031f0b5280441cca802731e8e0b4ede9f97e980f72",
     "snapshot_key": "sources/30737609f78e3a1c678f381fffcf4f826b3a7091141214521d30daede7175dc5/9075580f511e9fa8201b47031f0b5280441cca802731e8e0b4ede9f97e980f72.html",
     "changed": 1,
@@ -901,7 +901,7 @@
   },
   {
     "url": "https://www.saarland.de/DE/presse-informationen/medienservice/medieninfos",
-    "checked_at": "2027-01-01T10:03:15.815Z",
+    "checked_at": "2027-01-02T18:33:09.363Z",
     "last_success_at": "2026-12-09T20:52:38.857Z",
     "hash": "3c00381c600181c98373f21b04788d3530be41d129b16ed519c10667bb57c625",
     "snapshot_key": "sources/bb67117134f85b1f4a18993417c021daa17259ee0d2b97be08bfb86d439eab8b/3c00381c600181c98373f21b04788d3530be41d129b16ed519c10667bb57c625.html",
@@ -910,35 +910,35 @@
   },
   {
     "url": "https://www.landtag-bw.de/de/aktuelles/beschluesse",
-    "checked_at": "2027-01-01T10:03:15.936Z",
-    "last_success_at": "2027-01-01T10:03:15.936Z",
-    "hash": "9e0e63497df72389944869481ee2069c4327565333a9ccee81f522b755c8b495",
-    "snapshot_key": "sources/21c37fef0e80204fdbe4fe5add9b592254e57c5911b70228e9628bd5a71ac759/9e0e63497df72389944869481ee2069c4327565333a9ccee81f522b755c8b495.html",
+    "checked_at": "2027-01-02T18:33:09.515Z",
+    "last_success_at": "2027-01-02T18:33:09.515Z",
+    "hash": "f2c396c16209adb51c20f74453a47703767f51cd68fc10ee7ebad8b2c49dc1ce",
+    "snapshot_key": "sources/21c37fef0e80204fdbe4fe5add9b592254e57c5911b70228e9628bd5a71ac759/f2c396c16209adb51c20f74453a47703767f51cd68fc10ee7ebad8b2c49dc1ce.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilungen",
-    "checked_at": "2027-01-01T10:03:15.886Z",
-    "last_success_at": "2027-01-01T10:03:15.886Z",
-    "hash": "fdcd9c3bd699c315cdefb5a30cba714ae018e067d5b8599eb60dfc1a17e75625",
-    "snapshot_key": "sources/2e5b18ad458e1c9112646ead8016cd7b273443efd3a8fb666634ee727cb57d5c/fdcd9c3bd699c315cdefb5a30cba714ae018e067d5b8599eb60dfc1a17e75625.html",
+    "checked_at": "2027-01-02T18:33:09.650Z",
+    "last_success_at": "2027-01-02T18:33:09.650Z",
+    "hash": "34f4d8ff9b57410b57dc8aac25acfaf6dd240419581949ab0073bd683e997d53",
+    "snapshot_key": "sources/2e5b18ad458e1c9112646ead8016cd7b273443efd3a8fb666634ee727cb57d5c/34f4d8ff9b57410b57dc8aac25acfaf6dd240419581949ab0073bd683e997d53.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://starweb.hessen.de/portal/browse.tt.html?action=link&searchgeneric1-parsed=%28WP%3D21+AND+SGEBES%3DANNAHME%29+NOT+NOWEB%3DX&type=generic1",
-    "checked_at": "2027-01-01T10:03:17.665Z",
-    "last_success_at": "2027-01-01T10:03:17.665Z",
-    "hash": "a16ef540f244616fc5ca5d5afd443d6d9f6f7b9dd2334a58d07b0f6b401ba58c",
-    "snapshot_key": "sources/c8cd935c6b5c24b4364c0a65c85e49df72c81334d494ce5f420f63f941c1d42e/a16ef540f244616fc5ca5d5afd443d6d9f6f7b9dd2334a58d07b0f6b401ba58c.html",
+    "checked_at": "2027-01-02T18:33:11.926Z",
+    "last_success_at": "2027-01-02T18:33:11.926Z",
+    "hash": "eece077626e55e518edf3e5e6cc24a81954bf9b554caffe2ef40ee501f7d547c",
+    "snapshot_key": "sources/c8cd935c6b5c24b4364c0a65c85e49df72c81334d494ce5f420f63f941c1d42e/eece077626e55e518edf3e5e6cc24a81954bf9b554caffe2ef40ee501f7d547c.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bayern.landtag.de/parlament/dokumente/drucksachen/?anzahl_treffer=20&beschluss=zustimmung&dknr=&dlh=BeschlosseneGesetze19&dokumentenart=Drucksache&dokumentenart=Drucksache&erfassungsdatum%5Bend%5D=&erfassungsdatum%5Bstart%5D=&ist_basisdokument=off&q=&sort=date&suchverhalten=AND&suchvorgangsart%5B%5D=Gesetze%5C%5CGesetzentwurf&suchvorgangsart%5B%5D=Gesetze%5C%5CHaushaltsgesetz,+Nachtragshaushaltsgesetz&wahlperiodeid%5B%5D=19",
-    "checked_at": "2027-01-01T10:03:16.503Z",
-    "last_success_at": "2027-01-01T10:03:16.503Z",
+    "checked_at": "2027-01-02T18:33:10.258Z",
+    "last_success_at": "2027-01-02T18:33:10.258Z",
     "hash": "8aa927c6f72b66b8887af0d56dd8aafe848dffd7684ba3dee4fd66d22c6240c6",
     "snapshot_key": "sources/56fcb4c20de58b5b0771247ce5731248463c2557625d673d7831ce3d52fc8052/8aa927c6f72b66b8887af0d56dd8aafe848dffd7684ba3dee4fd66d22c6240c6.html",
     "changed": 1,
@@ -946,53 +946,53 @@
   },
   {
     "url": "https://hessen.de/presse",
-    "checked_at": "2027-01-01T10:03:16.795Z",
-    "last_success_at": "2027-01-01T10:03:16.795Z",
-    "hash": "86aacbf2c01f6518e73539666af919c041cf5df358955a9c32c815d0933b2236",
-    "snapshot_key": "sources/be0f79cef557cb01927fe177174c5585a45fce811bc73b0091bfee78a1fd64da/86aacbf2c01f6518e73539666af919c041cf5df358955a9c32c815d0933b2236.html",
+    "checked_at": "2027-01-02T18:33:10.580Z",
+    "last_success_at": "2027-01-02T18:33:10.580Z",
+    "hash": "93bc5822d8b3d80be8ca24987ea88d8c29731fcb165bce3ad630df63cd083eac",
+    "snapshot_key": "sources/be0f79cef557cb01927fe177174c5585a45fce811bc73b0091bfee78a1fd64da/93bc5822d8b3d80be8ca24987ea88d8c29731fcb165bce3ad630df63cd083eac.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bundestag.de/dokumente/parlamentsdokumentation",
-    "checked_at": "2027-01-01T10:03:16.144Z",
-    "last_success_at": "2027-01-01T10:03:16.144Z",
-    "hash": "71193f4cf4ad7ce2472c98bbdad12570ee4e1dd96e8890465439df3050371512",
-    "snapshot_key": "sources/1413f5509ee40af8dd9039a1f698471eb02dabecba1df811b65569df073f7f99/71193f4cf4ad7ce2472c98bbdad12570ee4e1dd96e8890465439df3050371512.html",
+    "checked_at": "2027-01-02T18:33:09.815Z",
+    "last_success_at": "2027-01-02T18:33:09.815Z",
+    "hash": "a8553148c0ca6687fa9fbb4e62d5d1bb4c3b969787893bc78cc1e5d5508c94c2",
+    "snapshot_key": "sources/1413f5509ee40af8dd9039a1f698471eb02dabecba1df811b65569df073f7f99/a8553148c0ca6687fa9fbb4e62d5d1bb4c3b969787893bc78cc1e5d5508c94c2.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bayern.de/presse/pressemitteilungen/",
-    "checked_at": "2027-01-01T10:03:16.965Z",
-    "last_success_at": "2027-01-01T10:03:16.965Z",
-    "hash": "cf0ff1f044fbce36dbeaa74af1d69ce41f51eab4deb0fac0e751820509e22c89",
-    "snapshot_key": "sources/2ce190f02942f231de3890aa35d7c8f48a3154b3a97dbd12b0cc9b98eee254ac/cf0ff1f044fbce36dbeaa74af1d69ce41f51eab4deb0fac0e751820509e22c89.html",
+    "checked_at": "2027-01-02T18:33:10.692Z",
+    "last_success_at": "2027-01-02T18:33:10.692Z",
+    "hash": "aff6c89e1140d8b7861d4f9e1d00c0aeda46abdaad93953227440c5750d0a09f",
+    "snapshot_key": "sources/2ce190f02942f231de3890aa35d7c8f48a3154b3a97dbd12b0cc9b98eee254ac/aff6c89e1140d8b7861d4f9e1d00c0aeda46abdaad93953227440c5750d0a09f.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bundesregierung.de/breg-de/bundesregierung/kabinettsthemen",
-    "checked_at": "2027-01-01T10:03:16.154Z",
-    "last_success_at": "2027-01-01T10:03:16.154Z",
-    "hash": "7d7ed4ea144213fd398ef4437eabfb34b5dadcca65a78ad521fc7e4c2423de28",
-    "snapshot_key": "sources/f116a1e4d1b07df9d00024533058e8aee12f77ed1739da1dd1d39addb223e3c5/7d7ed4ea144213fd398ef4437eabfb34b5dadcca65a78ad521fc7e4c2423de28.html",
+    "checked_at": "2027-01-02T18:33:10.091Z",
+    "last_success_at": "2027-01-02T18:33:10.091Z",
+    "hash": "2f7d3f77942913fd22652fa705cd94d2d6884f22d0df89f6efbe7df2c3cac4c8",
+    "snapshot_key": "sources/f116a1e4d1b07df9d00024533058e8aee12f77ed1739da1dd1d39addb223e3c5/2f7d3f77942913fd22652fa705cd94d2d6884f22d0df89f6efbe7df2c3cac4c8.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://www.bundestag.de/dokumente/textarchiv",
-    "checked_at": "2027-01-01T10:03:16.139Z",
-    "last_success_at": "2027-01-01T10:03:16.139Z",
-    "hash": "1f93c8d2c8d2759ec1e17ca32061c1e27998fd98c673386fb5869d083ebfb43d",
-    "snapshot_key": "sources/894c74e18a53aaf73318eeb9d491d7c4fdada008ca00206327ca761e90bbf227/1f93c8d2c8d2759ec1e17ca32061c1e27998fd98c673386fb5869d083ebfb43d.html",
+    "checked_at": "2027-01-02T18:33:09.945Z",
+    "last_success_at": "2027-01-02T18:33:09.945Z",
+    "hash": "a32a2b9e45e0357e0709129a847c677400b8ed8ef2f288c4ff54c113dc975ebc",
+    "snapshot_key": "sources/894c74e18a53aaf73318eeb9d491d7c4fdada008ca00206327ca761e90bbf227/a32a2b9e45e0357e0709129a847c677400b8ed8ef2f288c4ff54c113dc975ebc.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://mil.brandenburg.de/mil/de/",
-    "checked_at": "2027-01-01T10:03:16.318Z",
-    "last_success_at": "2027-01-01T10:03:16.318Z",
+    "checked_at": "2027-01-02T18:33:10.279Z",
+    "last_success_at": "2027-01-02T18:33:10.279Z",
     "hash": "250f2252e96303de9c56450e9ce87ecdd60518b2f95b346e2e12ebb66515cba9",
     "snapshot_key": "sources/c518855ddd9351ab8abd665a847dabf26344bf20c390aae5680a859a855b2266/250f2252e96303de9c56450e9ce87ecdd60518b2f95b346e2e12ebb66515cba9.html",
     "changed": 1,
@@ -1000,8 +1000,8 @@
   },
   {
     "url": "https://www.bundesrat.de/DE/plenum/plenum-node.html",
-    "checked_at": "2027-01-01T10:03:16.413Z",
-    "last_success_at": "2027-01-01T10:03:16.413Z",
+    "checked_at": "2027-01-02T18:33:10.243Z",
+    "last_success_at": "2027-01-02T18:33:10.243Z",
     "hash": "bfecb534d3705f05e67e5a5814c8f71f8353dcb9c54d292c47fb4c9ed9aa4f54",
     "snapshot_key": "sources/747ea20bd166524274e4a848b99a96803f1cedbfabdf823e9531a7fd4dfa3d46/bfecb534d3705f05e67e5a5814c8f71f8353dcb9c54d292c47fb4c9ed9aa4f54.html",
     "changed": 1,
@@ -1772,30 +1772,30 @@
   },
   {
     "url": "https://www.legifrance.gouv.fr/jorf/jo",
-    "checked_at": "2026-12-11T22:24:24.863Z",
+    "checked_at": "2027-01-02T18:33:07.436Z",
     "last_success_at": null,
     "hash": null,
     "snapshot_key": null,
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.legifrance.gouv.fr"
+    "error": "HTTP 403"
   },
   {
     "url": "https://www.service-public.gouv.fr/particuliers/actualites",
-    "checked_at": "2026-12-11T22:24:24.864Z",
-    "last_success_at": "2026-11-20T23:07:07.156Z",
-    "hash": "0582616bbfae1db57440e40bc759c32e1585ae96801040a980404f96e964576d",
-    "snapshot_key": "sources/9d9400ff8a074301ed4d62d153899fdb2f52f3601a866e4f142a48f30fdb475a/0582616bbfae1db57440e40bc759c32e1585ae96801040a980404f96e964576d.html",
+    "checked_at": "2027-01-02T18:33:07.547Z",
+    "last_success_at": "2027-01-02T18:33:07.547Z",
+    "hash": "a508b1071564ea5669d9f2278e30248a5217f33e1f82be296c553a543a3c283f",
+    "snapshot_key": "sources/9d9400ff8a074301ed4d62d153899fdb2f52f3601a866e4f142a48f30fdb475a/a508b1071564ea5669d9f2278e30248a5217f33e1f82be296c553a543a3c283f.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.service-public.gouv.fr"
+    "error": null
   },
   {
     "url": "https://entreprendre.service-public.gouv.fr/actualites",
-    "checked_at": "2026-12-11T22:24:24.864Z",
-    "last_success_at": "2026-11-07T15:39:46.641Z",
-    "hash": "a32808796ba2382fa56651b5c639ec8d30a97a125075ea3d61bedf2ebf883b08",
-    "snapshot_key": "sources/98a5cb1d1e2601efbcbd81ad272da1f27bfa2db376ffbb0cf82ed3c0943d1c5b/a32808796ba2382fa56651b5c639ec8d30a97a125075ea3d61bedf2ebf883b08.html",
+    "checked_at": "2027-01-02T18:33:07.544Z",
+    "last_success_at": "2027-01-02T18:33:07.544Z",
+    "hash": "002df034ec7b831ed0d047211b321b2698ae0ab411788e52961b45692483cb45",
+    "snapshot_key": "sources/98a5cb1d1e2601efbcbd81ad272da1f27bfa2db376ffbb0cf82ed3c0943d1c5b/002df034ec7b831ed0d047211b321b2698ae0ab411788e52961b45692483cb45.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND entreprendre.service-public.gouv.fr"
+    "error": null
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/textes-et-travaux",
@@ -1807,12 +1807,12 @@
   },
   {
     "url": "https://www.senat.fr/dossiers-legislatifs/lois-promulguees.html",
-    "checked_at": "2026-12-11T22:24:24.865Z",
-    "last_success_at": "2026-10-15T08:54:56.371Z",
-    "hash": "a94350f004bebe89ba96e9d5150cb230917e3993344435b4c91e9b2a86568dcf",
-    "snapshot_key": "sources/44ed64993dd238c39c35086a7aa06c81eaab618e6cadf34e872cc2b7173ab983/a94350f004bebe89ba96e9d5150cb230917e3993344435b4c91e9b2a86568dcf.html",
+    "checked_at": "2027-01-02T18:33:07.793Z",
+    "last_success_at": "2027-01-02T18:33:07.793Z",
+    "hash": "128161067cd88497676e9fb52ad2699de202551d05b59507d3c05549cf7ef4c8",
+    "snapshot_key": "sources/44ed64993dd238c39c35086a7aa06c81eaab618e6cadf34e872cc2b7173ab983/128161067cd88497676e9fb52ad2699de202551d05b59507d3c05549cf7ef4c8.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.senat.fr"
+    "error": null
   },
   {
     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054945438",
@@ -1824,12 +1824,12 @@
   },
   {
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers",
-    "checked_at": "2026-12-11T22:24:24.865Z",
+    "checked_at": "2027-01-02T18:33:07.530Z",
     "last_success_at": "2026-11-16T21:34:28.737Z",
     "hash": "e19e5a712bf0032b55a64e22d71a6dd69195d63c581f2aafbddfa4adec7549a7",
     "snapshot_key": "sources/516dd6d07b6fb9617e4071799058af58db499b05935ea81cc280147ca0940f75/e19e5a712bf0032b55a64e22d71a6dd69195d63c581f2aafbddfa4adec7549a7.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.assemblee-nationale.fr"
+    "error": "Maintenance or challenge"
   },
   {
     "url": "https://www.provinciegroningen.nl/",
@@ -2067,30 +2067,30 @@
   },
   {
     "url": "https://www.rijksoverheid.nl/actueel/nieuws",
-    "checked_at": "2026-12-11T22:24:24.859Z",
+    "checked_at": "2027-01-02T18:33:07.489Z",
     "last_success_at": "2026-11-04T20:52:30.258Z",
     "hash": "8318cdb3acd5375768921f022120da2bbb65ed04771c43d03a50a02287cda141",
     "snapshot_key": "sources/19a49ae94af0af6d036405c2a8b81065af92fdfd98ea466f5717b70a29b4a7ad/8318cdb3acd5375768921f022120da2bbb65ed04771c43d03a50a02287cda141.html",
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.rijksoverheid.nl"
+    "error": "Script shell, see separate render"
   },
   {
     "url": "https://zoek.officielebekendmakingen.nl/",
-    "checked_at": "2026-12-11T22:24:24.860Z",
-    "last_success_at": "2026-10-15T09:35:42.469956+00:00",
-    "hash": "b86c657604b51e72b868ddba37c9390e9840d81592d7ec2f8199ca53170f322e",
-    "snapshot_key": "sources/b19300914c3f0619d2903ea04ee180e94b8760f4aa52822cd4d28f6d548b3509/b86c657604b51e72b868ddba37c9390e9840d81592d7ec2f8199ca53170f322e.html",
+    "checked_at": "2027-01-02T18:33:07.423Z",
+    "last_success_at": "2027-01-02T18:33:07.423Z",
+    "hash": "1e5e5d2ac3d62122cb385fa2ede9b28b1c4fd37fe1a521fae572d5501d3771ef",
+    "snapshot_key": "sources/b19300914c3f0619d2903ea04ee180e94b8760f4aa52822cd4d28f6d548b3509/1e5e5d2ac3d62122cb385fa2ede9b28b1c4fd37fe1a521fae572d5501d3771ef.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND zoek.officielebekendmakingen.nl"
+    "error": null
   },
   {
     "url": "https://wetten.overheid.nl/",
-    "checked_at": "2026-12-11T22:24:24.860Z",
+    "checked_at": "2027-01-02T18:33:07.233Z",
     "last_success_at": "2026-10-15T09:35:42.484088+00:00",
     "hash": "36e8890fe2ff04a31401933657b044e8315b67b7a712902bc89054a5d181e505",
     "snapshot_key": "sources/4e5ce3bed8064378d566320750889516de62f1f7bad1da553fa85733739b672c/36e8890fe2ff04a31401933657b044e8315b67b7a712902bc89054a5d181e505.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND wetten.overheid.nl"
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
   {
     "url": "https://lokaleregelgeving.overheid.nl/",
@@ -2103,12 +2103,12 @@
   },
   {
     "url": "https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen",
-    "checked_at": "2026-12-11T22:24:24.861Z",
-    "last_success_at": "2026-10-15T09:35:42.606071+00:00",
-    "hash": "1ed49e2551d1c0820b76421bfd830bece9fd69e7a9e8302f1553aaff15aca95f",
-    "snapshot_key": "sources/a8936984db0988f4be49f949d712f1494434f4215485b5eafc9933c05d9f3eeb/1ed49e2551d1c0820b76421bfd830bece9fd69e7a9e8302f1553aaff15aca95f.html",
+    "checked_at": "2027-01-02T18:33:07.281Z",
+    "last_success_at": "2027-01-02T18:33:07.281Z",
+    "hash": "29b9ba9668f603df39f8623e786ac4fbec366f09cfb5b64a002046406be569cc",
+    "snapshot_key": "sources/a8936984db0988f4be49f949d712f1494434f4215485b5eafc9933c05d9f3eeb/29b9ba9668f603df39f8623e786ac4fbec366f09cfb5b64a002046406be569cc.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.tweedekamer.nl"
+    "error": null
   },
   {
     "url": "https://www.fryslan.frl/provinciale-staten",
@@ -2220,12 +2220,12 @@
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstellen_2",
-    "checked_at": "2026-12-11T22:24:24.861Z",
-    "last_success_at": "2026-11-20T22:58:47.370Z",
-    "hash": "36a3fddcdc65d931e2ca85faf2a0a9081f7502c4dae37fbc3e09220c5dff66fa",
-    "snapshot_key": "sources/bcf4a536df99c175b9d3c8e6af8c5b41b84456a8e378cece3f2252bf0b5a7ff6/36a3fddcdc65d931e2ca85faf2a0a9081f7502c4dae37fbc3e09220c5dff66fa.html",
+    "checked_at": "2027-01-02T18:33:07.994Z",
+    "last_success_at": "2027-01-02T18:33:07.994Z",
+    "hash": "0809ae4aef3b73fc8b14d2c6215b86700e7b38cd39c50d059403d3f8f80197a4",
+    "snapshot_key": "sources/bcf4a536df99c175b9d3c8e6af8c5b41b84456a8e378cece3f2252bf0b5a7ff6/0809ae4aef3b73fc8b14d2c6215b86700e7b38cd39c50d059403d3f8f80197a4.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.eerstekamer.nl"
+    "error": null
   },
   {
     "url": "https://www.zuid-holland.nl/actueel/nieuws?pager_page=0",
@@ -2759,12 +2759,12 @@
   },
   {
     "url": "https://www.bk.admin.ch/de/volksabstimmungen",
-    "checked_at": "2026-12-11T22:24:24.858Z",
-    "last_success_at": "2026-10-15T09:11:38.491Z",
-    "error": "getaddrinfo ENOTFOUND www.bk.admin.ch",
+    "checked_at": "2027-01-02T18:33:07.446Z",
+    "last_success_at": "2027-01-02T18:33:07.446Z",
+    "error": null,
     "changed": 1,
-    "snapshot_key": "sources/b2290925b43a0b2d246a8642cf7c596520c0c6999e6403beef442ce0bfabba85/a5951e7a8465b1bb986e0a53a6dfda531f50de6e5e6276aa300ed8a005ae6505.html",
-    "hash": "a5951e7a8465b1bb986e0a53a6dfda531f50de6e5e6276aa300ed8a005ae6505"
+    "snapshot_key": "sources/b2290925b43a0b2d246a8642cf7c596520c0c6999e6403beef442ce0bfabba85/a493635179259d6edfd902e70e7aa340045c0a984864ad1ca8b33d28c8962484.html",
+    "hash": "a493635179259d6edfd902e70e7aa340045c0a984864ad1ca8b33d28c8962484"
   },
   {
     "url": "https://www.bkb.admin.ch/de/nsb?id=103044",
@@ -2809,9 +2809,9 @@
   },
   {
     "url": "https://www.fedlex.admin.ch/de/oc",
-    "checked_at": "2026-12-11T22:24:24.856Z",
+    "checked_at": "2027-01-02T18:33:07.292Z",
     "last_success_at": "2026-10-06T20:24:12.532436Z",
-    "error": "getaddrinfo ENOTFOUND www.fedlex.admin.ch",
+    "error": "Script shell, see separate render",
     "changed": 1,
     "snapshot_key": "sources/29864ff91eba5e2ae0e501aebe8c69430fec16878f6b34fe028bdb36337a0a01/6d8b53d01a0211ab573106928a6f891228aa355b527e327717788c8b7438d3d0.html",
     "hash": "6d8b53d01a0211ab573106928a6f891228aa355b527e327717788c8b7438d3d0"
@@ -3033,12 +3033,12 @@
   },
   {
     "url": "https://www.news.admin.ch/de",
-    "checked_at": "2026-12-11T22:24:24.817Z",
-    "last_success_at": "2026-10-28T21:13:29.906Z",
-    "hash": "f5c62f8a999f7b860b0a60cbbc8e3a1c5f89939f910e67f2a6014aab52396fb5",
-    "snapshot_key": "sources/741c37592e636430794179064982a6c48ab3b8b429117676e1f5d163091655a7/f5c62f8a999f7b860b0a60cbbc8e3a1c5f89939f910e67f2a6014aab52396fb5.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.news.admin.ch"
+    "checked_at": "2027-01-02T18:33:07.337Z",
+    "last_success_at": "2027-01-02T18:33:07.337Z",
+    "hash": "9821bf58f62ef9c2eda0d19a4d941906c15f08eba7ef81389a9023a3455aa2af",
+    "snapshot_key": "sources/741c37592e636430794179064982a6c48ab3b8b429117676e1f5d163091655a7/9821bf58f62ef9c2eda0d19a4d941906c15f08eba7ef81389a9023a3455aa2af.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.nw.ch/",
@@ -3078,9 +3078,9 @@
   },
   {
     "url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista",
-    "checked_at": "2026-12-11T22:24:24.857Z",
+    "checked_at": "2027-01-02T18:33:07.250Z",
     "last_success_at": "2026-10-15T09:11:38.432Z",
-    "error": "getaddrinfo ENOTFOUND www.parlament.ch",
+    "error": "HTTP 403",
     "changed": 1,
     "snapshot_key": "sources/0692c1f77ddc83bf8bbb82da659c5350bad234cb0202b207bf76c18530ba53c4/01962bfc97b4b9e30ff5a17bfa35e4fb569f36278c4e725cc4e1aceefbd47ff5.html",
     "hash": "01962bfc97b4b9e30ff5a17bfa35e4fb569f36278c4e725cc4e1aceefbd47ff5"
@@ -3448,12 +3448,12 @@
   },
   {
     "url": "https://hessen.de/presse/ausschreibung-fuer-hessischen-kita-preis-2027-gestartet",
-    "last_success_at": "2026-10-04T06:35:43.735Z",
-    "hash": "b427993be4c487df58ed53a6c4a4e5dc2d4da438fc62ff206252a673cc616182",
-    "snapshot_key": "sources/aea6775c8fa34951ffdd0a168e1972f931b12366a3b03c770fb7fc94612347dc/95ae3d118430c079dd5232e3d0b9882820d8a5ca9c92eea4dad6f0c1e10e64d6.html",
-    "changed": 0,
+    "last_success_at": "2027-01-02T18:33:26.141Z",
+    "hash": "dc809a5d8e40a30063db25984464b6b5e8dea485f426aa3b559a7b0111919425",
+    "snapshot_key": "sources/aea6775c8fa34951ffdd0a168e1972f931b12366a3b03c770fb7fc94612347dc/dc809a5d8e40a30063db25984464b6b5e8dea485f426aa3b559a7b0111919425.html",
+    "changed": 1,
     "error": null,
-    "checked_at": "2026-10-04T06:35:43.735Z"
+    "checked_at": "2027-01-02T18:33:26.141Z"
   },
   {
     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/umweltsenatorin-katharina-fegebank-und-umweltminister-tobias-goldschmidt-besuchen-das-wittmoor-1225576",
@@ -3844,19 +3844,19 @@
   },
   {
     "url": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html",
-    "checked_at": "2026-10-08T20:12:01.766Z",
-    "last_success_at": "2026-10-08T20:12:01.766Z",
-    "hash": "777acd5432da56ccec3f9c7e809550d96789b595597f8c36bcda34335af3ac45",
-    "snapshot_key": "sources/4a79807a6b7f4eb7d0ff321ec64e03a379f31bcab5d04cd6c164e3049486c648/68401fe8d415b9b6c7e1654b5fa32e372c689e5d03054686b43f4974143ed797.html",
+    "checked_at": "2027-01-02T18:33:26.036Z",
+    "last_success_at": "2027-01-02T18:33:26.036Z",
+    "hash": "18177a80917d6b492f9c0916afbc0a071aab6b5def73c1607cb90ce0c2907567",
+    "snapshot_key": "sources/4a79807a6b7f4eb7d0ff321ec64e03a379f31bcab5d04cd6c164e3049486c648/18177a80917d6b492f9c0916afbc0a071aab6b5def73c1607cb90ce0c2907567.html",
     "changed": 1,
     "error": null
   },
   {
     "url": "https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en",
-    "checked_at": "2026-10-08T20:12:01.766Z",
-    "last_success_at": "2026-10-08T20:12:01.766Z",
-    "hash": "d50f506d07b313962badf6e1ac034a6605c8108b0e63e1f442dc2485230f87b5",
-    "snapshot_key": "sources/518de309a4df8153ec173be2593f43ba7cdbfaf0a4f846d50dca3112e6c18395/0f9dc5dabfc0ff24aa497fed2560d56acaa75244a81dc6256573dc0eae2409f9.html",
+    "checked_at": "2027-01-02T18:33:26.607Z",
+    "last_success_at": "2027-01-02T18:33:26.607Z",
+    "hash": "793eb3525f5e7ae7a7159dc42eb2b178d2ebb9b7aaeb211530e12473468c5276",
+    "snapshot_key": "sources/518de309a4df8153ec173be2593f43ba7cdbfaf0a4f846d50dca3112e6c18395/793eb3525f5e7ae7a7159dc42eb2b178d2ebb9b7aaeb211530e12473468c5276.html",
     "changed": 1,
     "error": null
   },
@@ -3970,10 +3970,10 @@
   },
   {
     "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained",
-    "checked_at": "2026-10-08T20:12:01.767Z",
-    "last_success_at": "2026-10-08T20:12:01.767Z",
-    "hash": "a9254753f92485b89127845238af44d957a278a46fb7a68782a3f308c2259142",
-    "snapshot_key": "sources/cc9d855c58baf5c38207b24ac16d08a7d7021d9f3b1948ca5285b47bd9f5b9fe/1f02106e801320f4adc49566eb9dfd0b416bdd45f1e92641266f981118aa4a6e.html",
+    "checked_at": "2027-01-02T18:33:26.105Z",
+    "last_success_at": "2027-01-02T18:33:26.105Z",
+    "hash": "95f984c66b63a421d35ea5d917c17a0143e321ec54d02ca2bcf2a89875897a40",
+    "snapshot_key": "sources/cc9d855c58baf5c38207b24ac16d08a7d7021d9f3b1948ca5285b47bd9f5b9fe/95f984c66b63a421d35ea5d917c17a0143e321ec54d02ca2bcf2a89875897a40.html",
     "changed": 1,
     "error": null
   },
@@ -4168,12 +4168,12 @@
   },
   {
     "url": "https://www.senato.it/",
-    "last_success_at": null,
-    "hash": null,
-    "snapshot_key": null,
+    "last_success_at": "2027-01-02T18:33:10.699Z",
+    "hash": "93599720879efe67f47e3ce3a8f7f95f872b73664199bdfdcbd8c5e13599a72c",
+    "snapshot_key": "sources/88629e51b94e3ccb215d8b93118527b245bc06dbf8c000c801faab1307981906/93599720879efe67f47e3ce3a8f7f95f872b73664199bdfdcbd8c5e13599a72c.html",
     "changed": 0,
-    "checked_at": "2026-12-11T22:24:24.893Z",
-    "error": "getaddrinfo ENOTFOUND www.senato.it"
+    "checked_at": "2027-01-02T18:33:10.699Z",
+    "error": null
   },
   {
     "url": "https://www.info.gouv.fr/public/index.php/actualite/ce-qui-change-en-octobre-2026",
@@ -4285,20 +4285,20 @@
   },
   {
     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/29/eerste-kamer-stemt-in-met-wet-voor-toekomstbestendige-huurcommissie",
-    "last_success_at": "2026-10-04T18:08:25.277508Z",
-    "hash": "2eb9fb3c299c93f2067a710abfe5fa007230155f2198a182e6c752abf3cb8439",
-    "snapshot_key": "sources/f2564e6041a6f24b68350742729d026738862e9c8935ff8c1aaa2c7a3a3337db/2eb9fb3c299c93f2067a710abfe5fa007230155f2198a182e6c752abf3cb8439.html",
-    "changed": 0,
-    "checked_at": "2026-10-04T18:08:25.277508Z",
+    "last_success_at": "2027-01-02T18:33:26.574Z",
+    "hash": "cdc24f4f143274aa7ffffdae195ffe530a7c975af5caa66c32fda2110a27feb7",
+    "snapshot_key": "sources/f2564e6041a6f24b68350742729d026738862e9c8935ff8c1aaa2c7a3a3337db/cdc24f4f143274aa7ffffdae195ffe530a7c975af5caa66c32fda2110a27feb7.html",
+    "changed": 1,
+    "checked_at": "2027-01-02T18:33:26.574Z",
     "error": null
   },
   {
     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/29/noodfonds-energie-gaat-open",
-    "last_success_at": "2026-10-04T18:08:25.293687Z",
-    "hash": "eb54576a28ad85fa9134d9c32249b820de60e3d4213c687042c6900c70168689",
-    "snapshot_key": "sources/4c05f126249ba7565bc379fb5f892f6e6b66eac2db1283b1e8a8736abbf3a7ac/eb54576a28ad85fa9134d9c32249b820de60e3d4213c687042c6900c70168689.html",
-    "changed": 0,
-    "checked_at": "2026-10-04T18:08:25.293687Z",
+    "last_success_at": "2027-01-02T18:33:26.432Z",
+    "hash": "e415a01bf772fef9bb993d692c61e7c58b25f2d8e203ee2cb1441edc8d928e1f",
+    "snapshot_key": "sources/4c05f126249ba7565bc379fb5f892f6e6b66eac2db1283b1e8a8736abbf3a7ac/e415a01bf772fef9bb993d692c61e7c58b25f2d8e203ee2cb1441edc8d928e1f.html",
+    "changed": 1,
+    "checked_at": "2027-01-02T18:33:26.432Z",
     "error": null
   },
   {
@@ -4312,11 +4312,11 @@
   },
   {
     "url": "https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX",
-    "last_success_at": "2026-10-04T18:08:25.169390Z",
-    "hash": "a68ac86ae519cf3cafd986164cb9009d9b1fa853539a4156ae808a5d72dec1e9",
-    "snapshot_key": "sources/8a2f94ad2871d15e1d4ba1980056181454eb07167a7300964ab9c95469bd54d3/a68ac86ae519cf3cafd986164cb9009d9b1fa853539a4156ae808a5d72dec1e9.html",
-    "changed": 0,
-    "checked_at": "2026-10-04T18:08:25.169390Z",
+    "last_success_at": "2027-01-02T18:33:26.867Z",
+    "hash": "b630cd5bf86ed268af45f7623fce594c8a77d0b8075646c3c3b79a6390054bc7",
+    "snapshot_key": "sources/8a2f94ad2871d15e1d4ba1980056181454eb07167a7300964ab9c95469bd54d3/b630cd5bf86ed268af45f7623fce594c8a77d0b8075646c3c3b79a6390054bc7.html",
+    "changed": 1,
+    "checked_at": "2027-01-02T18:33:26.867Z",
     "error": null
   },
   {
@@ -4492,8 +4492,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=2026-10-03&atto.codiceRedazionale=26A05195&tipoSerie=serie_generale&tipoVigenza=originario",
-    "checked_at": "2026-10-04T19:09:53.371571Z",
-    "last_success_at": "2026-10-04T19:09:53.371571Z",
+    "checked_at": "2027-01-02T18:33:26.472Z",
+    "last_success_at": "2027-01-02T18:33:26.472Z",
     "hash": "a4b91717b332c1bf2712136b3d94b7e6a7b87c47fc1b9bfc800fa1e243e22c43",
     "snapshot_key": "sources/8914e0ea720f9c6db2b187c7167050deb358f27368742113e8dfa99105c0c161/a4b91717b332c1bf2712136b3d94b7e6a7b87c47fc1b9bfc800fa1e243e22c43.html",
     "changed": 0,
@@ -4573,8 +4573,8 @@
   },
   {
     "url": "https://www.luewu.de/wp-content/uploads/2026/10/GVBL_HH_2026-30.pdf",
-    "checked_at": "2026-10-04T19:09:53.497038Z",
-    "last_success_at": "2026-10-04T19:09:53.497038Z",
+    "checked_at": "2027-01-02T18:33:26.307Z",
+    "last_success_at": "2027-01-02T18:33:26.307Z",
     "hash": "5e013a92695668d4b6747352af8266c6c1b1ccd9bb3db1031d99821df2aaee4c",
     "snapshot_key": "sources/3569ac0da805d905b7b65a61af42cc7848ab2a48374ac27f07ff7f65f68874aa/5e013a92695668d4b6747352af8266c6c1b1ccd9bb3db1031d99821df2aaee4c.pdf",
     "changed": 0,
@@ -4582,8 +4582,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:10:57.209479Z",
-    "last_success_at": "2026-10-04T19:10:57.209479Z",
+    "checked_at": "2027-01-02T18:33:26.454Z",
+    "last_success_at": "2027-01-02T18:33:26.454Z",
     "hash": "56c0831cd1af402b4055bfe4a4c9ac8515f204aaa2f73941228fe9a9f6c00f78",
     "snapshot_key": "sources/519b6f353df5723cfd2b13a77520ff29e4d339831c4dd59a2b1fdecaa9994a0d/56c0831cd1af402b4055bfe4a4c9ac8515f204aaa2f73941228fe9a9f6c00f78.html",
     "changed": 0,
@@ -4591,8 +4591,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:10:57.209532Z",
-    "last_success_at": "2026-10-04T19:10:57.209532Z",
+    "checked_at": "2027-01-02T18:33:26.454Z",
+    "last_success_at": "2027-01-02T18:33:26.454Z",
     "hash": "8bd2528b89eb2cba4fdb03d79189bf3b2a434ce0a02e5f9d481d08482600b516",
     "snapshot_key": "sources/0424cf71e78b2c580a0d8203ea784fa54f91af1b047bc6907925ed3dc2e62af8/8bd2528b89eb2cba4fdb03d79189bf3b2a434ce0a02e5f9d481d08482600b516.html",
     "changed": 0,
@@ -4600,8 +4600,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:10:57.209575Z",
-    "last_success_at": "2026-10-04T19:10:57.209575Z",
+    "checked_at": "2027-01-02T18:33:26.591Z",
+    "last_success_at": "2027-01-02T18:33:26.591Z",
     "hash": "b10eb8f9e68ea0be12e33b1d2aef3900f85178676eb646eddf445256a350f31b",
     "snapshot_key": "sources/223ada6f7582c7f06d764e99a8ca2c33d6bcb04cfad4e049d14781fd5a259f11/b10eb8f9e68ea0be12e33b1d2aef3900f85178676eb646eddf445256a350f31b.html",
     "changed": 0,
@@ -4609,8 +4609,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:15:42.446721Z",
-    "last_success_at": "2026-10-04T19:15:42.446721Z",
+    "checked_at": "2027-01-02T18:33:26.609Z",
+    "last_success_at": "2027-01-02T18:33:26.609Z",
     "hash": "e0b624e095524b3413b4c169258bf229068cf7bd6671a9ffef95efd7c0fc129a",
     "snapshot_key": "sources/8f6bcc6acf2712e30c656fdfe69711314163fbd4860068c419e794e430aae7d6/e0b624e095524b3413b4c169258bf229068cf7bd6671a9ffef95efd7c0fc129a.html",
     "changed": 0,
@@ -4618,8 +4618,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:10:57.209665Z",
-    "last_success_at": "2026-10-04T19:10:57.209665Z",
+    "checked_at": "2027-01-02T18:33:26.603Z",
+    "last_success_at": "2027-01-02T18:33:26.603Z",
     "hash": "4468620189bf290f84938c3c64d59cfa9ef1d1a7c467129ef4758013bdc7d8b2",
     "snapshot_key": "sources/96657aacc376eb088d83284a9624ca3ab4765c56cd4b236a35dde822c40f0665/4468620189bf290f84938c3c64d59cfa9ef1d1a7c467129ef4758013bdc7d8b2.html",
     "changed": 0,
@@ -4627,8 +4627,8 @@
   },
   {
     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26A05167&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-03&art.progressivo=0#art",
-    "checked_at": "2026-10-04T19:10:57.403427Z",
-    "last_success_at": "2026-10-04T19:10:57.403427Z",
+    "checked_at": "2027-01-02T18:33:26.609Z",
+    "last_success_at": "2027-01-02T18:33:26.609Z",
     "hash": "005f0b0faf854f43145eb9fccc6095c470f318d7ba805345571e319ecc89edc7",
     "snapshot_key": "sources/bd4e41e5c7ef33dceda0ce8bd8a8c5ab79423a2820d40877a9305ccae0fea377/005f0b0faf854f43145eb9fccc6095c470f318d7ba805345571e319ecc89edc7.html",
     "changed": 0,
@@ -4888,10 +4888,10 @@
   },
   {
     "url": "https://www.government.nl/latest/news/2026/09/15/budget-day-2026-a-renewed-drive-to-safeguard-prosperity",
-    "checked_at": "2026-10-06T20:24:35.403756Z",
-    "last_success_at": "2026-10-06T20:24:35.403756Z",
-    "hash": "6ad1ee9c5706d7745efcb574fb6c7f6bcf504e0eb97eb259e689212150172077",
-    "snapshot_key": "sources/d27a6d9a903504902329e093573e7c9721073e31c7e02088beaf784363d29a88/6ad1ee9c5706d7745efcb574fb6c7f6bcf504e0eb97eb259e689212150172077.html",
+    "checked_at": "2027-01-02T18:33:27.324Z",
+    "last_success_at": "2027-01-02T18:33:27.324Z",
+    "hash": "2d4a9e2949630c295dbf87aa57b722bddc47940c7515692008c6caf24003d026",
+    "snapshot_key": "sources/d27a6d9a903504902329e093573e7c9721073e31c7e02088beaf784363d29a88/2d4a9e2949630c295dbf87aa57b722bddc47940c7515692008c6caf24003d026.html",
     "changed": 1,
     "error": null
   },
@@ -5095,10 +5095,10 @@
   },
   {
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18754",
-    "checked_at": "2026-10-11T08:33:24.060179Z",
-    "last_success_at": "2026-10-11T08:33:24.060179Z",
-    "hash": "6bcc2693bb3a32c35b48876eb851b7d20e4050d338ff9e85e8faa99b752a4d92",
-    "snapshot_key": "sources/8c990827b75bce4b1a7eac1ada6f634583f52dfd2d81f816f376331ed7d1266e/6bcc2693bb3a32c35b48876eb851b7d20e4050d338ff9e85e8faa99b752a4d92.html",
+    "checked_at": "2027-01-02T18:33:26.908Z",
+    "last_success_at": "2027-01-02T18:33:26.908Z",
+    "hash": "0deb56a41b3d61e7924c17010d12452364c6d5552793f75d81346efe2449a219",
+    "snapshot_key": "sources/8c990827b75bce4b1a7eac1ada6f634583f52dfd2d81f816f376331ed7d1266e/0deb56a41b3d61e7924c17010d12452364c6d5552793f75d81346efe2449a219.html",
     "changed": 1,
     "error": null
   },
@@ -5257,11 +5257,11 @@
   },
   {
     "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/gesetzliche-neuregelungen-januar-2026-2399838",
-    "checked_at": "2026-10-04T20:26:08.176239Z",
-    "last_success_at": "2026-10-04T20:26:08.176239Z",
-    "hash": "7af806bf624bc915e0c9bf105962cd54995d473932151e3c53b9bd3741346513",
-    "snapshot_key": "sources/5db3a10eb2769fe15bb25d49f44162d5ad04380b01f73ecaf50db95c90096c1d/7af806bf624bc915e0c9bf105962cd54995d473932151e3c53b9bd3741346513.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:39.471Z",
+    "last_success_at": "2027-01-02T18:33:39.471Z",
+    "hash": "92abd3990221f0e86c22447d245b83b2cf62212c231b63fdebd6ea9a1e7f6894",
+    "snapshot_key": "sources/5db3a10eb2769fe15bb25d49f44162d5ad04380b01f73ecaf50db95c90096c1d/92abd3990221f0e86c22447d245b83b2cf62212c231b63fdebd6ea9a1e7f6894.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -5536,48 +5536,48 @@
   },
   {
     "url": "https://www.governo.it/",
-    "checked_at": "2026-12-11T22:24:24.891Z",
-    "last_success_at": "2026-10-06T20:24:30.762339Z",
-    "hash": "91e5d799dddc0f2da034833d76789f36122d16560dcd9cb60324291fdd8e040d",
-    "snapshot_key": "sources/94df933022e9996128eee896ac1b18520a6b1b9d5136f548e61e90101b2ffe21/91e5d799dddc0f2da034833d76789f36122d16560dcd9cb60324291fdd8e040d.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.governo.it"
+    "checked_at": "2027-01-02T18:33:10.380Z",
+    "last_success_at": "2027-01-02T18:33:10.380Z",
+    "hash": "4c971934c5ac9dc7e0bae5b6e92c93306cca9acecc85e729a2389a8b49b0ecff",
+    "snapshot_key": "sources/94df933022e9996128eee896ac1b18520a6b1b9d5136f548e61e90101b2ffe21/4c971934c5ac9dc7e0bae5b6e92c93306cca9acecc85e729a2389a8b49b0ecff.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.gazzettaufficiale.it/",
-    "checked_at": "2026-12-11T22:24:24.891Z",
-    "last_success_at": "2026-11-20T23:09:24.744Z",
-    "hash": "a017e2ed8c0424bd01588bd038b16757cca3d3f4594f54bfc3dd787dc736e931",
-    "snapshot_key": "sources/d7eed3abe3aeb5784007ad4fcd7c939387fe20f54d497287f7421c74dd57ef11/a017e2ed8c0424bd01588bd038b16757cca3d3f4594f54bfc3dd787dc736e931.html",
+    "checked_at": "2027-01-02T18:33:10.563Z",
+    "last_success_at": "2027-01-02T18:33:10.563Z",
+    "hash": "08cd91bebfbd3a0a87396eea4a5c3e526396af2d780ee334c3fca7632f8c9c24",
+    "snapshot_key": "sources/d7eed3abe3aeb5784007ad4fcd7c939387fe20f54d497287f7421c74dd57ef11/08cd91bebfbd3a0a87396eea4a5c3e526396af2d780ee334c3fca7632f8c9c24.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND www.gazzettaufficiale.it"
+    "error": null
   },
   {
     "url": "https://www.normattiva.it/",
-    "checked_at": "2026-12-11T22:24:24.892Z",
-    "last_success_at": "2026-10-06T20:24:31.038678Z",
-    "hash": "60365bcb4932a73c8fef18621019d365437553733f0e4ce8b785a657ac3f5145",
-    "snapshot_key": "sources/53f753c6dd77ae709abe10e96d7557f33120c2b0d8f999d84afc192906594f65/60365bcb4932a73c8fef18621019d365437553733f0e4ce8b785a657ac3f5145.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.normattiva.it"
+    "checked_at": "2027-01-02T18:33:10.558Z",
+    "last_success_at": "2027-01-02T18:33:10.558Z",
+    "hash": "c90f458d2c4ba001cc133b1019e7a32d34699ba5dce4c56ff9b0557cb8464211",
+    "snapshot_key": "sources/53f753c6dd77ae709abe10e96d7557f33120c2b0d8f999d84afc192906594f65/c90f458d2c4ba001cc133b1019e7a32d34699ba5dce4c56ff9b0557cb8464211.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.camera.it/",
-    "checked_at": "2026-12-11T22:24:24.892Z",
-    "last_success_at": "2026-10-06T20:24:31.064798Z",
-    "hash": "197f8cdf24e2764bd3cf3c21778f1b19a36e79bb2e4a532cc5478e57ce83a1e0",
-    "snapshot_key": "sources/b288ce0182ebb443a4ca1704cd35fd83aa715e772a6646a942e62fb6f49440cf/197f8cdf24e2764bd3cf3c21778f1b19a36e79bb2e4a532cc5478e57ce83a1e0.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.camera.it"
+    "checked_at": "2027-01-02T18:33:10.808Z",
+    "last_success_at": "2027-01-02T18:33:10.808Z",
+    "hash": "a61695d65c31186305d03e3b45492272aaba8b3b0bcd41e7a3a1e75a24be9523",
+    "snapshot_key": "sources/b288ce0182ebb443a4ca1704cd35fd83aa715e772a6646a942e62fb6f49440cf/a61695d65c31186305d03e3b45492272aaba8b3b0bcd41e7a3a1e75a24be9523.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.inps.it/it/it/inps-comunica/notizie.html",
-    "checked_at": "2026-12-11T22:24:24.893Z",
-    "last_success_at": "2026-11-04T20:52:30.258Z",
-    "hash": "bdf76551ee7bf90a19a16e96477832821ab446aadc2807c0596f95e2eae7c361",
-    "snapshot_key": "sources/4584cc029199828f0299f6a2957f774069362444b3cd8381f98981793c75eb98/bdf76551ee7bf90a19a16e96477832821ab446aadc2807c0596f95e2eae7c361.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.inps.it"
+    "checked_at": "2027-01-02T18:33:10.753Z",
+    "last_success_at": "2027-01-02T18:33:10.753Z",
+    "hash": "e03182d7a7ba1c1d834f333f7ecdfbdebe512dabbd2fc1badfd73f4fdad64ca9",
+    "snapshot_key": "sources/4584cc029199828f0299f6a2957f774069362444b3cd8381f98981793c75eb98/e03182d7a7ba1c1d834f333f7ecdfbdebe512dabbd2fc1badfd73f4fdad64ca9.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.gazzettaufficiale.it/30giorni/regioni",
@@ -5590,39 +5590,39 @@
   },
   {
     "url": "https://eur-lex.europa.eu/collection/eu-law/legal-acts/recent.html",
-    "checked_at": "2026-12-11T22:24:24.893Z",
+    "checked_at": "2027-01-02T18:33:10.643Z",
     "last_success_at": "2026-10-08T20:00:31.637Z",
     "hash": "2938610a06bb88b40714e777fea116388544621b1efe5e5486a1e40524c4bddd",
     "snapshot_key": "sources/c1b8e069d0bab188afa806e41dcde925dc8b241f2268415f7c2bb9657a68004f/ebfeed7a11c43d595924d5dbbd5adaa8d87850dd3364d171b4afce854785d8ff.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND eur-lex.europa.eu"
+    "error": "HTTP 202"
   },
   {
     "url": "https://eur-lex.europa.eu/oj/direct-access.html",
-    "checked_at": "2026-12-11T22:24:24.894Z",
+    "checked_at": "2027-01-02T18:33:10.694Z",
     "last_success_at": "2026-10-08T20:00:31.638Z",
     "hash": "61b531e0c7bad6fa4cfbac434eea8ec527f4cacfb47ea97d6bbfe5823505232a",
     "snapshot_key": "sources/bd29fec2269a5bc78a96d387fc3f82a99a2a8b970c1fd7a167d899eb192fde04/088abebf947adf3d2bd7107e3374868447a7a682320409c377762991ff80653e.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND eur-lex.europa.eu"
+    "error": "HTTP 202"
   },
   {
     "url": "https://oeil.europarl.europa.eu/oeil/en",
-    "checked_at": "2026-12-11T22:24:24.894Z",
-    "last_success_at": "2026-12-09T21:27:08.873Z",
-    "hash": "6b8f93935ef71cfabc6073ed4ef3d3eb26be1bcbb1a6d82c901a2609e9534c52",
-    "snapshot_key": "sources/6357e09150b35601c7cf85fd0d38d340407d2a3588dc6960676d5858588ce264/6b8f93935ef71cfabc6073ed4ef3d3eb26be1bcbb1a6d82c901a2609e9534c52.html",
+    "checked_at": "2027-01-02T18:33:10.820Z",
+    "last_success_at": "2027-01-02T18:33:10.820Z",
+    "hash": "8f45ad05280a891eb74b79999f7711796563ade1783388c2ff773e27d2469689",
+    "snapshot_key": "sources/6357e09150b35601c7cf85fd0d38d340407d2a3588dc6960676d5858588ce264/8f45ad05280a891eb74b79999f7711796563ade1783388c2ff773e27d2469689.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND oeil.europarl.europa.eu"
+    "error": null
   },
   {
     "url": "https://commission.europa.eu/law/law-making-process_en",
-    "checked_at": "2026-12-11T22:24:24.894Z",
-    "last_success_at": "2026-10-08T20:00:31.638Z",
-    "hash": "67738a8ee92e0b3b2dd7f8a8b06262da390b71f227b5eab51378b1109e51f6eb",
-    "snapshot_key": "sources/cdceeeea5edd480ea1b083dbe9693e7e9f67d343ad4d6e8f38cdb50afab89f5e/4b01e79233cd68a4d25e9ddb92f9c60a196dcf93254d3a1c878612f3c5b8ed00.html",
+    "checked_at": "2027-01-02T18:33:10.842Z",
+    "last_success_at": "2027-01-02T18:33:10.842Z",
+    "hash": "456d5b8f82e100a41d92ff211bea79287a2e431e4f56b3bfb91443c31357d21e",
+    "snapshot_key": "sources/cdceeeea5edd480ea1b083dbe9693e7e9f67d343ad4d6e8f38cdb50afab89f5e/456d5b8f82e100a41d92ff211bea79287a2e431e4f56b3bfb91443c31357d21e.html",
     "changed": 1,
-    "error": "getaddrinfo ENOTFOUND commission.europa.eu"
+    "error": null
   },
   {
     "url": "https://www.info.gouv.fr/actualite/cadmium-dans-les-engrais-de-nouvelles-limites-des-2027",
@@ -5653,10 +5653,10 @@
   },
   {
     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/10/05/kabinet-presenteert-strategie-om-kinderen-online-te-beschermen",
-    "checked_at": "2026-10-10T22:42:21.547238Z",
-    "last_success_at": "2026-10-10T22:42:21.547238Z",
-    "hash": "d0e1b7af428b4270860bab3798a25db9d5527e18c56b16cf256616f0608faa84",
-    "snapshot_key": "sources/e26a2dfa2e8005671362d79c9a282e10a93fa24ae13666ab21639a99f099775c/d0e1b7af428b4270860bab3798a25db9d5527e18c56b16cf256616f0608faa84.html",
+    "checked_at": "2027-01-02T18:33:27.446Z",
+    "last_success_at": "2027-01-02T18:33:27.446Z",
+    "hash": "bd83e5a8626ce78955dd8ea17b886510ffa190f77edb382b64bb98baca47774a",
+    "snapshot_key": "sources/e26a2dfa2e8005671362d79c9a282e10a93fa24ae13666ab21639a99f099775c/bd83e5a8626ce78955dd8ea17b886510ffa190f77edb382b64bb98baca47774a.html",
     "changed": 1,
     "error": null
   },
@@ -5815,11 +5815,11 @@
   },
   {
     "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1721332.php",
-    "checked_at": "2026-10-06T20:25:19.544379Z",
-    "last_success_at": "2026-10-06T20:25:19.544379Z",
-    "hash": "6efc0b8215f6cf4e12a12867cfe6b816c5a6edcee8f2e5fd413b16e6a3a61435",
-    "snapshot_key": "sources/97515b7b35f34433bc88adfbc0a2fea9df11a6ddc91bd7351bff1ec1e60f115f/6efc0b8215f6cf4e12a12867cfe6b816c5a6edcee8f2e5fd413b16e6a3a61435.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:26.846Z",
+    "last_success_at": "2027-01-02T18:33:26.846Z",
+    "hash": "c735f86717e487eec7d726b2083a94ac58cc2cf3fc4c3be9cc98bdd642be1b68",
+    "snapshot_key": "sources/97515b7b35f34433bc88adfbc0a2fea9df11a6ddc91bd7351bff1ec1e60f115f/c735f86717e487eec7d726b2083a94ac58cc2cf3fc4c3be9cc98bdd642be1b68.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -5878,12 +5878,12 @@
   },
   {
     "url": "https://www.lavoro.gov.it/notizie/pagine/decreto-flussi-2027-pubblicata-la-circolare-con-le-indicazioni-operative",
-    "checked_at": "2026-10-28T21:12:39.758Z",
+    "checked_at": "2027-01-02T18:33:27.099Z",
     "last_success_at": "2026-10-28T21:12:39.758Z",
     "hash": "360784b54562cc22019d9c0225fe12f0442b878e180c5d6f31ce1258def0d334",
     "snapshot_key": "sources/0d93493da9808183c0d36a6c8160621d280c12048f12e72d0b3505b98072a2f5/360784b54562cc22019d9c0225fe12f0442b878e180c5d6f31ce1258def0d334.html",
     "changed": 0,
-    "error": null
+    "error": "HTTP 403"
   },
   {
     "url": "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/seance/1033000",
@@ -6184,10 +6184,10 @@
   },
   {
     "url": "https://www.ecologie.gouv.fr/presse/gouvernement-engage-trajectoire-reduction-teneurs-cadmium-matieres-fertilisantes-structure",
-    "checked_at": "2026-10-11T08:33:24.735458Z",
-    "last_success_at": "2026-10-11T08:33:24.735458Z",
-    "hash": "4b84907d4721f5166c6371de0e7829c1dfa2b5c665aa4260b5a22da56cc08d40",
-    "snapshot_key": "sources/ca34343ec52d751b8bcbda47dbc59f5cea0b99a5b6ad28e3d53fb3d63eb42d7c/4b84907d4721f5166c6371de0e7829c1dfa2b5c665aa4260b5a22da56cc08d40.html",
+    "checked_at": "2027-01-02T18:33:26.873Z",
+    "last_success_at": "2027-01-02T18:33:26.873Z",
+    "hash": "c095941c13e79ecfe590b22477a5028096a16ae11c0e2dd209e2273e9e784ffa",
+    "snapshot_key": "sources/ca34343ec52d751b8bcbda47dbc59f5cea0b99a5b6ad28e3d53fb3d63eb42d7c/c095941c13e79ecfe590b22477a5028096a16ae11c0e2dd209e2273e9e784ffa.html",
     "changed": 1,
     "error": null
   },
@@ -6922,20 +6922,20 @@
   },
   {
     "url": "https://www.europarl.europa.eu/news/en/press-room/20240202IPR17318",
-    "checked_at": "2026-10-08T20:12:01.766Z",
-    "last_success_at": "2026-10-06T21:14:46.810612Z",
-    "hash": "62835edd2795ce3b503f7fc71fc106b3013971643027f127fee2ff3ff3944831",
-    "snapshot_key": "sources/8ffdcc630b247c94626ab6a0d45df0a418f066a2df2ce59a6645fc98b9f442e1/62835edd2795ce3b503f7fc71fc106b3013971643027f127fee2ff3ff3944831.html",
-    "changed": 0,
-    "error": "Unreadable or access challenge; requires interactive review"
+    "checked_at": "2027-01-02T18:33:25.984Z",
+    "last_success_at": "2027-01-02T18:33:25.984Z",
+    "hash": "becbcfbb17f6fc7e7e1b963827cd117cd2f28ba22022d85360dfd6cddc136363",
+    "snapshot_key": "sources/8ffdcc630b247c94626ab6a0d45df0a418f066a2df2ce59a6645fc98b9f442e1/becbcfbb17f6fc7e7e1b963827cd117cd2f28ba22022d85360dfd6cddc136363.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.eerstekamer.nl/wetsvoorstel/36791_wet_toekomstbestendige?df2=ka",
-    "checked_at": "2026-10-06T21:14:46.986369Z",
-    "last_success_at": "2026-10-06T21:14:46.986369Z",
-    "hash": "1c5fb792cb384617aa4b988a09c37e489fd8e197ba1707caf88783794eed7c8e",
-    "snapshot_key": "sources/04565c148fe51a8c4fee5e45d87ed90dd248ff3705b82d5004b865845e0e9ccd/1c5fb792cb384617aa4b988a09c37e489fd8e197ba1707caf88783794eed7c8e.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:26.457Z",
+    "last_success_at": "2027-01-02T18:33:26.457Z",
+    "hash": "3c8847896bb65aff81b58c51b012ce0fad007a0944a2ba139f952d30d3655be2",
+    "snapshot_key": "sources/04565c148fe51a8c4fee5e45d87ed90dd248ff3705b82d5004b865845e0e9ccd/3c8847896bb65aff81b58c51b012ce0fad007a0944a2ba139f952d30d3655be2.html",
+    "changed": 1,
     "error": null
   },
   {
@@ -6949,12 +6949,12 @@
   },
   {
     "url": "https://www.europarl.europa.eu/news/en/press-room/20231106IPR09025",
-    "checked_at": "2026-10-08T20:12:01.767Z",
-    "last_success_at": "2026-10-06T21:14:46.810931Z",
-    "hash": "0b1736dd015000e7a634e5138b22dfd7ed24c67c7a145401bf90c611e4438a7b",
-    "snapshot_key": "sources/36f89734b5a6f82b93e7e07016a379d1ce16c1db4ef3d1bc73730f1e8d0641f9/0b1736dd015000e7a634e5138b22dfd7ed24c67c7a145401bf90c611e4438a7b.html",
-    "changed": 0,
-    "error": "Unreadable or access challenge; requires interactive review"
+    "checked_at": "2027-01-02T18:33:26.144Z",
+    "last_success_at": "2027-01-02T18:33:26.144Z",
+    "hash": "f7bcdecad82dea79bfa92535db0f489485e4d87e7c7f2bef6df6ad5091642ed4",
+    "snapshot_key": "sources/36f89734b5a6f82b93e7e07016a379d1ce16c1db4ef3d1bc73730f1e8d0641f9/f7bcdecad82dea79bfa92535db0f489485e4d87e7c7f2bef6df6ad5091642ed4.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://www.europarl.europa.eu/news/en/press-room/20230414IPR80120",
@@ -8587,30 +8587,30 @@
   },
   {
     "url": "https://www.gov.uk/",
-    "checked_at": "2026-12-11T22:24:24.896Z",
-    "last_success_at": "2026-10-07T18:32:35.182Z",
-    "hash": "fa5bbcdc9f8ed46038bd2501db053cccedfb8b3a3ea00347daf290f289654ffa",
-    "snapshot_key": "sources/a604eb8a03efa82d7da0ba0e9d70e090f9b0c97ac259b60f33f84e56ab7abbba/fa5bbcdc9f8ed46038bd2501db053cccedfb8b3a3ea00347daf290f289654ffa.html",
-    "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.gov.uk"
+    "checked_at": "2027-01-02T18:33:10.896Z",
+    "last_success_at": "2027-01-02T18:33:10.896Z",
+    "hash": "5d814d46cd09766040052212a0fa4a533d6a0c3ae0f4d3f552be1428f43a9972",
+    "snapshot_key": "sources/a604eb8a03efa82d7da0ba0e9d70e090f9b0c97ac259b60f33f84e56ab7abbba/5d814d46cd09766040052212a0fa4a533d6a0c3ae0f4d3f552be1428f43a9972.html",
+    "changed": 1,
+    "error": null
   },
   {
     "url": "https://bills.parliament.uk/",
-    "checked_at": "2026-12-11T22:24:24.896Z",
+    "checked_at": "2027-01-02T18:33:10.920Z",
     "last_success_at": "2026-10-07T18:32:35.182Z",
     "hash": "1344c7dad1f1b375776c98667f53a90c75d238d298357d8054717c3cf9e4869b",
     "snapshot_key": "sources/850b8cf7ac0102f41d330e50a74a8541132c96b09ee1344ec486fe9294f15590/1344c7dad1f1b375776c98667f53a90c75d238d298357d8054717c3cf9e4869b.html",
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND bills.parliament.uk"
+    "error": "HTTP 403"
   },
   {
     "url": "https://www.legislation.gov.uk/new",
-    "checked_at": "2026-12-11T22:24:24.897Z",
+    "checked_at": "2027-01-02T18:33:10.910Z",
     "last_success_at": "2026-10-07T18:32:35.183Z",
     "hash": "59d272db10dcb65630818600cbf2689326aff8e1a09ca3d8c7cfe6706a9a739d",
     "snapshot_key": "sources/b0ae1579899d2d1ef1bc59f90bf4146e01bcbd456e471849752df61666b38819/59d272db10dcb65630818600cbf2689326aff8e1a09ca3d8c7cfe6706a9a739d.html",
     "changed": 0,
-    "error": "getaddrinfo ENOTFOUND www.legislation.gov.uk"
+    "error": "HTTP 503"
   },
   {
     "url": "https://www.gov.scot/publications/",
@@ -8731,11 +8731,11 @@
   },
   {
     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-3815",
-    "checked_at": "2026-10-07T20:28:59.778Z",
-    "last_success_at": "2026-10-07T20:28:59.778Z",
-    "hash": "f6ee7e98dfb20f41b5235b852af6424196d405692b6cb2bdfb559b2996d40519",
-    "snapshot_key": "sources/817990b1ddf2e2e270bfbd801efe06ed2978174d77b817f60856152e49888735/f6ee7e98dfb20f41b5235b852af6424196d405692b6cb2bdfb559b2996d40519.html",
-    "changed": 0,
+    "checked_at": "2027-01-02T18:33:27.190Z",
+    "last_success_at": "2027-01-02T18:33:27.190Z",
+    "hash": "73f3055f3daff8379665d8123e42f3fc18360630298dd8c2a8def80da3ceadb7",
+    "snapshot_key": "sources/817990b1ddf2e2e270bfbd801efe06ed2978174d77b817f60856152e49888735/73f3055f3daff8379665d8123e42f3fc18360630298dd8c2a8def80da3ceadb7.html",
+    "changed": 1,
     "error": null
   },
   {

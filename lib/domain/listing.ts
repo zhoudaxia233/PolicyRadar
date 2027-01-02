@@ -1,3 +1,4 @@
+import personalImpact from '../../data/personal-impact.json' with {type:'json'};
 import {groupRecords,type Topic,type RecordGroup} from './topics.ts';
 import {countryOf,selectPolicies,policyTags,type Policy} from './model.ts';
 import {type IntakeRecord} from './intake.ts';
@@ -21,6 +22,10 @@ function cachedSearch(searchText:(p:{id:string})=>string,topics:Topic[]){
  return cache;
 }
 
+export function affectsIndividuals(policy:Pick<Policy,'id'>){
+ return (personalImpact as Record<string,boolean>)[policy.id]===true;
+}
+
 // Lists and navigation counts share scope, matching and inclusion rules.
 // An area filter keeps explained matters of that area and the official records behind them;
 // records without an explanation have no reviewed area, so they leave the area-filtered list.
@@ -40,20 +45,21 @@ export function selectListing(items:Policy[],records:IntakeRecord[],filters:Omit
  // Search text depends only on the search function and topic titles; reuse it across the many count calls of one render.
  const cache=searchText&&cachedSearch(searchText,topics);
  const recordSearch=cache?(r:{id:string})=>{let value=cache.get(r.id);if(value===undefined){value=text(r).toLocaleLowerCase();cache.set(r.id,value);}return value;}:text;
- const areaPolicies=area?scoped.filter(p=>areaOf[p.id]===area):scoped;
- let areaIntake=intake;
- if(area){
-  const keys=new Set(areaPolicies.map(p=>p.region+'\0'+p.officialId)),ids=new Set(areaPolicies.map(p=>p.id));
+ const restricted=!!area||filters.personal;
+ const eligible=restricted?scoped.filter(p=>(!area||areaOf[p.id]===area)&&(!filters.personal||affectsIndividuals(p))):scoped;
+ let eligibleIntake=intake;
+ if(restricted){
+  const keys=new Set(eligible.map(p=>p.region+'\0'+p.officialId)),ids=new Set(eligible.map(p=>p.id));
   const grouped=new Set(topics.filter(t=>t.policyIds.some(id=>ids.has(id))).flatMap(t=>t.recordIds));
-  areaIntake=intake.filter(r=>keys.has(r.region+'\0'+(r.officialId??r.url))||grouped.has(r.id));
+  eligibleIntake=intake.filter(r=>keys.has(r.region+'\0'+(r.officialId??r.url))||grouped.has(r.id));
  }
- const progress=selectIntake(areaIntake,region,tags,query,recordSearch,!!cache);
+ const progress=selectIntake(eligibleIntake,region,tags,query,recordSearch,!!cache);
  const progressIds=new Set(progress.map(r=>r.id));
  const matchingPolicyIds=new Set(topics.filter(t=>t.recordIds.some(id=>progressIds.has(id))).flatMap(t=>t.policyIds));
- const policyMatches=selectPolicies(areaPolicies,view,region,'all','',tags,searchText,today).filter(p=>!query.trim()||matchingPolicyIds.has(p.id)||selectPolicies([p],view,region,'all',query,tags,searchText,today).length>0);
+ const policyMatches=selectPolicies(eligible,view,region,'all','',tags,searchText,today).filter(p=>!query.trim()||matchingPolicyIds.has(p.id)||selectPolicies([p],view,region,'all',query,tags,searchText,today).length>0);
  const matchedPolicyIds=new Set(policyMatches.map(p=>p.id));
- const rawMatches=selectIntake(area?[]:awaiting,region,tags,query,recordSearch,!!cache).filter(r=>view==='all'||r.stage===view);
- const reviewed=selectIntake(area?[]:unexplained.filter(r=>dismissed.has(r.id)),region,tags,query,recordSearch,!!cache).filter(r=>view==='all'||r.stage===view);
+ const rawMatches=selectIntake(restricted?[]:awaiting,region,tags,query,recordSearch,!!cache).filter(r=>view==='all'||r.stage===view);
+ const reviewed=selectIntake(restricted?[]:unexplained.filter(r=>dismissed.has(r.id)),region,tags,query,recordSearch,!!cache).filter(r=>view==='all'||r.stage===view);
  const rawGroups=groupRecords(rawMatches,topics).filter(g=>!g.policyIds.some(id=>matchedPolicyIds.has(id)));
  const raw=rawGroups.flatMap(g=>g.records),progressGroups=groupRecords(progress,topics);
  const explainedGroups=topics.filter(t=>['all','adopted','pending'].includes(view)&&t.policyIds.length>1&&t.policyIds.some(id=>matchedPolicyIds.has(id))).flatMap(t=>{
